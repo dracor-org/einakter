@@ -718,6 +718,7 @@ author:
 title: Der Wittwer
 subtitle: Ein Lustspiel in einem Aufzuge
 numOfScenes: 13
+yearWritten: 1771
 yearPrinted: 1771
 premiered: 1774-05-21
 formalia:
@@ -726,7 +727,8 @@ dictionaries:
   - name: bibliographia
     pages: 2. Abteilung, Band 24, S. 281–282
 editions:
-  - title: "Lustspiele. Frankfurt 1771, S. 189–263"
+  - title: "Lustspiele. Frankfurth am Main: Garbe 1771, S. 189–263"
+    url: https://dhb.thulb.uni-jena.de/rsc/viewer/ufb_derivate_00024117/Poes-8-00220-20_00199.tif
   - title: "Wien 1774"
     url: https://books.google.com/books?id=f1_5uxwMtRYC&printsec=frontcover
 comments:
@@ -1598,9 +1600,13 @@ yearPrinted: 1828
 premiered: 1825-03-21
 formalia:
   - Prosa
+basedOn:
+  - moreau-de-commagny-scribe-les-deux-precepteurs-ou-asinus-asinum-fricat
 editions:
   - title: "Vaudevilles und Lustspiele. Theils Originale, theils Uebertragungen und Bearbeitungen von L. Angely. Berlin: Cosmar und Krause 1828"
     url: https://books.google.com/books?id=hmU6AAAAcAAJ&pg=RA4-PA1
+  - title: "Leipzig: Reclam [1882]"
+    url: https://books.google.com/books?id=2vSgPlp25W0C&printsec=frontcover
 cast:
   - name: Herr v. Schwach,
     role: ein reicher Gutsbesitzer in der Mark.
@@ -4181,7 +4187,7 @@ editions:
     url: https://books.google.com/books?id=TQNIAAAAcAAJ&printsec=frontcover
 reviews:
   - "Almanach der deutschen Musen auf das Jahr 1780. Leipzig: Weygand [1780], [S. 45](https://books.google.com/books?id=e1o6AAAAcAAJ&pg=PA45)."
-  - "Allgemeine deutsche Bibliothek. Des acht und dreyßigsten Bandes zweytes Stück. Berlin und Stettin: Nicolai 1779, [S. 461](http://ds.ub.uni-bielefeld.de/viewer/resolver?urn=urn:nbn:de:0070-disa-2002572_053_6838)."
+  - "Allgemeine deutsche Bibliothek. Des acht und dreyßigsten Bandes zweytes Stück. Berlin und Stettin: Nicolai 1779, [S. 461](https://ds.ub.uni-bielefeld.de/viewer/resolver?urn=urn:nbn:de:0070-disa-2002572_053_6838)."
 ids:
   dracor: ger000631
   wikidata: Q120648353
@@ -4472,7 +4478,7 @@ formalia:
 basedOn:
   - roger-caroline-ou-le-tableau
 editions:
-  - title: "Kleiner Beitrag zur deutschen Bühne. von den neuern französischen entlehnt. Hamburg: Nestler 1802, S. 193–192"
+  - title: "Kleiner Beitrag zur deutschen Bühne. von den neuern französischen entlehnt. Hamburg: Nestler 1802, S. 193–264"
 reviews:
   - "Hamburg und Altona. Ein Journal zur Geschichte der Zeit, der Sitten und des Geschmaks. Zweiter Jahrgang, vierter Band. XII. Heft. Hamburg: Nestler 1803, [S. 339–340](https://books.google.com/books?id=9SRGAAAAcAAJ&pg=PA339)."
 cast:
@@ -5898,7 +5904,7 @@ cast:
   - name: eine Zigeunerin.
     gender: f
   - name: ein Küchenjunge.
-    gender: f
+    gender: m
   - name: Masken.
     isGroup: true
     gender: u
@@ -5918,7 +5924,7 @@ dictionaries:
     pages: 2. Abteilung, Band 17, S. 104
 editions:
   - title: "[Ohne Ort: ohne Verlag] 1754"
-    url: http://resolver.sub.uni-goettingen.de/purl?PPN879355247
+    url: https://resolver.sub.uni-goettingen.de/purl?PPN879355247
 cast:
   - name: Meister Jacob.
     role: ein Schuster.
@@ -6708,7 +6714,7 @@ formalia:
   - Alexandriner
 editions:
   - title: "Zeitvertreib bey müßigen Stunden. [1780], S. 63–74"
-    url: http://resolver.sub.uni-goettingen.de/purl?PPN682721123
+    url: https://resolver.sub.uni-goettingen.de/purl?PPN682721123
 cast:
   - group:
       - name: Leo.
@@ -7984,7 +7990,7 @@ editions:
     url: https://books.google.com/books?id=6ZVIAAAAcAAJ&printsec=frontcover
 comments:
   - Bei Meyer selber Titel und Verlagsort bei anderem Verlag und Jahr (Cnobloch 1795), vgl. 2. Abteilung, Band 33, S. 319.
-  - "Autor ist möglicherweise Georg Friedrich Treitschke (vgl. [S. 198](http://www.donjuanarchiv.at/fileadmin/DJA/Forschung/Zentraleuropa/Bibliotheken_und_Sammlungen/Schlossbibliothek_Radenin_Katalog_2_1963.pdf))."
+  - "Autor ist möglicherweise Georg Friedrich Treitschke (vgl. [S. 198](https://www.donjuanarchiv.at/fileadmin/DJA/Forschung/Zentraleuropa/Bibliotheken_und_Sammlungen/Schlossbibliothek_Radenin_Katalog_2_1963.pdf))."
 cast:
   - name: Graf Bork,
     role: General.
@@ -8534,7 +8540,7 @@ settings:
       wikidataId: Q90
 ---
 id: ein002420
-slug: anonym-die-beiden-potraits
+slug: anonym-die-beiden-portraits
 author:
   pseudonym: Anonym
 title: Die beiden Portraits
@@ -10148,46 +10154,6 @@ cast:
 settings:
   - description: Der Schauplatz ist in dem Hause der Frau Argante.
 ---
-id: ein000206
-slug: anonym-die-kranke-freundschaft
-author:
-  pseudonym: Anonym
-title: Die kranke Freundschaft
-subtitle: Ein Lustspiel in einem Aufzuge
-numOfScenes: 20
-yearPrinted: 1773
-formalia:
-  - Prosa
-dictionaries:
-  - name: bibliographia
-    pages: 2. Abteilung, Band 25, S. 220–221
-editions:
-  - title: "Leipzig 1773"
-    url: https://books.google.com/books?id=Zw9jRfzSwUAC&printsec=frontcover
-cast:
-  - name: Herr von Maessig.
-    gender: m
-  - name: Frau von Maessig.
-    gender: f
-  - name: Fraeulein von Unentschlossen,
-    role: Schwester der Frau von Maessig.
-    gender: f
-  - name: Fraeulein von Ungewitter.
-    gender: f
-  - name: Fraeul. von Mausekopf,
-    role: eine sehr nahe Anverwandtin der Fraeulein von Ungewitter.
-    gender: f
-  - name: Fraeul. von Wurmkopf.
-    gender: f
-  - name: Herr von Farts,
-    role: Stiefbruder der Fraeulein von Wurmkopf, ein junger Officier.
-    gender: m
-  - name: Roesgen,
-    role: Kammerjungfer der Fraeulein von Ungewitter.
-    gender: f
-settings:
-  - description: Der Schauplatz ist in dem Hause der Fraeulein von Ungewitter.
----
 id: ein000207
 slug: anonym-die-launen-des-schicksals
 author:
@@ -10207,7 +10173,7 @@ editions:
 comments:
   - "Nummerierung der Auftritte im Druck falsch; nach 6 fängt Zählung wieder bei 4 an."
 keywords:
-  - Selbstmord
+  - Suizid
   - tragischer Ausgang
 cast:
   - name: Der junge Baron Thalheim.
@@ -10432,7 +10398,7 @@ dictionaries:
     pages: 2. Abteilung, Band 24, S. 264
 editions:
   - title: "Beytrag zum spanischen Theater. Hamburg und Riga 1771, S. 77–86"
-    url: http://data.onb.ac.at/rep/1045E298
+    url: https://data.onb.ac.at/rep/1045E298
 comments:
   - Herausgeber des Bandes »Beytrag zum spanischen Theater« waren offenbar Justus Friedrich Wilhelm Zachariae und Karl Christian Gärtner. Bei den Stücken handelt es sich um Übersetzungen aus Simon-Nicolas-Henri Linguets »Théâtre espagnol« (vgl. u.a. [Deutsche Biographie](https://www.deutsche-biographie.de/sfz86386.html)).
 cast:
@@ -10618,7 +10584,7 @@ dictionaries:
     pages: 2. Abteilung, Band 24, S. 268–269
 editions:
   - title: "Beytrag zum spanischen Theater. Hamburg und Riga 1771, S. 101–112"
-    url: http://data.onb.ac.at/rep/1045E298
+    url: https://data.onb.ac.at/rep/1045E298
 comments:
   - Herausgeber des Bandes »Beytrag zum spanischen Theater« waren offenbar Justus Friedrich Wilhelm Zachariae und Karl Christian Gärtner. Bei den Stücken handelt es sich um Übersetzungen aus Simon-Nicolas-Henri Linguets »Théâtre espagnol« (vgl. u.a. [Deutsche Biographie](https://www.deutsche-biographie.de/sfz86386.html)).
 cast:
@@ -10690,7 +10656,7 @@ cast:
     role: ein Schacherjude.
     gender: m
   - name: Michel Seifenschaum,
-    role: ein  Barbier.
+    role: ein Barbier.
     gender: m
   - name: Dores Flegel,
     role: Conductor des Postwagens.
@@ -10818,7 +10784,7 @@ dictionaries:
     pages: 2. Abteilung, Band 24, S. 270–271
 editions:
   - title: "Beytrag zum spanischen Theater. Hamburg und Riga 1771, S. 113–120"
-    url: http://data.onb.ac.at/rep/1045E298
+    url: https://data.onb.ac.at/rep/1045E298
 comments:
   - Herausgeber des Bandes »Beytrag zum spanischen Theater« waren offenbar Justus Friedrich Wilhelm Zachariae und Karl Christian Gärtner. Bei den Stücken handelt es sich um Übersetzungen aus Simon-Nicolas-Henri Linguets »Théâtre espagnol« (vgl. u.a. [Deutsche Biographie](https://www.deutsche-biographie.de/sfz86386.html)).
 cast:
@@ -11477,7 +11443,7 @@ dictionaries:
     pages: 2. Abteilung, Band 12, S. 224–225, und Band 17, S. 54–55
 editions:
   - title: "Hamburg: Nottebohm 1743"
-    url: http://resolver.sub.uni-hamburg.de/goobi/PPN1008134406
+    url: https://resolver.sub.uni-hamburg.de/goobi/PPN1008134406
   - title: "Die Weiber-List. Ein Lustspiel in einer Handlung. Neueste Auflage. Frankfurt und Leipzig 1753"
     url: https://books.google.com/books?id=eDFJAAAAcAAJ&printsec=frontcover
   - title: "Die Frauenlist, ein Lustspiel. Von einer Handlung in Versen. [Ohne Ort] 1754"
@@ -11691,13 +11657,7 @@ title: Die Gebesserten, oder Ein Abend in Spaa
 subtitle: Lustspiel in 1 Akt
 premiered: 1818-04-16
 comments:
-  - >
-    Erstaufführung in Mannheim (vgl. Tagebuch der deutschen Bühnen, Jahrgang
-    1819, No. I. Januar.
-    [S. 6](https://books.google.com/books?id=D6RA0kXmcasC&pg=PA6)). –
-    Handschriftliches Manuskript in der Wissenschaftlichen Stadtbibliothek
-    Mannheim. 29 gez. Bl. (vgl. Yüksel Pazarkaya: Die Dramaturgie des Einakters.
-    Göppingen: Kümmerle 1973, S. 325).
+  - "Erstaufführung in Mannheim (vgl. Tagebuch der deutschen Bühnen, Jahrgang 1819, No. I. Januar. [S. 6](https://books.google.com/books?id=D6RA0kXmcasC&pg=PA6)). – Handschriftliches Manuskript in der Wissenschaftlichen Stadtbibliothek Mannheim. 29 gez. Bl. (vgl. Yüksel Pazarkaya: Die Dramaturgie des Einakters. Göppingen: Kümmerle 1973, S. 325)."
 ---
 id: ein000235
 slug: anonym-die-gedruckten-theater-regeln-oder-welcher-stand-ist-besser
@@ -12587,8 +12547,8 @@ id: ein000253
 slug: anonym-die-ungluecklichen-komoedianten
 author:
   pseudonym: Anonym
-title: Die unglücklichen Komödianten
-subtitle: Lustspiel in einem Aufzug. Seitenstück zu den Unglücklichen des Herrn von Kotzebue
+title: Die unglücklichen Komödianten
+subtitle: Lustspiel in einem Aufzug. Seitenstück zu den Unglücklichen des Herrn von Kotzebue
 numOfScenes: 13
 yearPrinted: 1801
 formalia:
@@ -12597,11 +12557,11 @@ editions:
   - title: Berlin 1801
   - title: "Martin Schneider (Hrsg.): Der Hamburger Theaterskandal von 1801. Eine Quellendokumentation zur politischen Ästhetik des Theaters um 1800. Frankfurt/M.: Lang 2017, S. 151–180"
 comments:
-  - "Seitenstück zu Kotzebues Einakter [»Die Unglücklichen«](kotzebue-die-ungluecklichen), vgl. auch [Scheerer: Der seltne Schmaus, oder: Die Glükklichen](scheerer-der-seltne-schmaus-oder-die-gluekklichen) (1808) und [Guttenberg: Die Bedrängten oder guter Rath für baares Geld](guttenberg-die-bedraengten-oder-guter-rath-fuer-baares-geld) (1820)."
+  - "Seitenstück zu Kotzebues Einakter [»Die Unglücklichen«](kotzebue-die-ungluecklichen), vgl. auch [Scheerer: Der seltne Schmaus, oder: Die Glükklichen](scheerer-der-seltne-schmaus-oder-die-gluekklichen) (1808) und [Guttenberg: Die Bedrängten oder guter Rath für baares Geld](guttenberg-die-bedraengten-oder-guter-rath-fuer-baares-geld) (1820)."
   - "Laut Martin Schneider wurde das Stück nie aufgeführt, »sondern war eher eine Art Flug- und Schmähschrift gegen die damalige Hamburger Direktion« (Mail vom 09.08.2021)."
 keywords:
   - Theaterbetrieb
-  - Erbe
+  - Erbschaft
   - Geld
   - Die Unglücklichen
 cast:
@@ -12632,7 +12592,6 @@ cast:
       - name: Arrestant,
         gender: m
     role: Schauspieler.
-    isGroup: true
   - name: Senf,
     role: Peter Falk's Bedienter.
     gender: m
@@ -12940,7 +12899,7 @@ editions:
   - title: Hamburg 1746
     url: https://books.google.com/books?id=RCNdAAAAcAAJ&printsec=frontcover
   - title: "Breßlau: Korn 1762"
-    url: http://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb10093633-0
+    url: https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb10093633-0
 comments:
   - Im Druck kein Einakterhinweis, bei der 1741er Aufführung als »Schauspiel des Herrn Le Grand, von einem Aufzuge. Aus dem Französischen übersetzt«.
 keywords:
@@ -13386,7 +13345,7 @@ dictionaries:
   - name: bibliographia
     pages: 2. Abteilung, Band 20, S. 88–89
 editions:
-  - title: "Des Herrn Dancourt sämmtliche Lustspiele. Breßlau und Leipzig: Pietsch 1761, S. 223–384"
+  - title: "Des Herrn Dancourt sämmtliche Lustspiele. Breßlau und Leipzig: Pietsch 1761, S. 223–284"
     url: https://books.google.com/books?id=dLvxC1OYJRIC&pg=PA223
   - title: "Des Herrn Dancourt sämmtliche Lustspiele. Erster Band. Zweyte Auflage. Leipzig 1769, S. 223–384"
     url: https://books.google.com/books?id=DWh1Qj6dUk4C&pg=PA223
@@ -13618,7 +13577,7 @@ editions:
   - title: "Leipzig: Holle 1770"
     url: https://books.google.com/books?id=ZMMcQO90oRgC&printsec=frontcover
 reviews:
-  - "Allgemeine deutsche Bibliothek. Des funfzehnten Bandes erstes Stück. Berlin und Stettin: Nicolai 1771, [S. 564](http://ds.ub.uni-bielefeld.de/viewer/resolver?urn=urn:nbn:de:0070-disa-2002572_027_7997)."
+  - "Allgemeine deutsche Bibliothek. Des funfzehnten Bandes erstes Stück. Berlin und Stettin: Nicolai 1771, [S. 564](https://ds.ub.uni-bielefeld.de/viewer/resolver?urn=urn:nbn:de:0070-disa-2002572_027_7997)."
   - "Almanach der deutschen Musen auf das Jahr 1771, [S. 96](https://books.google.com/books?id=52BeAAAAcAAJ&pg=PA96)."
   - "Journal aller Romane und Schauspiele. Viertes Stück. Leipzig: Schneider 1785, [S. 19–20](https://books.google.com/books?id=2zi5EmbSDjwC&pg=RA3-PA19)."
 keywords:
@@ -14330,7 +14289,7 @@ cast:
     role: Schwester der Frau Durval.
     gender: f
   - name: Die Marquisinn von Saintbon.
-    gender: m
+    gender: f
   - name: Der Marquis von Saintbon,
     role: ihr Sohn.
     gender: m
@@ -15286,7 +15245,7 @@ editions:
   - title: "[Düsseldorf: Schreiner] 1799"
     url: http://resolver.staatsbibliothek-berlin.de/SBB0000E7A000000003
 comments:
-  - "Vielleicht ist mit der übersetzten »glücklichen Zusammenkunft« [die Ausgabe von 1789](anonym-die-glueckliche-zusammenkunft-1789) gemeint, die als Urheber »F. A. E.« angegeben hatte.«"
+  - "Vielleicht ist mit der übersetzten »glücklichen Zusammenkunft« [die Ausgabe von 1789](anonym-die-glueckliche-zusammenkunft-1789) gemeint, die als Urheber »F. A. E.« angegeben hatte."
   - "Ort und Verlag ermittelt über die [Metadaten](https://digital.staatsbibliothek-berlin.de/werkansicht?PPN=PPN755410459&view=overview-info) der Staatsbibliothek zu Berlin."
 cast:
   - name: Herr von Oliban,
@@ -15320,11 +15279,16 @@ numOfScenes: 8
 yearPrinted: 1842
 formalia:
   - Prosa
+basedOn:
+  - lockroy-anicet-bourgeois-passe-minuit
 editions:
   - title: "Jahrbuch und Repertorium des Theaters der Stadt Leipzig. Nebst einem Anhange. Herausgegeben von H. L. Barthels, Inspector dieses Theaters. Leipzig: Koppe 1842, S. 12–28"
     url: https://books.google.com/books?id=biwqAAAAYAAJ&pg=PA12
 comments:
   - "Theaterzettel: [Warmbrunn 1842](https://polona.pl/item-view/1e198996-453e-474e-acaa-6e6c03654425/0/edacc360-a82b-431b-b7cb-b20ebe30f145)."
+reviews:
+  - "Der Wanderer im Gebiete der Kunst und Wissenschaft, Industrie und Gewerbe, Theater und Geselligkeit. No. 253 (Montag, den 24. October 1842), [S. 1011](https://books.google.com/books?id=hnBMAAAAcAAJ&pg=PA1011)"
+  - "Bohemia. Nro. 14 (25. Jänner 1848), [unpag.](https://books.google.com/books?id=KLteAAAAcAAJ&pg=PP65)"
 cast:
   - name: Herr Pieseke.
     gender: m
@@ -15334,11 +15298,6 @@ cast:
     gender: f
   - name: Eine Hausknechts-Stimme.
     gender: m
-basedOn:
-  - lockroy-anicet-bourgeois-passe-minuit
-reviews:
-  - "Der Wanderer im Gebiete der Kunst und Wissenschaft, Industrie und Gewerbe, Theater und Geselligkeit. No. 253 (Montag, den 24. October 1842), [S. 1011](https://books.google.com/books?id=hnBMAAAAcAAJ&pg=PA1011)"
-  - "Bohemia. Nro. 14 (25. Jänner 1848), [unpag.](https://books.google.com/books?id=KLteAAAAcAAJ&pg=PP65)"
 settings:
   - description: >-
       Zimmer, etwa nur zwei Coulissen tief. – In der Mitte des Hintergrundes ein großes Fenster; rechts vom Fenster eine Thüre; links vom Fenster, aber noch an die Wand des Hintergrundes gelehnt, ein Bett mit einer dunkeln Gardine, die von der Decke herab über einen hölzernen Stab schmal herabhängt über das Hinter- und Vordertheil des Bettes, doch so, daß das Bett en face des Publikums und hinten an der Wand ganz offen und unverkleidet ist. – Links vom Bett, der Stubenthüre gegenüber, eine schmale Alkoventhüre. – Neben ihr, dem Zuschauer zu, steht ein Waschtisch, neben dem Bette zu, ein Nachttisch. – Auf der linken Seite des Zuschauers, neben der Stubenthüre, ein kleiner Ofen, daneben an der Mauer ein kleiner Sims, an der Erde, neben dem Ofen, Holz. – Nahe dabei, an die Wand gelehnt, ein Stiefelleisten. – Vor dem Ofen ein Tisch mit einer Decke, darauf ein Schreibzeug, Papier, eine Stange Siegellack, ein Federmesser, ein kleines Lineal, ein Bund geschnittener Federn und eine Taschenuhr in einem Gehäuse. – Neben dem Tische, dem Ofen zu, ein Lehnstuhl, darauf ein Ueberrock; daneben an der Wand, an einem langen Griffe, ein kupfernes Kohlenbecken, welches mit einem kupfernen Deckel zu verschließen ist. Eine kleine eiserne Kohlenschaufel steht dabei. – Mehrere Stühle. – Es ist Nacht, ein ganz matter Lampenschein dämmmert von der Straße herauf an das Fenster. – Auf dem kleinen Nachttisch brennt in einem Gläschen ein Nachtlämpchen. – Auf dem Schreibtische stehen zwei unangezündete Wachslichter.
@@ -16847,6 +16806,55 @@ cast:
 settings:
   - description: Der Schauplatz ist in einem Garten.
 ---
+id: ein002806
+slug: auerbach-der-marquis-von-lauzun
+author:
+  name: Auerbach, Carl
+title: Der Marquis von Lauzun
+subtitle: Lustspiel in 1 Akt, nach dem Französischen
+premiered: 1849-04-16
+basedOn:
+  - carmouche-guinot-le-marquis-de-lauzun
+comments:
+  - Identität von Carl Auerbach ungeklärt, evtl. ein Pseudonym von Karl Gutzkow, der damals Dramaturg am Hoftheater in Dresden war?
+  - "Theaterzettel: [Dresden 1849](https://books.google.com/books?id=Vr9dAAAAcAAJ&pg=PA842), [Hamburg 1849](https://www.stadttheater.uni-hamburg.de/system/files/1849-06-20.pdf)."
+cast:
+  - name: Marquis von Lauzun.
+    gender: m
+  - name: Baron von Barenforst.
+    gender: m
+  - name: Doctor Aloysius Ebermeier.
+    gender: m
+  - name: Golußmann.
+    gender: m
+  - name: Hildegard,
+    role: dessen Gattin.
+    gender: f
+  - name: Mathilde, Gräfin von Wallenstein,
+    role: des Barons Mündel.
+    gender: f
+  - name: Reinhard,
+    role: Gastwirth.
+    gender: m
+  - name: Bordeaux,
+    role: Diener des Marquis.
+    gender: m
+  - name: Ein Courier.
+    gender: m
+  - name: Diener.
+    isGroup: true
+    gender: m
+  - name: Kellner.
+    isGroup: true
+    gender: m
+  - name: Landleute.
+    isGroup: true
+    gender: u
+settings:
+  - description: Die Handlung spielt unweit Wien.
+    location:
+      wikidataId: Q1741
+---
 id: ein000343
 slug: auffenberg-boabdil-in-cordova
 author:
@@ -17129,7 +17137,7 @@ dictionaries:
     pages: 2. Abteilung, Band 28, S. 377
 editions:
   - title: "München: Strobl 1783"
-    url: http://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb10118150-0
+    url: https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb10118150-0
   - title: "Neue verbesserte und rechtmässige Auflage. Berlin: Voss 1793"
     url: https://books.google.com/books?id=Ri5dAAAAcAAJ&printsec=frontcover
   - title: "Mit einem Nachwort herausgegeben von Alexander Košenina. Hannover: Wehrhahn 2021"
@@ -17440,7 +17448,7 @@ numOfScenes: 12
 yearPrinted: 1826
 premiered: 1825-11-23
 formalia:
-  - vierhebige trochäische Verse
+  - vierhebige Trochäen
 editions:
   - title: "Dr. G. N. Bärmann's Theater. Erster Theil. Mainz: Kupferberg 1838"
     url: https://books.google.com/books?id=AAgzAQAAMAAJ&pg=RA1-PA1
@@ -17955,7 +17963,7 @@ editions:
     url: https://books.google.com/books?id=dDZJAAAAcAAJ&printsec=frontcover
 reviews:
   - "Allgemeine Literatur-Zeitung. Numero 245 (Donnerstags, den 16. August 1798), [Sp. 343–344](https://books.google.com/books?id=E6RFAAAAcAAJ&pg=PA343)."
-  - "Neue allgemeine deutsche Bibliothek. Des drey und vierzigsten Bandes Erstes Stück. Zweytes Heft. Kiel: Bohn 1799, [S. 85](http://ds.ub.uni-bielefeld.de/viewer/resolver?urn=urn:nbn:de:0070-disa-2002571_043_2946)."
+  - "Neue allgemeine deutsche Bibliothek. Des drey und vierzigsten Bandes Erstes Stück. Zweytes Heft. Kiel: Bohn 1799, [S. 85](https://ds.ub.uni-bielefeld.de/viewer/resolver?urn=urn:nbn:de:0070-disa-2002571_043_2946)."
 cast:
   - name: Hofrath von Frankenberg.
     gender: m
@@ -18435,6 +18443,33 @@ settings:
       Mutter verschleiert. Weiter zurück eine Seitenthür. Im Hintergrunde der
       allgemeine Eingang. Links ein Fenster. Mehrere Gemälde hängend und
       stehend, nach Willkühr verteilt.
+---
+id: ein002814
+slug: bauernfeld-das-versprechen
+author:
+  name: Bauernfeld, Eduard von
+  wikidata: Q78865
+title: Das Versprechen
+subtitle: Schauspiel in einem Aufzuge
+yearWritten: 1846
+premiered: 1846-11-16
+comments:
+  - "Theaterzettel: [Breslau 1847](https://jbc.bj.uj.edu.pl/Content/776182/0059_NDIGCZAS041932_112124855.pdf#page=6), [Dresden 1847](http://digital.slub-dresden.de/id796585679-1847121901)."
+reviews:
+  - "Breslauer Zeitung. No. 62 (Sonntag den 14. März 1847), [S. 531](https://sbc.org.pl/Content/635559/PDF/iv352191-1847-62-0001.pdf#page=3)."
+  - "Rezensionen zur Wiener Uraufführung sind in den Anmerkungen zu Bauernfelds Tagebüchern [gesammelt](https://books.google.com/books?id=zeiI3nku_04C&pg=PA211)."
+cast:
+  - name: Der Baron,
+    role: Gutsbesitzer.
+    gender: m
+  - name: Sophie,
+    role: seine Pflegetochter.
+    gender: f
+  - name: Der Inspector.
+    gender: m
+  - name: Genoveva,
+    role: seine Schwester.
+    gender: f
 ---
 id: ein000374
 slug: bauernfeld-die-ewige-liebe
@@ -21082,7 +21117,7 @@ settings:
   - description: Salomos Hausflur.
 ---
 id: ein000419
-slug: bischoff-woehlheim-oder-die-freude-in-der-nacht
+slug: bischoff-woelheim-oder-die-freude-in-der-nacht
 author:
   name: Bischoff, L. C. H.
   wikidata: Q100980057
@@ -21869,6 +21904,8 @@ numOfScenes: 14
 yearPrinted: 1838
 formalia:
   - Prosa
+basedOn:
+  - scribe-saintine-de-courcy-le-beau-narcisse
 editions:
   - title: "Berliner Theater-Almanach auf das Jahr 1838. Herausgegeben von Alexander Cosmar. Dritter Jahrgang. Berlin: Bade [1838], S. 247–288"
     url: https://books.google.com/books?id=m0E7AAAAcAAJ&pg=PA247
@@ -22035,7 +22072,7 @@ comments:
   - "In den zweiaktigen Varianten: 8 + 11 Szenen."
   - "Aufführungen als Einakter: [Berlin 1826](https://books.google.com/books?id=BSsUAAAAQAAJ&pg=PA935), [Berlin 1848](http://www.zeitreisen.de/1848/theater/august48.htm#18480816)."
   - "Aufführungen als Zweiakter: [Glogau 1826](https://digitalcollections.nypl.org/items/9e2b7c80-21c3-0134-2e75-00505686a51c), [Weimar 1827](https://staatsarchive.thulb.uni-jena.de/rsc/viewer/ThHStAW_derivate_00033674/005463.tif), [Düsseldorf 1835](http://digital.ub.uni-duesseldorf.de/id/3139987), [Düsseldorf 1836](http://digital.ub.uni-duesseldorf.de/id/3140313), [München 1845](https://books.google.com/books?id=Wy5DAAAAcAAJ&pg=PP271), [Weimar 1847](https://staatsarchive.thulb.uni-jena.de/rsc/viewer/ThHStAW_derivate_00049012/008308.tif), [Weimar 1858](https://staatsarchive.thulb.uni-jena.de/rsc/viewer/ThHStAW_derivate_00046601/0099061.tif)."
-  - "Übersicht über Aufführungen in Berlin (1826–1861), Weimar (1826–1848), Dresden (1827), Leipzig (1827–1841), Coburg (1829) in: Hans-George Ruprecht: Theaterpublikum und Textauffassung. Eine textsoziologische Studie zur Aufnahme und Wirkung von Eugène Scribes Theaterstücken im deutschen Sprachraum. Bern, Frankfurt/M. und München: Lang 1976, [S. 217](https://archive.org/details/theaterpublikumu0000rupr/page/216/mode/2up)."
+  - "Übersicht über Aufführungen in Berlin (1826–1861), Weimar (1826–1848), Dresden (1827), Leipzig (1827–1841), Coburg (1829) in: Hans-George Ruprecht: Theaterpublikum und Textauffassung. Eine textsoziologische Studie zur Aufnahme und Wirkung von Eugène Scribes Theaterstücken im deutschen Sprachraum. Bern, Frankfurt/M. und München: Lang 1976, [S. 217](https://archive.org/details/theaterpublikumu0000rupr/page/216/mode/2up)."
   - "Das Stück erschien 1833 und 1840 in der tschechischen Übersetzung von Jan Nepomuk Štěpánek (»Třináctý plášt. Weselohra we 2 gednánjch«), vgl. Goedeke, Band XI/1, [S. 471](https://archive.org/details/GoedekeGrundrissZurGeschichteDerDeutschenDichtung-2-111/page/n487/mode/2up)."
 reviews:
   - "Besprechung als Einakter in: Die Biene. No. 54 (Sonnabend, den 6. October 1827), [S. 863](https://books.google.com/books?id=7czuq-VVLaEC&pg=PA863)."
@@ -22443,6 +22480,7 @@ dictionaries:
     pages: 2. Abteilung, Band 24, S. 29
 editions:
   - title: "Hamburg und Bremen: Cramer 1770"
+    url: https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb11922706-5
   - title: "Wien: Ghelen 1771"
     url: https://books.google.com/books?id=NCNVAAAAcAAJ&printsec=frontcover
 comments:
@@ -22884,7 +22922,7 @@ editions:
   - title: "[Augsburg: Stage] 1776"
     url: https://books.google.com/books?id=bN9TOB5BJz0C&printsec=frontcover
 comments:
-  - "Wird fälschlicherweise auch Georg Alois Dietl zugeschrieben (vgl. [MDZ](http://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb10116072-6)), dort mit Bezug auf Hamberger/Meusel, 5. Aufl., Band 2, [S. 54](https://books.google.com/books?id=1olLAAAAcAAJ&pg=PA54)."
+  - "Wird fälschlicherweise auch Georg Alois Dietl zugeschrieben (vgl. [MDZ](https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb10116072-6)), dort mit Bezug auf Hamberger/Meusel, 5. Aufl., Band 2, [S. 54](https://books.google.com/books?id=1olLAAAAcAAJ&pg=PA54)."
 cast:
   - name: Herr Dagesch,
     role: Professor der morgenländischen Sprachen.
@@ -24870,7 +24908,7 @@ editions:
   - title: "Theatralische Sammlung. Sechster Band. Wien: Jahn 1790, S. 257–291"
     url: https://books.google.com/books?id=_g9kAAAAcAAJ&pg=PA257
 keywords:
-  - Ritterstück
+  - Ritterdrama
   - Geld
 cast:
   - name: Major von Tiefenau,
@@ -25378,7 +25416,7 @@ editions:
   - title: "Kanthariden. Rom bei Giovanni Tassoni (= Berlin: Himburg) 1786, S. 69–104"
     url: https://books.google.com/books?id=O14Alfdf9XwC&pg=PA69
   - title: "Kanthariden. Rom bei Giovanni Tassoni (= Berlin: Himburg) 1788, S. 69–104"
-    url: https://books.google.com/books?id=ygZOAAAAcAAJ&pg=RA2-PA105
+    url: https://books.google.com/books?id=ygZOAAAAcAAJ&pg=PA69
   - title: "Freiheit – Gleichheit – Sinnlichkeit. Literatur des Libertinismus in Deutschland. Herausgegeben von Markus Bernauer und Josefine Kitzbichler. Band 1. Köln: Galiani Berlin 2023, S. 255–264"
     url: https://www.galiani.de/buch/9783869712895
 comments:
@@ -25487,7 +25525,7 @@ dictionaries:
     pages: 2. Abteilung, Band 30, S. 381–382
 editions:
   - title: "Neuwied: Gehra und Haupt 1789"
-    url: http://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb00053670-2
+    url: https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb00053670-2
 cast:
   - name: Rauch,
     role: der Kohlenbrenner.
@@ -25805,6 +25843,7 @@ basedOn:
   - longchamps-a-t-il-perdu
 editions:
   - title: "Dramatisches Sträußchen für das Jahr 1820. Von I. F. Castelli. Fünfter Jahrgang. Wien: Wallishausser [1820], S. 165–222"
+    url: https://books.google.com/books?id=KhFnAAAAcAAJ&pg=PA165
 cast:
   - name: Herr v. Brank,
     role: Onkel und Vormund der
@@ -25918,7 +25957,7 @@ editions:
   - title: "Dramatisches Sträußchen für das Jahr 1823. Von I. F. Castelli. Achter Jahrgang. Wien: Wallishausser [1823], S. 123–176"
     url: https://books.google.com/books?id=TRFnAAAAcAAJ&pg=PA123
 comments:
-  - "Als Oper unter dem Titel [»Die Strickleiter. Komisches Singspiel in einem Akt«](http://hdl.loc.gov/loc.music/musschatz.21737) (Erstaufführung 18. August 1814)."
+  - "Als Oper unter dem Titel [»Die Strickleiter. Komisches Singspiel in einem Akt«](https://hdl.loc.gov/loc.music/musschatz.21737) (Erstaufführung 18. August 1814)."
 cast:
   - name: Herr Prell,
     role: Juliens und Mariens Vormund, vormahls Militär.
@@ -26046,6 +26085,7 @@ formalia:
   - Prosa
 editions:
   - title: "Dramatisches Sträußchen für das Jahr 1820. Von I. F. Castelli. Fünfter Jahrgang. Wien: Wallishausser [1820], S. 223–269"
+    url: https://books.google.com/books?id=KhFnAAAAcAAJ&pg=PA223
 cast:
   - name: Baron v. Bornstorf.
     gender: m
@@ -26758,6 +26798,7 @@ basedOn:
   - melesville-de-lurieu-les-solliciteurs-et-les-fous
 editions:
   - title: "Dramatisches Sträußchen für das Jahr 1820. Von I. F. Castelli. Fünfter Jahrgang. Wien: Wallishausser [1820], S. 105–164"
+    url: https://books.google.com/books?id=KhFnAAAAcAAJ&pg=PA105
 cast:
   - name: Graf Balbados,
     role: Gouverneuer von Valenzia.
@@ -26980,9 +27021,12 @@ premiered: 1819-09-05
 formalia:
   - Prosa
 basedOn:
-  - d-artois-d-artois-des-perroquets-de-la-mere-philippe
+  - d-artois-d-artois-les-perroquets-de-la-mere-philippe
 editions:
   - title: "Dramatisches Sträußchen für das Jahr 1820. Von I. F. Castelli. Fünfter Jahrgang. Wien: Wallishausser [1820], S. 59–104"
+    url: https://books.google.com/books?id=KhFnAAAAcAAJ&pg=PA59
+reviews:
+  - "Merkur. Mittheilungen aus Vorräthen der Heimath und der Fremde, für Wissenschaft, Kunst und Leben. No. 145 (Montag. 3. December 1827), [S. 579](https://books.google.com/books?id=FIJeAAAAcAAJ&pg=PA579)."
 comments:
   - "Titelvariante: »Die Papageie«."
 cast:
@@ -27938,7 +27982,7 @@ title: Tisch, Bett und Unterricht
 subtitle: Farce in 1 Act
 yearWritten: 1822
 comments:
-  - "»Nicht gegeben. Ungedruckt.« (»Memoiren meines Lebens.« Vierter Band. Wien: Markgraf & Comp. 1861, [S. 228](https://books.google.com/books?id=0phWAAAAcAAJ&pg=PA228)) Ungefähre zeitliche Einordnung in die Jahre 1821/1822 aufgrund der Einreihung des Stücks in sein »Verzeichniß aller von mir verfaßter und bearbeiteter Theaterstücke, mit Beisetzung, wo selbe gegeben wurden«.)"
+  - "»Nicht gegeben. Ungedruckt.« (»Memoiren meines Lebens.« Vierter Band. Wien: Markgraf & Comp. 1861, [S. 228](https://books.google.com/books?id=0phWAAAAcAAJ&pg=PA228)) Ungefähre zeitliche Einordnung in die Jahre 1821/1822 aufgrund der Einreihung des Stücks in sein »Verzeichniß aller von mir verfaßter und bearbeiteter Theaterstücke, mit Beisetzung, wo selbe gegeben wurden«."
 ---
 id: ein000565
 slug: castelli-todt-und-lebendig
@@ -28308,7 +28352,7 @@ formalia:
 editions:
   - title: "Adelbert von Chamisso. Sämtliche Werke in zwei Bänden. Nach dem Text der Ausgaben letzter Hand und den Handschriften. Textredaktion Jost Perfahl. Bibliographie und Anmerkungen von Volker Hoffmann. Band I. München: Winkler 1975, S. 125–141"
 comments:
-  - "»Die Wunderkur« wurde am 9. Mai 1825 im Königlichen Schauspiel zu Potsdam uraufgeführt, aber bereits nach zwei weiteren Aufführungen abgesetzt. Nach ihrem öffentlichen Misserfolg untersagte Chamisso die Drucklegung. Erst diese Ausgabe der Sämtlichen Werke legte sie 1975 im Erstdruck vor.« (Jürgen Barkhoff: Magnetische Fiktionen. Literarisierung des Mesmerismus in der Romantik. Stuttgart; Weimar: Metzler 1995, [S. 272](https://books.google.com/books?id=CkG3DQAAQBAJ&pg=PA272)."
+  - "»›Die Wunderkur‹ wurde am 9. Mai 1825 im Königlichen Schauspiel zu Potsdam uraufgeführt, aber bereits nach zwei weiteren Aufführungen abgesetzt. Nach ihrem öffentlichen Misserfolg untersagte Chamisso die Drucklegung. Erst diese Ausgabe der Sämtlichen Werke legte sie 1975 im Erstdruck vor.« (Jürgen Barkhoff: Magnetische Fiktionen. Literarisierung des Mesmerismus in der Romantik. Stuttgart; Weimar: Metzler 1995, [S. 272](https://books.google.com/books?id=CkG3DQAAQBAJ&pg=PA272))."
 keywords:
   - Magnetismus
   - Eheanbahnung
@@ -28689,7 +28733,7 @@ editions:
   - title: "Frankfurt und Leipzig: Brönner 1783"
     url: https://books.google.com/books?id=XAfHH1tR824C&printsec=frontcover
 comments:
-  - "Basiert auf Anton Mathias Sprickmanns Erzählung [»Das Intelligenzblatt«](http://ds.ub.uni-bielefeld.de/viewer/resolver?urn=urn:nbn:de:0070-disa-1923976_004_2925) (1777)."
+  - "Basiert auf Anton Mathias Sprickmanns Erzählung [»Das Intelligenzblatt«](https://ds.ub.uni-bielefeld.de/viewer/resolver?urn=urn:nbn:de:0070-disa-1923976_004_2925) (1777)."
   - "Sprickmanns Erzählung war ursprünglich auch als Einakter konzipiert, bevor sie zu einer Erzählung bearbeitet wurde (vgl. Johannes Venhofen: Anton Matthias Sprickmann als Mensch und Dichter. Münster: Coppenrath 1910, [S. 88](https://archive.org/details/antonmatthiassp00venhgoog/page/n107/mode/1up))."
 cast:
   - name: Franz Dürrbach,
@@ -28797,18 +28841,22 @@ author:
   pseudonym: H. Clauren
   wikidata: Q216112
 title: Die Folgen eines Maskenballs
-subtitle: Lustspiel in einem Aufzuge, nach dem Französischen
+subtitle: Lustspiel in einem Aufzuge. Nach dem Französischen
 numOfScenes: 19
 yearPrinted: 1817
 premiered: 1815-07-10
 formalia:
   - Prosa
+basedOn:
+  - de-bawr-la-suite-d-un-bal-masque
 dictionaries:
   - name: corvey
     pages: S. 45
     url: https://www.digitale-sammlungen.de/view/bsb00040797?page=43
 editions:
-  - title: "Fastnachtsbüchlein für Jung und Alt. Herausgegeben von Friedrich Raßmann. Hamm: Wundermann 1816, S. 216–259"
+  - title: "Lustspiele von H. Claren. Erstes Bändchen. Dresden: Arnoldi 1817"
+    url: https://books.google.com/books?id=UxZ4w5oR7NMC&pg=RA1-PA1
+  - title: "Fastnachtsbüchlein für Jung und Alt. Herausgegeben von Friedrich Raßmann. Hamm: Wundermann 1826, S. 216–259"
     url: https://books.google.com/books?id=WIdkAAAAcAAJ&pg=PA216
 cast:
   - name: Baron Türkheim.
@@ -29382,11 +29430,11 @@ yearPrinted: 1835
 premiered: 1833-12-23
 formalia:
   - Prosa
+basedOn:
+  - lauzanne-jaime-l-assassin
 editions:
   - title: "Bühnen-Repertoir des Auslandes: Frankreichs, Englands, Italiens, Spaniens. In Uebertragungen herausgegeben von L. W. Both. Band VII, No. 50. Berlin: Hayn 1835, S. 873–881"
     url: https://books.google.com/books?id=pd_3fqU7r3AC&pg=PA873
-comments:
-  - "Nach dem Original: Augustin-Théodore de Lauzanne de Vauroussel und Adolphe Jaime: [»L'assassin. Folie-vaudeville en un acte«](https://books.google.com/books?id=7btoAAAAcAAJ&printsec=frontcover)."
 cast:
   - name: Amadeus Kriemel,
     role: ehemals Conditor.
@@ -30079,7 +30127,7 @@ cast:
     gender: m
   - name: Laura,
     role: dessen Tochter.
-    gender: m
+    gender: f
   - name: Alexander von Brausen.
     gender: m
   - name: Gustav,
@@ -30225,7 +30273,7 @@ subtitle: Lustspiel in einem Akte
 numOfScenes: 15
 yearPrinted: 1826
 formalia:
-  - vierhebige trochäische Verse
+  - vierhebige Trochäen
 editions:
   - title: "Dramatische Dichtungen betrübten und spaßhaften Inhalts von C. A. Cossmann Paderano. Berlin: Schmidt 1826, S. 105–156"
     url: https://books.google.com/books?id=P76jp5KBUiAC&pg=PA105
@@ -31341,9 +31389,7 @@ editions:
   - title: "Frische Judenkirschen. Meißen: Goedsche; Kaschau: Wigand 1827, S. 67–98"
     url: https://books.google.com/books?id=h43Sm5gULfYC&pg=PA67
 comments:
-  - >
-    Tendenziöse Judensatire eines »mediokren Schriftstellers« (Gunnar Och), der
-    zum Umfeld E. T. A. Hoffmanns gehörte.
+  - "Tendenziöse Judensatire eines »mediokren Schriftstellers« (Gunnar Och), der zum Umfeld E. T. A. Hoffmanns gehörte."
 keywords:
   - Judentum
   - Antisemitismus
@@ -31951,6 +31997,8 @@ author:
 title: Die Wundertropfen
 subtitle: Lustspiel in 1 Akt, frei nach dem Französischen
 premiered: 1825-04-25
+basedOn:
+  - legrand-l-aveugle-clair-voyant
 comments:
   - "Theaterzettel: [Berlin 1825](https://kxp.k10plus.de/DB=2.1/PPNSET?PPN=748467459)."
 cast:
@@ -32364,6 +32412,8 @@ numOfScenes: 19
 yearPrinted: 1837
 formalia:
   - Prosa
+basedOn:
+  - leuven-thouin-lherie-la-page-24-ou-les-souvenirs-de-ma-grand-mere
 editions:
   - title: "Bühnen-Repertoir des Auslandes: Frankreichs, Englands, Italiens, Spaniens. In Uebertragungen herausgegeben von L. W. Both. Band VIII, No. 62. Berlin: Hayn 1837, S. 1071–1081"
     url: https://books.google.com/books?id=4VBcAAAAcAAJ&pg=PA1071
@@ -34257,6 +34307,8 @@ yearPrinted: 1827
 premiered: 1830-10-17
 formalia:
   - Prosa
+basedOn:
+  - scribe-dupin-michel-et-christine
 editions:
   - title: "Lustspiele. Frei nach dem Französischen bearbeitet von Friederike Ellmenreich. Zweiter Band. Mainz: Kupferberg 1827"
     url: https://books.google.com/books?id=z1dFWhS9SucC&pg=PA1
@@ -34592,9 +34644,9 @@ editions:
   - title: "Münster: Aschendorf 1775"
     url: https://nbn-resolving.de/urn:nbn:de:bsz:31-89025
   - title: "Frankfurt und Leipzig 1775"
-    url: http://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb10112426-2
+    url: https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb10112426-2
   - title: "[Ohne Ort: ohne Verlag] 1775"
-    url: http://resolver.sub.uni-goettingen.de/purl?PPN883173093
+    url: https://resolver.sub.uni-goettingen.de/purl?PPN883173093
   - title: "Frankfurt und Leipzig 1780"
     url: https://books.google.com/books?id=-TM7AAAAcAAJ&printsec=frontcover
   - title: "Theater für die Jugend. Erstes Bändchen. Frankfurt am Main: Hermann 1782, S. 135–194"
@@ -35491,7 +35543,7 @@ settings:
       Der Tante Arbeitszimmer mit einer Flügelthür im Hintergrunde, und mit zwei Seitenfenstern, rechts vom Schauspieler in den Garten, links auf den Hauptplatz. Chatoullen, Hauben- und Bandschachteln stehen, einige schon vollgepackt, andere noch offen, auf Sophen, Tischen und Sesseln; Vormittags.
 ---
 id: ein000719
-slug: feldmann-ahnenstoltz-in-der-klemme
+slug: feldmann-ahnenstolz-in-der-klemme
 author:
   name: Feldmann, Leopold
   wikidata: Q88371
@@ -35852,7 +35904,7 @@ subtitle: Lustspiel. In einem Akt. Dem Herrn Erbprinzen gewidmet
 yearWritten: 1784
 premiered: 1784-07-09
 comments:
-  - "Kein Eintrag bei Meyer. Hinweise auf das Manuskript in: Karl Hayo von Stockmayer: Das deutsche Soldatenstück des XVIII. Jahrhunderts seit Lessings Minna von Barnhelm. Weimar: Felber 1898, [S. 108](https://archive.org/details/dasdeutschesold00stocgoog/page/n127/mode/2up), sowie in: Die Handschriften der Großherzoglich-Badischen Hof- und Landesbibliothek in Karlsruhe. Band IV. Karlsruhe: Groos 1896, [S. 23](https://books.google.com/books?id=C40DAAAAYAAJ&pg=PA23)."
+  - "Kein Eintrag bei Meyer. Hinweise auf das Manuskript in: Karl Hayo von Stockmayer: Das deutsche Soldatenstück des XVIII. Jahrhunderts seit Lessings Minna von Barnhelm. Weimar: Felber 1898, [S. 108](https://archive.org/details/dasdeutschesold00stocgoog/page/n127/mode/2up), sowie in: Die Handschriften der Großherzoglich-Badischen Hof- und Landesbibliothek in Karlsruhe. Band IV. Karlsruhe: Groos 1896, [S. 23](https://books.google.com/books?id=C40DAAAAYAAJ&pg=PA23)."
 ---
 id: ein002664
 slug: fleischer-domestikenstreiche
@@ -37520,7 +37572,7 @@ editions:
   - title: "Wiesbaden: Schellenberg 1817"
     url: https://books.google.com/books?id=q6-vu1QSHzQC&printsec=frontcover
   - title: "Theater von Regina Frohberg. Erstes Bändchen. Wiesbaden: Schellenberg 1818"
-    url: http://data.onb.ac.at/rep/108915A5
+    url: https://data.onb.ac.at/rep/108915A5
 ids:
   wikidata: Q117470330
 cast:
@@ -38751,6 +38803,8 @@ yearPrinted: 1839
 premiered: 1839-05-01
 formalia:
   - Prosa
+basedOn:
+  - auger-mademoiselle-bernard-ou-l-autorite-paternelle
 editions:
   - title: "Dramatische Bibliothek. Erster Band. Berlin: Löhmann 1839, S. 97–126"
     url: https://books.google.com/books?id=pstIAAAAcAAJ&pg=PA97
@@ -39026,7 +39080,7 @@ comments:
   - "Gilt in der Forschung als eine der ersten Parodien der Schicksalsdrama (vgl. Paul R. Pope: Review: Richard Wagner's Stepfather. In: Modern Language Notes 29/6 (1914), [S. 185–187](https://www.jstor.org/stable/2916523), hier S. 186)."
   - "Drei Szenen des Einakters werden auch hier abgedruckt: Humoristische Perlenschnur. Chrestomathie der gelungensten Stellen aus den besten humoristischen Schriftstellern. Zweites Bändchen. Stuttgart: Köhler 1837, [S. 89–103](https://books.google.com/books?id=qT1jAAAAcAAJ&pg=PA89)."
 keywords:
-  - Ritterstück
+  - Ritterdrama
   - Schäferspiel
   - Schicksalsdrama
   - Parodie
@@ -39476,7 +39530,7 @@ reviews:
 keywords:
   - bürgerliches Trauerspiel
   - Armut
-  - Selbstmord
+  - Suizid
   - Vater-Tochter-Konflikt
 ids:
   dracor: ger000719
@@ -39586,6 +39640,44 @@ cast:
 settings:
   - description: >-
       Die Bühne stellt einen Garten mit mehreren Blumenbeeten vor.
+---
+id: ein002812
+slug: goerner-nichte-und-tante
+author:
+  name: Görner, Karl August
+  wikidata: Q92110
+title: Nichte und Tante
+subtitle: Lustspiel in einem Aufzuge
+numOfScenes: 24
+yearPrinted: 1851
+premiered: 1836-01-21
+editions:
+  - title: "Almanach dramatischer Bühnenspiele zur geselligen Unterhaltung für Stadt und Land von C. A. Görner, Hoftheater-Direktor in Neustrelitz. Erster Jahrgang. Breslau: Graß, Barth und Comp. 1851, S. 91–130"
+    url: https://books.google.com/books?id=qs5XqexzHX4C&pg=PA91
+  - title: "Den Bühnen gegenüber Manuscript. Breslau: Korn 1865"
+    url: https://books.google.com/books?id=fiJTuKhEWHoC&printsec=frontcover
+comments:
+  - "Theaterzettel: [Hamburg 1836](https://www.stadttheater.uni-hamburg.de/system/files/1836-01-21.pdf), [Mannheim 1855](https://druckschriften-digital.marchivum.de/theaterzettel/content/titleinfo/799197), [Kaiserslautern 1869](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=4672875&selectId=2419367), [Wismar 1882](https://ariadne-portal.uni-greifswald.de/?arc=15&type=plk&id=26866)."
+cast:
+  - name: Willing,
+    role: ein reicher Kaufmann.
+    gender: m
+  - name: Amande,
+    role: dessen Tochter.
+    gender: f
+  - name: Florentine,
+    role: seine Schwester.
+    gender: f
+  - name: Hofrath Ströber.
+    gender: m
+  - name: Burghardt.
+    gender: m
+  - name: Schnepper,
+    role: Bedienter bei Willing.
+    gender: m
+settings:
+  - description: >-
+      Zimmer mit einer Mittel- und zwei Seitenthüren. Links ein Fenster, rechts ein Fortepiano.
 ---
 id: ein000799
 slug: goethe-das-jahrmarktsfest-zu-plundersweilern
@@ -40661,15 +40753,14 @@ dictionaries:
   - name: bibliographia
     pages: 2. Abteilung, Band 12, S. 121
 editions:
-  - title: "Der Deutschen Schaubühne. Erster Theil. Leipzig: Breitkopf 1742, S. 495–536"
+  - title: "Die Deutsche Schaubühne. Erster Theil. Leipzig: Breitkopf 1742, S. 495–536"
     url: https://books.google.com/books?id=VxJ8y6ZVJk0C&pg=RA1-PA495
-  - title: "Der Deutschen Schaubühne. Erster Theil. Neue verbesserte Auflage. Leipzig: Breitkopf 1746, S. 497–536"
-    url: https://books.google.com/books?id=VxJ8y6ZVJk0C&pg=RA1-PA495
-  - title: "Wien 1770"
+  - title: "Die Widerwillige. […] In: Die Deutsche Schaubühne. Erster Theil. Neue verbesserte Auflage. Leipzig: Breitkopf 1746, S. 497–536"
+    url: https://www.digitale-sammlungen.de/view/bsb10109526?page=551
+  - title: "Die Widersprecherin. […] Wien 1770"
     url: https://books.google.com/books?id=yCNVAAAAcAAJ&printsec=frontcover
 comments:
   - Erster Einakter in Gottscheds »Deutscher Schaubühne«.
-  - 1746 unter dem Titel »Die Widerwillige«.
 keywords:
   - Eheanbahnung
 ids:
@@ -40788,7 +40879,7 @@ keywords:
   - Christentum
   - Sünder
   - Mord
-  - Selbstmord
+  - Suizid
 cast:
   - name: Der Einsiedler.
     gender: m
@@ -40994,7 +41085,7 @@ editions:
 comments:
   - "Satire auf Lavaters Physiognomik. Vorwort datiert auf »Dresden, den 6. Octob. 1778«. Als Autor wird auch Joseph Marius von Babo gehandelt, allerdings bezeichnet sich Grohmann im Vorwort zu seinem dreiaktigen Trauerspiel »Gioconda« (1781) selbst als Autor des »Physiognomist« (vgl. [S. X](https://books.google.com/books?id=qxNaAAAAcAAJ&pg=PR10))."
 reviews:
-  - "Allgemeine deutsche Bibliothek. Des acht und dreyßigsten Bandes zweytes Stück. Berlin und Stettin: Nicolai 1779, [S. 461](http://ds.ub.uni-bielefeld.de/viewer/resolver?urn=urn:nbn:de:0070-disa-2002572_053_6838)."
+  - "Allgemeine deutsche Bibliothek. Des acht und dreyßigsten Bandes zweytes Stück. Berlin und Stettin: Nicolai 1779, [S. 461](https://ds.ub.uni-bielefeld.de/viewer/resolver?urn=urn:nbn:de:0070-disa-2002572_053_6838)."
 keywords:
   - Eheanbahnung
 ids:
@@ -41275,7 +41366,7 @@ dictionaries:
     pages: 2. Abteilung, Band 31, S. 343
 editions:
   - title: "[Ohne Ort: ohne Jahr]"
-    url: http://data.onb.ac.at/rep/10274132
+    url: https://data.onb.ac.at/rep/10274132
 comments:
   - "Laut Meyer auch unter dem Alternativtitel: »Die verliebten Thorheiten und Beßrung nach dem Fall. (Aufgef. 1791/92 von der Seippischen Truppe in Preßburg.)«"
 cast:
@@ -41700,7 +41791,7 @@ numOfScenes: 7
 yearPrinted: 1829
 premiered: 1828-04-17
 formalia:
-  - vierfüßige gereimte Jamben
+  - vierhebige gereimte Jamben
 editions:
   - title: "Jahrbuch deutscher Bühnenspiele. Herausgegeben von Carl v. Holtei. Achter Jahrgang, für 1829. Berlin: Vereinsbuchhandlung 1829, S. 83–128"
     url: https://books.google.com/books?id=3Jo6AAAAcAAJ&pg=PA83
@@ -42523,11 +42614,13 @@ numOfScenes: 19
 yearPrinted: 1806
 formalia:
   - Prosa
+basedOn:
+  - cerou-l-amant-auteur-et-valet
 editions:
   - title: "Wien: Pichler 1806"
     url: https://books.google.com/books?id=wZJHAAAAcAAJ&printsec=frontcover
-comments:
-  - "»eine ziemlich getreue, nur in einigen Scenen abgeändert und hier und da ein Dialog modernisirte Copie eines alten französischen Lustspieles von Céron« ([Wiener Theater-Zeitung. Nro. 16. Den 22. October 1806](https://books.google.com/books?id=kSXfo3GfiloC&pg=RA1-PA55))."
+reviews:
+  - "Wiener Theater-Zeitung. Nro. 16 (Den 22. October 1806). [S. 55–56](https://books.google.com/books?id=kSXfo3GfiloC&pg=RA1-PA55): »eine *ziemlich getreue*, nur in einigen Scenen abgeändert und hier und da ein Dialog modernisirte Copie eines alten französischen Lustspieles von Cérou«"
 cast:
   - name: Frau von Brandenstern,
     role: eine junge Wittwe.
@@ -42686,6 +42779,44 @@ settings:
       Die Handlung ist in einer Provinzialstadt im Hause des Stadtsyndikus.
   - description: >-
       Ein schön meublirtes Zimmer mit einer Mittelthüre und vier Seitenthüren. Im Vordergrund der Bühne ein Kanapee, vor welchem ein Tisch mit Schreibgeräthschaften steht.
+---
+id: ein002809
+slug: guttmann-er-wuenscht-allein-zu-sein
+author:
+  name: Guttmann, Oskar
+  wikidata: Q136633865
+title: Er wünscht allein zu sein
+subtitle: Schwank in einem Aufzuge. Frei nach dem Englischen
+numOfScenes: 15
+yearPrinted: 1858
+premiered: 1849-06-03
+formalia:
+  - Prosa
+editions:
+  - title: "Hamburg: Berendsohn 1858"
+    url: https://books.google.com/books?id=gNFUAAAAYAAJ&printsec=frontcover
+comments:
+  - "Theaterzettel: [Hamburg 1849](https://www.stadttheater.uni-hamburg.de/system/files/1849-06-03_0.pdf)."
+cast:
+  - name: Fritz Hanebum,
+    role: Schreiber.
+    gender: m
+  - name: Mathilde,
+    role: seine Frau.
+    gender: f
+  - name: Herr Dreieck.
+    gender: m
+  - name: Therese,
+    role: seine Frau.
+    gender: f
+  - name: Madame Demant,
+    role: Hanebum's Tante.
+    gender: f
+  - name: Eine Wärterin.
+    gender: f
+settings:
+  - description: >-
+      Scene: Eine Residenz.
 ---
 id: ein000856
 slug: hafner-die-dramatische-unterhaltung-unter-guten-freunden
@@ -43107,7 +43238,6 @@ keywords:
   - Monarchie
   - Freiheit
   - Staatsführung
-  - Militärdrama
 cast:
   - name: Meier,
     role: Weinschenker.
@@ -43243,7 +43373,7 @@ comments:
   - "In der [Vorbemerkung](https://books.google.com/books?id=LNMJNZUK0gQC&pg=RA2-PA4) heißt es: »Die Geschichte ist aus Voltairs Zadig entlehnt.«"
 keywords:
   - Mord
-  - Selbstmord
+  - Suizid
   - Religion
   - tragischer Ausgang
 cast:
@@ -43265,7 +43395,7 @@ settings:
       Tempel und Altar sind illuminirt.
 ---
 id: ein000869
-slug: hagmemann-leichtsinn-und-gutes-herz
+slug: hagemann-leichtsinn-und-gutes-herz
 author:
   name: Hagemann, Friedrich Gustav
   wikidata: Q23061863
@@ -43312,7 +43442,7 @@ settings:
       Die Scene ist ein gemeinschaftlicher Vorplatz; rechts die Thüre zu des Hauptmanns, links die Thüre zu des Sekretairs Zimmer.
 ---
 id: ein000870
-slug: hagmemann-grossmuth-und-dankbarkeit
+slug: hagemann-grossmuth-und-dankbarkeit
 author:
   name: Hagemann, Friedrich Gustav
   wikidata: Q23061863
@@ -43333,7 +43463,7 @@ editions:
   - title: "[Ohne Ort: ohne Jahr]"
     url: https://books.google.com/books?id=Ei47AAAAcAAJ&printsec=frontcover
 comments:
-  - "Fortsetzung von Hagemanns Schauspiel [»Leichtsinn und gutes Herz«](hagmemann-leichtsinn-und-gutes-herz) (1790)."
+  - "Fortsetzung von Hagemanns Schauspiel [»Leichtsinn und gutes Herz«](hagemann-leichtsinn-und-gutes-herz) (1790)."
 cast:
   - name: Secretair Schulz.
     gender: m
@@ -43448,7 +43578,7 @@ settings:
       Die Scene ist ein Zimmer in des Hauptmann von Morgenstern Haus. Ein ofner Sarg steht auf der Erde, in welchem der Hauptmann in der Uniform liegt, ein Tuch ist über sein Gesicht gedekt. Auf dem Dekel des Sarges, welcher auf der andern Seite des Sarges liegt, ruht Degen, Schärfe, Ringkragen und Hut des Hauptmanns.
 ---
 id: ein000873
-slug: hagmemann-so-opfern-herzen
+slug: hagemann-so-opfern-herzen
 author:
   name: Hagemann, Friedrich Gustav
   wikidata: Q23061863
@@ -43969,7 +44099,7 @@ dictionaries:
     pages: 2. Abteilung, Band 29, S. 235
 editions:
   - title: "Bunte Reihe. Ein Divertissement in der Sommerlaube. VI. Stück (Hamburg, den 5ten August 1785), S. 90–96; VII. Stück (Hamburg, den 12ten August 1785), S. 99–110; VIII. Stück (Hamburg, den 19ten August 1785), S. 113–127; IX. Stück (Hamburg, den 26ten August 1785), S. 129–136"
-    url: http://resolver.sub.uni-hamburg.de/goobi/PPN1796587826
+    url: https://resolver.sub.uni-hamburg.de/goobi/PPN1796587826
 comments:
   - "Zuschreibung unsicher, vgl. Hans Schröder: Lexikon der hamburgischen Schriftsteller bis zur Gegenwart. Dritter Band. Hamburg 1857, [S. 89](https://books.google.com/books?id=WIxpAAAAcAAJ&pg=PA89)."
 cast:
@@ -44794,7 +44924,7 @@ subtitle: Maskenspiel in einem Akt
 numOfScenes: 23
 yearPrinted: 1825
 formalia:
-  - jambische gereimte Verse
+  - gereimte jambische Verse
 dictionaries:
   - name: corvey
     pages: S. 111–112
@@ -46190,6 +46320,8 @@ yearPrinted: 1829
 premiered: 1825-09-29
 formalia:
   - Prosa
+basedOn:
+  - scribe-dupin-les-inseparables
 editions:
   - title: "Dramatisches Vergißmeinnicht für das Jahr 1829 aus den Gärten des Auslandes nach Deutschland verpflanzt von Theodor Hell. Sechstes Bändchen. Dresden und Leipzig: Arnoldi 1829, S. 121–200"
     url: https://books.google.com/books?id=MwtOAAAAcAAJ&dq&pg=PA121
@@ -46652,7 +46784,7 @@ settings:
       Ein Gartensaal, durch dessen offene Glasthür im Hintergrunde man einen Garten und hinter diesem das Meer sieht. Seitenthüren u.s.w.
 ---
 id: ein000941
-slug: hell-koeningin-von-frankreich
+slug: hell-koenigin-von-frankreich
 author:
   name: Hell, Theodor
   wikidata: Q215439
@@ -46707,6 +46839,8 @@ yearPrinted: 1837
 premiered: 1836-09-19
 formalia:
   - Prosa
+basedOn:
+  - saint-georges-leuven-laurette-ou-le-cachet-rouge
 editions:
   - title: "Dramatisches Vergißmeinnicht für das Jahr 1837 aus den Gärten des Auslands nach Deutschland verpflanzt von Theodor Hell. Vierzehntes Bändchen. Dresden und Leipzig: Arnoldi 1837"
     url: https://books.google.com/books?id=Hio6AAAAcAAJ&pg=RA1-PA1
@@ -47053,7 +47187,7 @@ numOfScenes: 9
 yearPrinted: 1818
 premiered: 1817-06-30
 formalia:
-  - Verse (gereimt)
+  - gereimte Verse
 editions:
   - title: "Almanach für Privatbühnen. Zweites Bändchen auf das Jahr 1818. Herausgegeben von Adolph Müllner. Leipzig: Göschen [1818], S. 1–47"
     url: https://www.digitale-sammlungen.de/de/view/bsb10104570?page=21
@@ -51303,7 +51437,7 @@ subtitle: Lustspiel in 1 Act
 numOfScenes: 19
 yearPrinted: 1822
 formalia:
-  - jambische gereimte Verse
+  - gereimte jambische Verse
 basedOn:
   - florian-les-jumeaux-de-bergame
 editions:
@@ -52840,7 +52974,7 @@ comments:
 keywords:
   - Schicksalsdrama
   - Heimkehr-Motiv
-  - Selbstmord
+  - Suizid
 cast:
   - name: Wolfram,
     role: Förster.
@@ -53106,12 +53240,16 @@ numOfScenes: 11
 yearPrinted: 1794
 formalia:
   - Prosa
+basedOn:
+  - charriere-l-inconsolable
 dictionaries:
   - name: bibliographia
     pages: 2. Abteilung, Band 33, S. 160–161
 editions:
   - title: "Berlin: Voss 1794"
     url: https://books.google.com/books?id=3TBJAAAAcAAJ&printsec=frontcover
+reviews:
+  - "Allgemeine Literatur-Zeitung. Numero 372 (Dienstags, den 25. November 1794), [Sp. 421–422](https://books.google.com/books?id=aIviSh9cp7sC&pg=PA421)."
 keywords:
   - Krieg
 cast:
@@ -53631,7 +53769,7 @@ dictionaries:
     pages: S. 170–173
 editions:
   - title: "Mannheim: Schwan und Götz 1787"
-    url: http://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb11090349-6
+    url: https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb11090349-6
   - title: "A. W. Ifflands dramatische Werke. Neunter Band. Leipzig: Göschen 1799"
     url: https://books.google.com/books?id=f8pIAAAAcAAJ&pg=RA2-PA1
   - title: "Wien: Wallishausser 1800"
@@ -53684,7 +53822,7 @@ editions:
   - title: "Berlin: Braunes 1807"
     url: https://books.google.com/books?id=Ub-YtQEACAAJ&pg=PA1
   - title: "Wien: Wallishausser 1808"
-    url: http://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb11260577-2
+    url: https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb11260577-2
 cast:
   - name: Herr Dubouloir.
     gender: m
@@ -53903,7 +54041,7 @@ dictionaries:
     pages: S. 178–182
 editions:
   - title: "[Augsburg: Bolling] 1807"
-    url: http://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb10118576-3
+    url: https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb10118576-3
   - title: "Gratz: Kienreich [ohne Jahr]"
     url: https://books.google.com/books?id=Y5wFsjjG4B0C&printsec=frontcover
   - title: "Mit einem Nachwort herausgegeben von Gunhild Berg. Hannover: Wehrhahn 2009"
@@ -54127,7 +54265,7 @@ editions:
     url: https://books.google.com/books?id=ZV3v2MtPMLIC&pg=RA1-PA1
   - title: "Gratz: Kienreich [ohne Jahr]"
     url: https://books.google.com/books?id=IqOMXaMjA3kC&printsec=frontcover
-  - title: "Theater von Aug. Wilh. Iffland. Erste vollständige Ausgabe. Vierzehnter Band. Wien: Klang 1843, S. 217–198"
+  - title: "Theater von Aug. Wilh. Iffland. Erste vollständige Ausgabe. Vierzehnter Band. Wien: Klang 1843, S. 217–239"
     url: https://books.google.com/books?id=djEMLaGd-48C&pg=PA217
 cast:
   - name: Jakob Reder,
@@ -54874,7 +55012,7 @@ editions:
   - title: "Braunschweig 1747"
     url: https://books.google.com/books?id=_hhVAAAAcAAJ&printsec=frontcover
 comments:
-  - "Kein Einakterhinweis im Druck, wird aber bei [Elise Marie Mayer (1920)](http://d-nb.info/364993499) als Einakter behandelt."
+  - "Kein Einakterhinweis im Druck, wird aber bei [Elise Marie Mayer (1920)](https://d-nb.info/364993499) als Einakter behandelt."
 cast:
   - name: Pyhllis.
     role: Eine junge Schäferin.
@@ -55189,11 +55327,11 @@ settings:
       Die Szene ist ein großes Gesellschaftszimmer mit verschiedenen Thüren, auf der einen Seite, nach dem Hintergrunde zu, ein Sofa.
 ---
 id: ein001119
-slug: juenger-die-komoedie-aus-dem-stegreife
+slug: juenger-die-komoedie-aus-dem-stegreif
 author:
   name: Jünger, Johann Friedrich
   wikidata: Q1693594
-title: Die Komödie aus dem Stegreife
+title: Die Komödie aus dem Stegreif
 subtitle: Ein Lustspiel in einem Aufzuge. Frey nach Poissons Idee
 numOfScenes: 10
 yearPrinted: 1794
@@ -55209,7 +55347,7 @@ editions:
   - title: "Wien: Wallishausser 1794"
     url: https://books.google.com/books?id=3KtSAAAAcAAJ&printsec=frontcover
   - title: "Comisches Theater von J. F. Jünger. Dritter Band. Leipzig: Göschen 1795, S. 337–399"
-    url: https://books.google.com/books?id=Xu5VAAAAcAAJ&pg=RA1-PA157
+    url: https://books.google.com/books?id=Xu5VAAAAcAAJ&pg=RA2-PP1
   - title: "Wien: Wallishausser 1807"
     url: https://books.google.com/books?id=FI_XiA8--xgC&printsec=frontcover
 cast:
@@ -55725,6 +55863,46 @@ cast:
     gender: m
 settings:
   - description: Die Scene ist auf dem Landgute des Marquis.
+---
+id: ein002807
+slug: kalisch-herr-caroline
+author:
+  name: Kalisch, David
+  wikidata: Q72630
+title: Herr Caroline!
+subtitle: Posse in 1 Aufzug (nach Varin Rue de la lune)
+numOfScenes: 21
+yearPrinted: 1852
+premiered: 1846-10-26
+formalia:
+  - Prosa
+basedOn:
+  - varin-boyer-rue-de-la-lune
+editions:
+  - title: "Berlin: Hofmann 1852, S. 2–43"
+    url: https://books.google.com/books?id=N4MxG5DTiocC&pg=PA2
+cast:
+  - name: Krippenstabel,
+    role: Rentier.
+    gender: m
+  - name: Eulalia,
+    role: seine Frau.
+    gender: f
+  - name: Piesecke.
+    gender: m
+  - name: Karoline,
+    role: seine Frau.
+    gender: f
+  - name: Pausewalke.
+    gender: m
+  - name: Emilie,
+    role: Dienstmädchen bei Krippenstabel.
+    gender: f
+settings:
+  - description: >-
+      Ort der Handlung: Berlin.
+    location:
+      wikidataId: Q64
 ---
 id: ein002648
 slug: kaltenbrunner-der-streit-um-die-krone
@@ -56408,7 +56586,7 @@ editions:
   - title: "Roswitha. Erster Band. Leipzig: Hartknoch 1811, S. 133–171"
     url: https://books.google.com/books?id=up46AAAAcAAJ&pg=PA133
   - title: "Friedrich Kind's Theaterschriften. Dritter Band. Leipzig: Göschen 1825, S. 265–295"
-    url: https://belser.gbv.de/dllm/43180-1.pdf#page=529
+    url: https://digisam.ub.uni-giessen.de/ubg-ihd-ott/content/zoom/4853149
 comments:
   - Im Erstdruck kein Einakterhinweis.
 cast:
@@ -56609,7 +56787,7 @@ numOfScenes: 10
 yearPrinted: 1817
 premiered: 1817-11-15
 formalia:
-  - jambische gereimte Verse
+  - gereimte jambische Verse
 editions:
   - title: "Leipzig: Göschen 1817"
     url: https://books.google.com/books?id=xIgqAAAAMAAJ&printsec=frontcover
@@ -56749,8 +56927,8 @@ dictionaries:
 editions:
   - title: "W. G. Becker's Taschenbuch zum geselligen Vergnügen. Herausgegeben von Friedrich Kind. Auf das Jahr 1822. Leipzig: Göschen [1822], S. 1–48"
     url: https://books.google.com/books?id=T89XAAAAcAAJ&pg=RA1-PA1
-  - title: "Friedrich Kind's Theaterschriften. Dritter Band. Leipzig: Göschen 1825, S. 209–346"
-    url: https://belser.gbv.de/dllm/43180-1.pdf#page=500
+  - title: "Friedrich Kind's Theaterschriften. Dritter Band. Leipzig: Göschen 1825, S. 209–246"
+    url: https://digisam.ub.uni-giessen.de/ubg-ihd-ott/content/zoom/4853093
 ids:
   weber: A021186
 cast:
@@ -56781,7 +56959,7 @@ yearWritten: 1818
 yearPrinted: 1820
 premiered: 1818-08-12
 formalia:
-  - jambische gereimte Verse
+  - gereimte jambische Verse
 editions:
   - title: "W. G. Becker's Taschenbuch zum geselligen Vergnügen. Herausgegeben von Friedrich Kind. Auf das Jahr 1820. Leipzig: Göschen; Wien: Gerold [1820], S. 287–354"
     url: https://books.google.com/books?id=t6xUAAAAcAAJ&pg=PA287
@@ -56875,6 +57053,37 @@ subtitle: Schauspiel in einem Aufzuge. Zum Uebersetzen ins Französische bearbei
 yearPrinted: 1837
 editions:
   - title: "Ulm: Nübling 1837"
+---
+id: ein002804
+slug: knorring-zwei-vettern-fuer-einen
+author:
+  name: Knorring, Ludwig Johann von
+  wikidata: Q55133923
+title: Zwei Vettern für einen
+subtitle: Lustspiel in einem Akt
+numOfScenes: 10
+yearPrinted: 1815
+formalia:
+  - Prosa
+editions:
+  - title: "Theatralische Miscellen zu einem Taschenbuche für Schauspieler und Schauspielfreunde. Gesammelt und herausgegeben von Conrad Ludwig Wunder. Erster Jahrgang. Dorpat: Schünmann 1815, S. 85–174"
+    url: http://hdl.handle.net/10062/37460
+cast:
+  - name: Emilie von Waller.
+    gender: f
+  - name: Louise,
+    role: ihr Kammermädchen.
+    gender: f
+  - name: Adler,
+    role: Intendant ihres Schlosses.
+    gender: m
+  - name: Ferdinand.
+    gender: m
+  - name: Theodor.
+    gender: m
+settings:
+  - description: >-
+      Zimmer der Frau von Waller in deren Schlosse. Eine Mittelthüre und zwei Seitenthüren. Ein Fenster, welches aufgemacht werden kann. Zwei Portraits in Lebensgröße, einen Ritter und eine Dame vorstellend, hängen zu beiden Seiten der Mittelthür. Ersteres bedeckt eine verborgene Thür.
 ---
 id: ein001151
 slug: klaehr-die-pfirschendiebe
@@ -56986,7 +57195,7 @@ dictionaries:
     url: https://www.digitale-sammlungen.de/view/bsb00040797?page=169
 editions:
   - title: "Berlin: Realschulbuchhandlung 1811"
-    url: http://www.deutschestextarchiv.de/kleist_krug_1811
+    url: https://nbn-resolving.org/urn:nbn:de:kobv:b4-200905193167
 comments:
   - Von Goethe für die Weimarer Uraufführung zum Dreiakter umgearbeitet. Bearbeitung als Einakter von [Friedrich Ludwig Schmidt 1824](schmidt-der-zerbrochene-krug). Zahlreiche Opernbearbeitungen und Verfilmungen.
 keywords:
@@ -58236,7 +58445,7 @@ editions:
   - title: "Romantisch-dramatische Bühnengemälde von J. A. Köllner Werdenau. Erstes Bändchen. Prag: Haas 1825, S. 1–47"
     url: https://books.google.com/books?id=HdNYAAAAcAAJ&pg=PA1
 comments:
-  - "Einakterhinweis [im Inhaltsverzeichnis](https://books.google.com/books?id=HdNYAAAAcAAJ&pg=PP7))."
+  - "Einakterhinweis [im Inhaltsverzeichnis](https://books.google.com/books?id=HdNYAAAAcAAJ&pg=PP7)."
 cast:
   - name: Marchese Belluno.
     gender: m
@@ -58455,7 +58664,7 @@ editions:
   - title: "Theodor Körner's sämmtliche Werke. Im Auftrage der Mutter des Dichters herausgegeben und mit einem Vorworte begleitet von Karl Streckfuß. Dritte rechtmäßige Gesammt-Ausgabe in Einem Bande. Berlin: Nicolai; Wien: Gerold 1838, S. 280–290"
     url: https://books.google.com/books?id=qs8WAAAAQAAJ&pg=PA280
   - title: "[Ohne Ort: ca. 1860]"
-    url: http://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb10577448-7
+    url: https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb10577448-7
   - title: "Theodor Körner's sämmtliche Werke. Erste illustrirte Ausgabe. Zweiter Band. Dritte Auflage. Berlin: Grote 1877, S. 208–224"
     url: https://books.google.com/books?id=8wPiAAAAMAAJ&pg=PA208
 ids:
@@ -59200,7 +59409,7 @@ formalia:
   - Prosa
 editions:
   - title: "Herausgegeben von Jennyfer Großauer-Zöbinger. Graz 2011"
-    url: http://lithes.uni-graz.at/kasperls_erben/pdfs_erben/ed_korntheuer_verliebt.pdf
+    url: https://web.archive.org/web/20200716100635/http://lithes.uni-graz.at/kasperls_erben/pdfs_erben/ed_korntheuer_verliebt.pdf
 cast:
   - name: Herr Brunnmann,
     role: reicher Holzversilberer.
@@ -59958,7 +60167,7 @@ editions:
 keywords:
   - Moral
   - Rührstück
-  - Selbstmord
+  - Suizid
 cast:
   - name: Lord Allhorst.
     gender: m
@@ -60041,7 +60250,7 @@ editions:
   - title: "Leipzig: Kummer 1799"
     url: https://books.google.com/books?id=RGZAAQAAMAAJ&printsec=frontcover
   - title: "Grätz 1799"
-    url: http://resolver.sub.uni-goettingen.de/purl?PPN810784416
+    url: https://resolver.sub.uni-goettingen.de/purl?PPN810784416
   - title: "Wien: Wallishausser 1799"
     url: https://books.google.com/books?id=WgFsqMDq3IgC&printsec=frontcover
   - title: "Dramatische Werke. Neueste Auflage. Wien: Mausberger 1830, S. 31–57"
@@ -60103,7 +60312,7 @@ editions:
 ids:
   weber: A020796
 keywords:
-  - Ritterstück
+  - Ritterdrama
 cast:
   - name: Attila,
     role: der Hunnen König.
@@ -60369,7 +60578,7 @@ dictionaries:
     pages: S. 79–80
 editions:
   - title: "Leipzig: Kummer 1800"
-    url: http://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb11260778-8
+    url: https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb11260778-8
 comments:
   - Verkleidungsspiel
   - Eheanbahnung
@@ -61565,7 +61774,7 @@ editions:
   - title: "Theater von Kotzebue. Sieben und dreyßigster Theil. Wien: Doll 1812, S. 47–98"
     url: https://books.google.com/books?id=NbY4AQAAMAAJ&pg=PA47
   - title: "[Augsburg: Stage] ca. 1814"
-    url: http://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb10118474-7
+    url: https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb10118474-7
   - title: "Dramatische Werke von August von Kotzebue. 57. Bändchen. Neueste Auflage. Wien: Mausberger 1829, S. 3–34"
     url: https://books.google.com/books?id=qlVZAAAAcAAJ&pg=PA3
   - title: "Theater von August v. Kotzebue. Siebenundzwanzigster Band. Rechtmäßige Original-Auflage. Leipzig: Kummer; Wien: Klang 1841, S. 3–34"
@@ -61653,7 +61862,7 @@ editions:
   - title: "Almanach Dramatischer Spiele zur geselligen Unterhaltung auf dem Lande. Eilfter Jahrgang. Leipzig: Hartmann 1813, S. 43–82"
     url: https://www.digitale-sammlungen.de/view/bsb11044925?page=53
   - title: "[Augsburg: Stage 1816]"
-    url: http://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb10118814-7
+    url: https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb10118814-7
   - title: "Dramatische Werke von August von Kotzebue. 44. Bändchen. Neueste Auflage. Wien: Mausberger 1828, S. 29–48"
     url: https://books.google.com/books?id=mVlZAAAAcAAJ&pg=PA29
   - title: "Theater von August v. Kotzebue. Achtundzwanzigster Band. Rechtmäßige Original-Auflage. Leipzig: Kummer; Wien: Klang 1841, S. 163–184"
@@ -61791,7 +62000,7 @@ editions:
   - title: "Leipzig: Kummer 1792"
     url: https://books.google.com/books?id=R4MuAAAAYAAJ&printsec=frontcover
   - title: "Wien: Wallishausser 1792"
-    url: http://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb10094531-9
+    url: https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb10094531-9
   - title: "[Ohne Ort: ohne Verlag] 1793"
     url: https://books.google.com/books?id=xKw6AAAAcAAJ&printsec=frontcover
 ids:
@@ -62006,7 +62215,7 @@ settings:
       Der Schauplatz ist in einem Dorfe, vor dem Hause des Doktor Wohlring. Zur Seite eine Laube.
 ---
 id: ein001266
-slug: kotzebue-die-grossmamma
+slug: kotzebue-die-grossmama
 author:
   name: Kotzebue, August von
   wikidata: Q57242
@@ -62205,7 +62414,7 @@ comments:
 keywords:
   - Magie/Zauberei
   - Eheanbahnung
-  - Ritterstück
+  - Ritterdrama
 cast:
   - name: Ritter Hans von der Kolbe.
     gender: m
@@ -62457,6 +62666,8 @@ formalia:
 dictionaries:
   - name: kotzebue
     pages: S. 186–187
+basedOn:
+  - goldoni-la-vedova-scaltra
 editions:
   - title: "Almanach Dramatischer Spiele zur geselligen Unterhaltung auf dem Lande. Erster Jahrgang. Berlin: La Garde 1803, S. 89–143"
     url: https://www.digitale-sammlungen.de/view/bsb11044915?page=103
@@ -62677,14 +62888,14 @@ dictionaries:
     pages: S. 223
 editions:
   - title: "Leipzig: Kummer 1798"
-    url: http://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb10113071-6
+    url: https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb10113071-6
   - title: "Wien: Wallishausser 1798"
     url: https://books.google.com/books?id=RO5KAAAAcAAJ&printsec=frontcover
   - title: "[Augsburg] 1804"
     url: https://books.google.com/books?id=lyg7AAAAcAAJ&printsec=frontcover
 keywords:
   - Westindien
-  - Erbe
+  - Erbschaft
   - Geld
   - Die Unglücklichen
 ids:
@@ -62840,7 +63051,7 @@ keywords:
   - Anekdote
   - Justizsatire
   - Ehe
-  - Erbe
+  - Erbschaft
   - Moral
 cast:
   - name: Squire Thomas Fullarton,
@@ -63617,7 +63828,7 @@ comments:
 keywords:
   - Sklaverei
   - Kaukasus
-  - Russisch-Osmanische Kriege
+  - Russisch-Türkische Kriege
 cast:
   - name: Achmet,
     role: ein vornehmer Bassa.
@@ -64078,7 +64289,7 @@ editions:
   - title: "Wien: Wallishausser 1806"
     url: https://books.google.com/books?id=K71HAAAAcAAJ&printsec=frontcover
   - title: "Herausgegeben von Andrea Brandner-Kapfer. Graz 2011"
-    url: http://lithes.uni-graz.at/kasperls_erben/pdfs_erben/ed_kringsteiner_othello.pdf
+    url: https://web.archive.org/web/20200719021632/http://lithes.uni-graz.at/kasperls_erben/pdfs_erben/ed_kringsteiner_othello.pdf
 comments:
   - »Die Musik ist vom Herrn Ignaz Schuster, Mitglied dieser Schaubühne.«
   - Parodie in drei Akten von Karl Meisl unter dem Titel »Othellerl, der Mohr von Wien oder Die geheilte Eifersucht« (UA 1829).
@@ -64414,7 +64625,7 @@ dictionaries:
     pages: 2. Abteilung, Band 14, S. 334–335
 editions:
   - title: "[Ohne Ort: ohne Jahr]"
-    url: http://data.onb.ac.at/rep/10275ADC
+    url: https://data.onb.ac.at/rep/10275ADC
 cast:
   - name: Minerva.
     gender: f
@@ -66121,6 +66332,8 @@ numOfScenes: 19
 yearPrinted: 1815
 formalia:
   - Prosa
+basedOn:
+  - de-bawr-la-suite-d-un-bal-masque
 editions:
   - title: "Almanach Dramatischer Spiele für Gesellschaftstheater. Von Franz August von Kurländer. Fünfter Jahrgang. Wien und Triest: Geistinger 1815, S. 211–286"
     url: https://books.google.com/books?id=sDJJAAAAcAAJ&pg=PA211
@@ -69086,6 +69299,8 @@ numOfScenes: 16
 yearPrinted: 1822
 formalia:
   - Prosa
+basedOn:
+  - gay-le-marquis-de-pomenars
 editions:
   - title: "Lustspiele. Original und Bearbeitungen von Carl Lebrün, Schauspieler. Erster Theil. Mainz: Kupferberg 1822"
     url: https://books.google.com/books?id=SyGGaqPQGJoC&pg=RA1-PA1
@@ -69516,7 +69731,7 @@ numOfScenes: 9
 yearPrinted: 1826
 premiered: 1824-12-14
 formalia:
-  - Knittelreime
+  - Knittelverse
 editions:
   - title: "Jahrbuch deutscher Bühnenspiele. Herausgegeben von Carl v. Holtei. Fünfter Jahrgang, für 1826. Berlin: Vereinsbuchhandlung 1826, S. 85–127"
     url: https://books.google.com/books?id=PcE6AAAAcAAJ&pg=PA85
@@ -70074,9 +70289,13 @@ yearPrinted: 1825
 premiered: 1827-01-16
 formalia:
   - Prosa
+basedOn:
+  - scribe-dupin-varner-la-mansarde-des-artistes
 editions:
   - title: "Caritas. Ein Taschenbuch zum Besten der Unterstützungs-Casse des Frauen-Vereins zu Riga herausgegeben von Dr. Karl Ludwig Grave. Riga: Häcker 1825, S. 93–162"
     url: http://hdl.handle.net/10062/14642
+comments:
+  - "Theaterzettel: [Hamburg 1827](https://www.stadttheater.uni-hamburg.de/system/files/1827-01-16_0.pdf)."
 cast:
   - name: Eduard Meil,
     role: Maler.
@@ -70207,7 +70426,7 @@ author:
 title: Damon, oder die wahre Freundschaft
 subtitle: Ein Lustspiel in einem Aufzuge
 numOfScenes: 10
-yearPrinted: 1748
+yearPrinted: 1747
 premiered: 1753-03-08
 formalia:
   - Prosa
@@ -71074,7 +71293,7 @@ editions:
 keywords:
   - bürgerliches Trauerspiel
   - Mord
-  - Selbstmord
+  - Suizid
   - Vater-Tochter-Konflikt
   - Mutter-Tochter-Konflikt
 ids:
@@ -71109,7 +71328,7 @@ settings:
       wikidataId: Q597
 ---
 id: ein001464
-slug: lindenmayr-ein-kurzweiliger-hochzeitsvertrag
+slug: lindemayr-ein-kurzweiliger-hochzeitsvertrag
 author:
   name: Lindemayr, Maurus
   wikidata: Q43877
@@ -71127,7 +71346,7 @@ editions:
     url: https://books.google.com/books?id=TTPmiTF5ye0C&printsec=frontcover
   - title: "Linz: Pramsteidel [1770]"
   - title: "Maurus Lindemayr: Lustspiele und Gedichte in oberoesterreichischer Mundart. Ausgewählt und gänzlich neu bearbeitet von Hans Anschober. Linz: Pressverein 1928, S. 112–129"
-    url: http://d-nb.info/574619496
+    url: https://d-nb.info/574619496
 comments:
   - "Die Ausgaben von 1770 jeweils in zwei Abhandlungen (Akten). Untertitel mit Hinweis auf Einaktigkeit erst in der vom Herausgeber bearbeiteten Version 1928. Erstdruck unter dem vollständigen Titel: »Kurzweiliger Hochzeit-Vertrag nach der natürlichen ob der Ennserisch-Bäurischen Mund- und Denkungsart, in gebundener Rede zu Unterhaltung Ihro Königl. Hoheit, der Durchlauchtigsten Frau, Frau Maria Antonia, Erzherzoginn von Oesterreich, Dauphine von Frankreich; Als höchst dieselben den 23. April 1770. in dem Stifte Lambach übernachteten«."
 ids:
@@ -71197,7 +71416,7 @@ settings:
       Zimmer beym Justizrath.
 ---
 id: ein001466
-slug: lindheimer-die-cremonseser-geige
+slug: lindheimer-die-cremoneser-geige
 author:
   name: Lindheimer, Friedrich
   wikidata: Q108678681
@@ -72264,7 +72483,7 @@ reviews:
 keywords:
   - Marionettentheater
   - Puppentheater
-  - Selbstmord
+  - Suizid
   - Vater-Sohn-Konflikt
 cast:
   - name: König Violon.
@@ -72428,13 +72647,13 @@ yearPrinted: 1836
 premiered: 1835-02-16
 formalia:
   - Prosa
+basedOn:
+  - brazier-dumersan-les-cuisinieres
 editions:
   - title: "Frankfurt a. M.: Barrentrapp 1836"
     url: https://books.google.com/books?id=tXU9AQAAMAAJ&printsec=frontcover
   - title: "Zweite Auflage. Frankfurt a. M.: Barrentrapp 1837"
     url: https://books.google.com/books?id=nshIAAAAcAAJ&printsec=frontcover
-comments:
-  - "»Das Stück ist eine Bearbeitung der französischen Posse ›Les Cusinières‹ eines nicht feststellbaren Verfassers.« ([Goedeke](https://books.google.com/books?id=DLTmBQAAQBAJ&pg=PA278))."
 ids:
   dracor: ger000044
   wikidata: Q54366286
@@ -72582,7 +72801,7 @@ slug: maltitz-des-haeuslichen-zwistes-jahrestag
 author:
   name: Maltitz, Apollonius von
   wikidata: Q4780410
-title: Der häuslichen Zwistes Jahrestag
+title: Des häuslichen Zwistes Jahrestag
 subtitle: Lustspiel in einem Aufzuge (Fortsetzung von Kotzebue's Lustspiel dieses Namens)
 numOfScenes: 7
 yearPrinted: 1838
@@ -74176,7 +74395,7 @@ numOfScenes: 10
 yearPrinted: 1816
 premiered: 1816-05-14
 formalia:
-  - Knittelreim
+  - Knittelverse
 editions:
   - title: "Wien 1816"
     url: https://books.google.com/books?id=zOu1tDo6x2EC&printsec=frontcover
@@ -76689,7 +76908,7 @@ formalia:
   - Blankvers
 editions:
   - title: "Stuttgart: Friz [1840]"
-    url: http://nbn-resolving.org/urn:nbn:de:hebis:30:4-77569
+    url: https://nbn-resolving.org/urn:nbn:de:hebis:30:4-77569
 cast:
   - name: Emma.
     gender: f
@@ -77527,7 +77746,7 @@ slug: mueller-der-schneider-in-der-fremde
 author:
   name: Müller, Carl Friedrich August
   wikidata: Q76819295
-title: Der Schneider in der Fremde oder wer das Glück hat, führt die Braut heim
+title: Der Schneider in der Fremde oder wer das Glück hat, führt die Braut heim
 subtitle: Ein Lustspiel in einem Akt
 numOfScenes: 26
 yearPrinted: 1818
@@ -78120,6 +78339,8 @@ yearPrinted: 1817
 premiered: 1812-11-19
 formalia:
   - Verse
+basedOn:
+  - longchamps-le-seducteur-amoureux
 dictionaries:
   - name: corvey
     pages: S. 236
@@ -78277,7 +78498,7 @@ subtitle: Dramatische Knacknuß in einem Akte
 numOfScenes: 6
 yearPrinted: 1834
 formalia:
-  - paargereimte, jambische Verse
+  - paargereimte jambische Verse
 editions:
   - title: "Herbstblumen und Früchte. Zum Kranze gewunden von Fr. A. Mussik. Leitmeritz: Medau 1834, S. 1–20"
     url: https://books.google.com/books?id=XtpJAAAAcAAJ&pg=PA1
@@ -78451,7 +78672,7 @@ editions:
   - title: "Franckfurth und Leipzig 1748"
     url: https://books.google.com/books?id=cDRJAAAAcAAJ&printsec=frontcover
 comments:
-  - "Kein Einakterhinweis im Druck, wird aber bei [Elise Marie Mayer (1920)](http://d-nb.info/364993499) als Einakter behandelt."
+  - "Kein Einakterhinweis im Druck, wird aber bei [Elise Marie Mayer (1920)](https://d-nb.info/364993499) als Einakter behandelt."
 cast:
   - name: Thyrsis.
     gender: m
@@ -79111,6 +79332,8 @@ subtitle: Seitenstück zum Eckensteher Nante. Posse in 1 Akt
 yearPrinted: 1839
 editions:
   - title: "Leipzig: Glück 1839"
+comments:
+  - "Autor bisher nicht sicher identifiziert, womöglich handelt es sich um den gleichnamigen Buchbinder aus Wurzen, vgl. die [»Bitte eines Unglücklichen«](https://books.google.com/books?id=vNVNAAAAcAAJ&pg=PA3065) in der Beilage zur Leipziger Zeitung vom 23. Juni 1859."
 ---
 id: ein001629
 slug: ochsenheimer-das-manuscript
@@ -79535,6 +79758,8 @@ author:
 title: Kaspar der Rauchfangkehrer als Fürst und der Fürst als Rauchfangkehrer
 subtitle: Lustspiel in 1 Aufzug, aus dem Französischen frei übersetzt
 premiered: 1785-06-16
+basedOn:
+  - maurin-de-pompigny-le-ramoneur-prince-et-le-prince-ramoneur
 dictionaries:
   - name: bibliographia
     pages: 2. Abteilung, Band 29, S. 179
@@ -81114,7 +81339,7 @@ dictionaries:
     pages: S. 237–238
 editions:
   - title: "Carlsruhe: Macklot 1761"
-    url: http://resolver.sub.uni-goettingen.de/purl?PPN870045725
+    url: https://resolver.sub.uni-goettingen.de/purl?PPN870045725
   - title: "Carlsruher Beyträge zu den schönen Wissenschaften. Zweyter Band. Frankfurt und Leipzig: Macklot 1761, S. 481–511"
     url: https://books.google.com/books?id=jGk6AAAAcAAJ&pg=PA481
   - title: "Zweite verbeßerte Auflage. Carlsruhe: Macklot 1763"
@@ -81127,7 +81352,7 @@ ids:
   dracor: ger000764
   wikidata: Q133270066
 comments:
-  - "Frühestes Aufführungsdatum via [Nachricht von der im Jahre 1758. von Herrn Felix Berner errichteten jungen Schauspieler-Gesellschaft. Wien: Jahn 1786, S. 4–5](http://www.digital.wienbibliothek.at/wbrobv/content/titleinfo/1938922)."
+  - "Frühestes Aufführungsdatum via [Nachricht von der im Jahre 1758. von Herrn Felix Berner errichteten jungen Schauspieler-Gesellschaft. Wien: Jahn 1786, S. 4–5](https://www.digital.wienbibliothek.at/wbrobv/content/titleinfo/1938922)."
   - Vgl. [14. Stück](https://projekt-gutenberg.org/authors/gotthold-ephraim-lessing/books/gotthold-ephraim-lessing-hamburgische-dramaturgie/chapter/16/)
     der »Hamburgischen Dramaturgie« (Lessing referenziert es als »Der Eremit«).
   - "»It is the most untragic tragedy imaginable.« (Robert R. Heitner: German Tragedy in the Age of Enlightenment. A Study in the Development of Original Tragedies, 1724–1768. Berkeley und Los Angeles 1963, [S. 294](https://books.google.com/books?id=m6FaspyrZe4C&pg=PA294))"
@@ -81180,8 +81405,8 @@ comments:
     der »Hamburgischen Dramaturgie«.
 keywords:
   - Geld
-  - Selbstmord
-  - Erbe
+  - Suizid
+  - Erbschaft
 cast:
   - name: Chrysant,
     role: ein vornehmer Bürger aus der Stadt.
@@ -81754,7 +81979,7 @@ editions:
   - title: "Gesänge aus Rataplan, der kleine Tambour. Berlin [ca. 1832]"
     url: https://books.google.com/books?id=QBLnj5qO-ZwC&printsec=frontcover
   - title: "Karlsruhe: Macklot 1842"
-    url: http://digital.blb-karlsruhe.de/id/4052033
+    url: https://digital.blb-karlsruhe.de/id/4052033
 comments:
   - "Untertitel der Ausgabe 1842: »Lustspiel in einem Aufzug. Aus dem Französischen, als Vaudeville arrangirt«."
 cast:
@@ -81801,7 +82026,7 @@ dictionaries:
     pages: 2. Abteilung, Band 34, S. 424
 editions:
   - title: "Rostock und Leipzig: Stiller 1797"
-    url: http://resolver.sub.uni-goettingen.de/purl?PPN1789425352
+    url: https://resolver.sub.uni-goettingen.de/purl?PPN1789425352
 cast:
   - name: Herr von Leisring,
     role: ein Guthsbesitzer.
@@ -82018,6 +82243,7 @@ subtitle: Comödie in einem Akt
 numOfScenes: 3
 yearWritten: 1824
 yearPrinted: 1824
+premiered: 1967
 dictionaries:
   - name: corvey
     pages: S. 294–295
@@ -82030,9 +82256,7 @@ editions:
   - title: "Gesammelte Werke in fünf Bänden. Dritter Band. Stuttgart und Tübingen: Cotta 1847, S. 111–137"
     url: https://books.google.com/books?id=HowyAQAAMAAJ&pg=PA111
 comments:
-  - >
-    Drei Schauplatzwechsel: 1. Loredano's Schloß. – 2. Einsames Gehölz. – 3.
-    Loredano's Schloß.
+  - "Drei Schauplatzwechsel: 1. Loredano's Schloß. – 2. Einsames Gehölz. – 3. Loredano's Schloß."
 ids:
   dracor: ger000500
   wikidata: Q93269748
@@ -82276,7 +82500,7 @@ comments:
 keywords:
   - Eheanbahnung
   - Geld
-  - Erbe
+  - Erbschaft
   - Verkleidungsspiel
 cast:
   - name: Hofrath Böcking,
@@ -82361,7 +82585,7 @@ editions:
   - title: "Theater der Deutschen. Sechszehnter Theil. Königsberg und Leipzig: Kanter 1776, S. 285–316"
     url: https://books.google.com/books?id=nIBv19WIppMC&pg=PA285
 comments:
-  - "Kurze Analyse in: Helmut Jenzsch: [Jüdische Figuren in deutschen Bühnentexten des 18. Jahrhunderts. Eine systematische Darstellung auf dem Hintergrund der Bestrebungen zur bürgerlichen Gleichstellung der Juden, nebst einer Bibliographie nachgewiesener Bühnentexte mit Judenfiguren der Aufklärung.](http://d-nb.info/751098779) Hamburg, Univ., Diss. 1974, S. 122."
+  - "Kurze Analyse in: Helmut Jenzsch: [Jüdische Figuren in deutschen Bühnentexten des 18. Jahrhunderts. Eine systematische Darstellung auf dem Hintergrund der Bestrebungen zur bürgerlichen Gleichstellung der Juden, nebst einer Bibliographie nachgewiesener Bühnentexte mit Judenfiguren der Aufklärung.](https://d-nb.info/751098779) Hamburg, Univ., Diss. 1974, S. 122."
 keywords:
   - Judentum
   - Soldatenstück
@@ -82762,7 +82986,7 @@ ids:
 keywords:
   - bürgerliches Trauerspiel
   - Mord
-  - Selbstmord
+  - Suizid
   - Vaterrolle
 cast:
   - name: Baron von Rottburg.
@@ -82804,7 +83028,7 @@ subtitle: Dramatisches Gelegenheits-Gedicht in einem Act
 numOfScenes: 3
 yearPrinted: 1830
 formalia:
-  - gereimte Jamben
+  - gereimte jambische Verse
 editions:
   - title: "Allgemeine Theaterzeitung und Originalblatt für Kunst, Literatur und geselliges Leben. Herausgeber: Adolf Bäuerle. Nr. 101 (Wien, Dinstag den 24. August 1830). [Unpaginierte Beilage]"
     url: https://books.google.com/books?id=2muKCK59tw8C&pg=PA416-IA1
@@ -82835,7 +83059,7 @@ subtitle: Drama in einem Akte von Clip
 numOfScenes: 8
 yearPrinted: 1832
 formalia:
-  - vierhebige trochäische Verse
+  - vierhebige Trochäen
 editions:
   - title: "Breslau: Schulz 1832"
     url: https://books.google.com/books?id=1dxJAAAAcAAJ&printsec=frontcover
@@ -83024,7 +83248,7 @@ dictionaries:
     pages: 2. Abteilung, Band 31, S. 183–184
 editions:
   - title: "Mannheim: Schwan und Götz 1790"
-    url: http://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb10924998-2
+    url: https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb10924998-2
 comments:
   - Ergänzung des gleichnamigen [Fragments von Lessing](lessing-die-matrone-von-ephesus).
 cast:
@@ -83188,7 +83412,7 @@ formalia:
   - Prosa
 editions:
   - title: "Berlin: Schüppel 1803"
-    url: http://resolver.sub.uni-goettingen.de/purl?PPN1806413795
+    url: https://resolver.sub.uni-goettingen.de/purl?PPN1806413795
 cast:
   - name: Madame Brander,
     role: eine reiche Witwe.
@@ -83272,7 +83496,7 @@ editions:
     url: https://books.google.com/books?id=-NxJAAAAcAAJ&pg=PA13
 keywords:
   - Geld
-  - Erbe
+  - Erbschaft
   - Eheanbahnung
 cast:
   - name: Herr von Köcher.
@@ -84362,7 +84586,7 @@ formalia:
   - Prosa
 editions:
   - title: "Lübeck: Bohn 1802"
-    url: http://resolver.sub.uni-goettingen.de/purl?PPN1889490474
+    url: https://resolver.sub.uni-goettingen.de/purl?PPN1889490474
 comments:
   - "Auf der Titelseite: »Bei Gelegenheit der den 15. Sept. a. St. 1801 zu Moskau vollzogenen glorreichen Krönung Seiner Majestät des Kaisers und Selbstherrschers aller Reußen Alexander.«"
 cast:
@@ -85242,6 +85466,8 @@ numOfScenes: 23
 yearPrinted: 1802
 formalia:
   - Prosa
+basedOn:
+  - anseaume-mazet
 editions:
   - title: "Wien: Rehms 1802"
     url: https://books.google.com/books?id=o-fZOrL_5HgC&printsec=frontcover
@@ -85386,6 +85612,87 @@ cast:
     gender: m
 settings:
   - description: Die Handlung ist nahe bey einem, dem Pan geweihten Hayne.
+---
+id: ein000206
+slug: riedel-die-kranke-freundschaft
+author:
+  name: Riedel, Friedrich Just
+  wikidata: Q1409446
+title: Die kranke Freundschaft
+subtitle: Ein Lustspiel in einem Aufzuge
+numOfScenes: 20
+yearPrinted: 1773
+formalia:
+  - Prosa
+dictionaries:
+  - name: bibliographia
+    pages: 2. Abteilung, Band 25, S. 220–221
+editions:
+  - title: "Leipzig 1773"
+    url: https://books.google.com/books?id=Zw9jRfzSwUAC&printsec=frontcover
+  - title: "Friderich Just Riedel Weiland K. K. Raths, sämmtliche Schriften. Zweyter Theil. Satyren. Wien: Kurzbek 1787, S. 53–151"
+    url: https://books.google.com/books?id=8_M6AAAAcAAJ&pg=PA53
+cast:
+  - name: Herr von Maessig.
+    gender: m
+  - name: Frau von Maessig.
+    gender: f
+  - name: Fraeulein von Unentschlossen,
+    role: Schwester der Frau von Maessig.
+    gender: f
+  - name: Fraeulein von Ungewitter.
+    gender: f
+  - name: Fraeul. von Mausekopf,
+    role: eine sehr nahe Anverwandtin der Fraeulein von Ungewitter.
+    gender: f
+  - name: Fraeul. von Wurmkopf.
+    gender: f
+  - name: Herr von Farts,
+    role: Stiefbruder der Fraeulein von Wurmkopf, ein junger Officier.
+    gender: m
+  - name: Roesgen,
+    role: Kammerjungfer der Fraeulein von Ungewitter.
+    gender: f
+settings:
+  - description: Der Schauplatz ist in dem Hause der Fraeulein von Ungewitter.
+---
+id: ein002805
+slug: riedel-eigenlob-stinkt
+author:
+  name: Riedel, Friedrich Just
+  wikidata: Q1409446
+title: Eigenlob stinkt
+subtitle: "Ein Drama in einem Aufzuge. Frey nachgeahmet aus einem französi[s]chen Proverbe dramatique, betittelt: à bon vin point d'en[s]eigne"
+numOfScenes: 5
+yearPrinted: 1787
+formalia:
+  - Prosa
+basedOn:
+  - sacy-a-bon-vin-point-d-enseigne
+editions:
+  - title: "Friderich Just Riedel Weiland K. K. Raths, sämmtliche Schriften. Zweyter Theil. Satyren. Wien: Kurzbek 1787, S. 466–488"
+    url: https://books.google.com/books?id=8_M6AAAAcAAJ&pg=PA466
+comments:
+  - "Vermerkt auf der Titelseite: »(Zum Lesen, nicht zum Aufführen.)«"
+cast:
+  - name: Sack,
+    role: ein Kaufmann.
+    gender: m
+  - name: Mathanasius,
+    role: ein Gelehrter.
+    gender: m
+  - name: Arnold,
+    role: ein Genealogist.
+    gender: m
+  - name: Orthal,
+    role: ein Schreibmeister.
+    gender: m
+  - name: Pimper (Frau),
+    role: eine Poetin.
+    gender: f
+  - name: Greiff,
+    role: ein alter Kaufmannsdiener.
+    gender: m
 ---
 id: ein002377
 slug: riedinger-ariadne-und-bacchus
@@ -86121,7 +86428,7 @@ editions:
   - title: "Den Bühnen gegenüber als Manuscript gedruckt. Zweite Auflage. Hamburg: Verlags-Comptoir [ohne Jahr]."
     url: https://books.google.com/books?id=hGt51MOh5fwC&pg=PA1
 reviews:
-  - "Der Sammler. Ein Unterhaltungsblatt für alle Ständen. 38. Jahrgang, No. 14 (24. Jänner 1846), [S. 55](https://books.google.com/books?id=erxaAAAAcAAJ&pg=PA55)."
+  - "Der Sammler. Ein Unterhaltungsblatt für alle Stände. 38. Jahrgang, No. 14 (24. Jänner 1846), [S. 55](https://books.google.com/books?id=erxaAAAAcAAJ&pg=PA55)."
 cast:
   - name: Mutter Anton.
     gender: f
@@ -86454,6 +86761,48 @@ settings:
       wikidataId: Q47465
   - description: >-
       Ein Saal im Wirthshause. – Mittelthür. – Seitenthüren rechts und links in der dritten Coulisse und in der zweiten Coulisse rechts. Links in der ersten Coulisse eine Balconthür, daneben ein Camin. Weiter nach vorne ein kleiner Schreibtisch, worauf eine Zeitung. Rechts ein Canapee.
+---
+id: ein002808
+slug: riese-jean-und-lucas
+author:
+  name: Riese, Friedrich Wilhelm
+  pseudonym: W. Friedrich
+  wikidata: Q85481
+title: Jean und Lucas
+subtitle: Schwank in einem Aufzuge nach Nyon
+numOfScenes: 21
+yearPrinted: 1862
+premiered: 1847-03-11
+formalia:
+  - Prosa
+basedOn:
+  - brisebarre-nyon-roch-et-luc
+editions:
+  - title: "Hamburg: Verlags-Comptoir 1862"
+    url: https://books.google.com/books?id=k0E3SDZlxkUC&printsec=frontcover
+cast:
+  - group:
+      - name: Jean Thierry,
+        role: ehemaliger Schiffscapitän,
+        gender: m
+      - name: Lucas Thierry,
+        role: sein Bruder,
+        gender: m
+    role: Schloßbewohner.
+  - name: Ignaz,
+    role: ihr Secretair.
+    gender: m
+  - name: Blanche,
+    role: ihre Nichte.
+    gender: f
+  - name: Zwei Diener.
+    isGroup: true
+    gender: m
+settings:
+  - description: >-
+      Scene: auf einem Schloße in der Bretagne.
+    location:
+      wikidataId: Q12130
 ---
 id: ein001778
 slug: riese-koeck-und-guste
@@ -87382,12 +87731,12 @@ editions:
     url: https://books.google.com/books?id=K2tVAAAAcAAJ&pg=PA1
 comments:
   - "Grundgerüst übernommen aus Sébastien-Roch Nicolas de Chamforts »Le marchand de Smyrne«."
-  - "Die Vorlage stammt laut »Almanach der deutschen Musen auf das Jahr 1772«, [S. 154,](https://books.google.com/books?id=8WBeAAAAcAAJ&pg=PA154) vom russischen Schauspieler »Mitrewsky« aus St. Petersburg, wurde aber neben Schischkow auch [Vladimir I. Lukin](http://lib.pushkinskijdom.ru/Default.aspx?tabid=1139) zugeschrieben."
+  - "Die Vorlage stammt laut »Almanach der deutschen Musen auf das Jahr 1772«, [S. 154,](https://books.google.com/books?id=8WBeAAAAcAAJ&pg=PA154) vom russischen Schauspieler »Mitrewsky« aus St. Petersburg, wurde aber neben Schischkow auch [Vladimir I. Lukin](https://lib.pushkinskijdom.ru/Default.aspx?tabid=1139) zugeschrieben."
 keywords:
   - Krieg
   - Christensklaven
   - Sklaverei
-  - russisch-türkische Kriege
+  - Russisch-Türkische Kriege
   - Religion
   - Islam
   - Christentum
@@ -88298,6 +88647,47 @@ settings:
   - description: Der Schauplatz ist in Pavia, in einer Gallerie, bey Don Ambrosio.
     location:
       wikidataId: Q6259
+---
+id: ein002810
+slug: saam-darthula
+author:
+  name: Saam, Friedrich
+  wikidata: Q94891443
+title: Darthula
+subtitle: Ein Originaltrauerspiel in einem Aufzuge
+numOfScenes: 15
+yearPrinted: 1781
+editions:
+  - title: "Frankfurt und Leipzig [= Salzburg] 1781"
+    url: https://books.google.com/books?id=Xxsk6N9k3y8C&printsec=frontcover
+comments:
+  - "Einakterhinweis in Meusel 1812, [S. 5](https://books.google.com/books?id=fiUwAAAAYAAJ&pg=PA5), und in Goedeke 1893, [S. 361](https://books.google.com/books?id=i0RV3CUu6DMC&pg=PA361)."
+cast:
+  - name: Colmal.
+    gender: m
+  - name: Normack.
+    gender: m
+  - name: Darthula.
+    gender: f
+  - name: Lamchor.
+    gender: m
+  - name: Nathos.
+    gender: m
+  - name: Rhyno.
+    gender: m
+  - name: Huldath.
+    gender: m
+  - name: Altan.
+    gender: m
+  - name: Cairbar.
+    gender: m
+  - name: Bote des Cairbars.
+    gender: m
+settings:
+  - description: >-
+      Die Handlung geht vor am Gestade der Insel Erin.
+    location:
+      wikidataId: Q22890
 ---
 id: ein001818
 slug: sailer-die-schwaebischen-drey-koenige
@@ -89583,7 +89973,7 @@ subtitle: Lustspiel in Einem Aufzuge
 numOfScenes: 4
 yearPrinted: 1826
 formalia:
-  - Verse (gereimte Jamben)
+  - gereimte jambische Verse
 editions:
   - title: "Thalia. Almanach dramatischer Spiele für das Jahr 1826. Von S. W. Schiessler. Prag: Buchler und Stephani; Wien: Mayer; Freiburg im Breisg.: Herder 1826, S. 1–44"
     url: https://books.google.com/books?id=umpWAAAAcAAJ&pg=PA1
@@ -89757,7 +90147,7 @@ reviews:
   - "Innsbrucker Nachrichten. No. 243 (Dienstag, 22. Oktober 1867), [S. 2258](https://books.google.com/books?id=TnGyRt8tbhgC&pg=PA2258)."
 comments:
   - "Autorschaft nicht geklärt."
-  - "Theaterzettel: [München 1849](https://books.google.com/books?id=EzJDAAAAcAAJ&pg=RA9-PA5), [Prag 1856](https://www.digitale-sammlungen.de/de/view/bsb10485316?page=772), [München 1858](https://books.google.com/books?id=w39EAAAAcAAJ&pg=PA2236), [Wien 1892](http://www.archivinformationssystem.at/detail.aspx?ID=2693801)."
+  - "Theaterzettel: [München 1849](https://books.google.com/books?id=EzJDAAAAcAAJ&pg=RA9-PA5), [Prag 1856](https://www.digitale-sammlungen.de/de/view/bsb10485316?page=772), [München 1858](https://books.google.com/books?id=w39EAAAAcAAJ&pg=PA2236), [Wien 1892](https://www.archivinformationssystem.at/detail.aspx?ID=2693801)."
   - "Auch unter dem Titel »Ein kleiner Schwindel, oder: Die lebendig todten Eheleute. Schwank mit Gesang in 1 Akt« (laut [Zensurexemplar Berlin 1879](https://www.archivportal-d.de/item/76IEFIPGRVJX5ZLNL22F5PN52AA4H6PR))."
   - "Auch mit dem Untertitel [»Ein komisches Nachspiel oder auch eine Einlage zu einem Quodlibet«](https://books.google.com/books?id=2RY7w4gK1R0C&pg=PA91)."
   - "Neubearbeitung 1875: [»Die lebendig-todten Eheleute. Neue Bearbeitung der alten Wiener Localposse gleichen Titels von Johann Ludwig Weber«](https://books.google.com/books?id=it9PHkALGQAC&pg=PA5)."
@@ -90457,7 +90847,7 @@ editions:
   - title: "Dramatisches Scherflein, ein Taschenbuch für die Bühne. Von Johann Friedrich Schink. Lüneburg: Herold und Wahlstab 1810 [d. i. 1809], S. 1–91"
     url: https://books.google.com/books?id=NoVlAAAAcAAJ&pg=PA9
   - title: "[Augsburg: Stage 1814]"
-    url: http://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb10118756-3
+    url: https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb10118756-3
 comments:
   - "Im [Vorbericht](https://books.google.com/books?id=NoVlAAAAcAAJ&pg=PA7): »Zu dem Lustspiele: *die Schriftstellerin*, gab mir ein größeres französisches Stück, ich glaube der *Connoisseur*, die erste Idee; aber weiter auch nichts. Fabel, Charakter und Dialog sind *mein* Eigenthum.«"
   - "Analyse vgl. Nils Gelker: [Eine dichtende Frau auf romantischen Abwegen – Johann Friedrich Schinks Lustspiel *Die Schriftstellerin* (1810) als Typenkomödie und Romantik-Satire.](https://www.peterlang.com/view/9783631782682/chapter-11.xhtml) In: Bernhard Jahn und Alexander Košenina (Hg.): [Johann Friedrich Schink. Dramaturg – Bühnendichter – Theaterkritiker.](https://doi.org/10.3726/b15331) Berlin u.a.: Lang 2019."
@@ -91015,11 +91405,7 @@ editions:
   - title: "Berlin: De Gruyter 1962, S. 39–70"
     url: https://doi.org/10.1515/9783110828252-003
 comments:
-  - >
-    Im [13. Stück](https://projekt-gutenberg.org/authors/gotthold-ephraim-lessing/books/gotthold-ephraim-lessing-hamburgische-dramaturgie/chapter/15/)
-    der »Hamburgischen Dramaturgie«: »unstreitig unser bestes komisches
-    Original, das in Versen geschrieben ist«. – Titel sollte ursprünglich »Die
-    Bildsäule« lauten.
+  - "Im [13. Stück](https://projekt-gutenberg.org/authors/gotthold-ephraim-lessing/books/gotthold-ephraim-lessing-hamburgische-dramaturgie/chapter/15/) der »Hamburgischen Dramaturgie«: »unstreitig unser bestes komisches Original, das in Versen geschrieben ist«. – Titel sollte ursprünglich »Die Bildsäule« lauten."
   - 1762 auch unter dem Titel »Die Stumme Schönheit. Ein Lustspiel in Versen«.
   - "1783 von Johann Karl Lotich adaptiert für seinen Einakter [»Der glükliche Tausch«](lotich-der-gluekliche-tausch)."
 keywords:
@@ -91558,7 +91944,7 @@ editions:
 keywords:
   - Eheanbahnung
   - Geld
-  - Selbstmord
+  - Suizid
 cast:
   - name: Jaques Splin,
     role: ein reicher Engeländer.
@@ -93003,6 +93389,17 @@ settings:
     location:
       wikidataId: Q13950
 ---
+id: ein002811
+slug: schnezler-der-riss-zum-koelner-dome
+author:
+  name: Schnezler, August
+  wikidata: Q763871
+title: Der Riß zum Kölner Dome
+subtitle: Festspiel in einem Akte
+yearPrinted: 1842
+editions:
+  - title: "Der Riß zum Kölner Dome. Festspiel in einem Akte. Nebst einem Prolog von A. Nodnagel. Darmstadt: Pabst 1842"
+---
 id: ein001924
 slug: both-der-oberst-von-18-jahren
 author:
@@ -94112,6 +94509,8 @@ yearPrinted: 1789
 premiered: 1788-10-20
 formalia:
   - Prosa
+basedOn:
+  - marivaux-l-heritier-de-village
 dictionaries:
   - name: bibliographia
     pages: 2. Abteilung, Band 30, S. 469–470
@@ -94515,7 +94914,7 @@ dictionaries:
   - name: bibliographia
     pages: 2. Abteilung, Band 28, S. 308
 editions:
-  - title: "Wien 1780"
+  - title: "Wien 1782"
     url: https://books.google.com/books?id=E-XqdEQfEm0C&printsec=frontcover
 cast:
   - name: Madam Wahlmann.
@@ -94922,7 +95321,7 @@ comments:
 keywords:
   - Schicksalsdrama
   - Parodie
-  - Soldat
+  - Soldatenstück
   - Heimkehr-Motiv
 cast:
   - name: Wolf,
@@ -96025,7 +96424,7 @@ numOfScenes: 7
 yearPrinted: 1833
 premiered: 1831-03-07
 formalia:
-  - vierhebige gereimte jambische Verse
+  - vierhebige gereimte Jamben
 editions:
   - title: "Aurora. Taschenbuch für das Jahr 1833. Herausgegeben von Johann Gabriel Seidl. Neunter Jahrgang. Wien: Buchholz [1833], S. 81–115"
     url: https://www.digitale-sammlungen.de/view/bsb10104863?page=119
@@ -96164,7 +96563,7 @@ subtitle: Trauerspiel in Einem Aufzuge
 numOfScenes: 10
 yearPrinted: 1830
 formalia:
-  - vierhebige trochäische Verse
+  - vierhebige Trochäen
 editions:
   - title: "Aurora. Taschenbuch für das Jahr 1830. Herausgegeben von Johann Gabriel Seidl. Siebenter Jahrgang. Wien: Buchholz [1830], S. 3–48"
     url: https://viewer.onb.ac.at/1026BDDB/45
@@ -96911,7 +97310,7 @@ editions:
 comments:
   - Im Personenverzeichnis fehlt die Figur Ebn Jahia (Arzt).
 keywords:
-  - Ritterstück
+  - Ritterdrama
 cast:
   - name: König René,
     role: Graf von Provence.
@@ -98169,11 +98568,12 @@ yearPrinted: 1831
 premiered: 1829-03-14
 formalia:
   - Prosa
+basedOn:
+  - de-villeneuve-vanderburch-de-forges-henri-iv-en-famille
 editions:
   - title: "Bühnen-Repertoir des Auslandes: Frankreichs, Englands, Italiens, Spaniens. Band II, No. 9. Berlin: Hayn 1831, S. 127–136"
     url: https://books.google.com/books?id=elBcAAAAcAAJ&pg=PA127
 comments:
-  - "Bearbeitung des Originals: Ferdinand de Villeneuve, Louis-Émile Vanderburch und Auguste Pittaud de Forges: [»Henri IV en famille. Comédie-vaudeville en un acte«](https://books.google.com/books?id=M_9RAAAAcAAJ&printsec=frontcover)."
   - "Anmerkung im [Anhang](https://books.google.com/books?id=elBcAAAAcAAJ&pg=PA136): »Das Stück spielt drei Viertelstunden. […] Es ist eines der vielen Stücke, in denen Heinrich des IVten Grossthaten oder Privatleben glücklich für die Bühne benutzt ist. – Wer hat wohl die Anecdote, die dem Ganzen zum Grunde liegt, nicht schon gehört?«"
 cast:
   - name: Heinrich IV.,
@@ -98540,7 +98940,7 @@ subtitle: Ein Lustspiel in einem Aufzuge
 numOfScenes: 10
 yearPrinted: 1808
 formalia:
-  - jambische gereimte Verse
+  - gereimte jambische Verse
 editions:
   - title: "Lustspiele von Freyherrn von Steigentesch. Erster Theil. Wien und Triest: Geistinger 1808, S. 279–343"
     url: https://books.google.com/books?id=npio_unowQwC&pg=PA279
@@ -100422,7 +100822,7 @@ editions:
 keywords:
   - Eheanbahnung
   - Geld
-  - Selbstmord
+  - Suizid
 cast:
   - name: Jakob Splin,
     role: ein reisender Engländer.
@@ -100495,7 +100895,7 @@ formalia:
   - Prosa
 editions:
   - title: "Mainz: Müller 1830"
-    url: http://resolver.sub.uni-goettingen.de/purl?PPN1810827426
+    url: https://resolver.sub.uni-goettingen.de/purl?PPN1810827426
 cast:
   - name: Professor Klugmann.
     gender: m
@@ -100613,7 +101013,7 @@ formalia:
   - Prosa
 editions:
   - title: "Mainz: Müller 1830"
-    url: http://resolver.sub.uni-goettingen.de/purl?PPN1810826225
+    url: https://resolver.sub.uni-goettingen.de/purl?PPN1810826225
 cast:
   - name: Graf von Steinau,
     role: Minister.
@@ -102691,7 +103091,7 @@ editions:
   - title: "Gesänge zu dem Schäferspiele: Nachtigall und Raabe, in einem Aufzuge. [Ca. 1818]"
     url: https://books.google.com/books?id=A4gFTFLIx7MC&printsec=frontcover
   - title: "Arien und Gesänge von: Nachtigall und Rabe. Schäferspiel in einem Aufzuge, frei nach Lafontaine und Etienne. Berlin 1819"
-    url: http://www.donjuanarchiv.at/de/sammlungen/biblioteca-ernestea-sezzatense/deutschland/nachtigall-und-rabe/bild/3.html
+    url: https://www.donjuanarchiv.at/de/sammlungen/biblioteca-ernestea-sezzatense/deutschland/nachtigall-und-rabe/bild/3.html
   - title: "Nachtigall und Rabe. Ein Schäferspiel nach Lafontaine und Etienne. In Musik gesetzt und für das Piano-Forte eingerichtet von Hrn. Joseph Weigl. Wien: k.-k. Hoftheater-Musik-Verlag [ca. 1819]"
     url: https://nbn-resolving.de/urn:nbn:de:bsz:31-53943
 ids:
@@ -103577,8 +103977,8 @@ editions:
 comments:
   - "Hinweis im [Vorwort](https://sammlungen.ulb.uni-muenster.de/hd/content/pageview/2481657): Dieser Einakter gehöre zu den Erstlingswerken des Autors."
 keywords:
-  - Ritterstück
-  - Selbstmord
+  - Ritterdrama
+  - Suizid
 cast:
   - name: Kunigunde,
     role: Gräfinn von Kynast.
@@ -104267,6 +104667,8 @@ cast:
   - name: Liese,
     role: Magd.
     gender: f
+settings:
+  - description: "[Berlin.]"
     location:
       wikidataId: Q64
 ---
@@ -104616,7 +105018,7 @@ numOfScenes: 9
 yearPrinted: 1817
 premiered: 1816-04-01
 formalia:
-  - jambische gereimte Verse
+  - gereimte jambische Verse
 dictionaries:
   - name: corvey
     pages: S. 380
@@ -105219,7 +105621,7 @@ formalia:
   - Prosa
 editions:
   - title: "Berlin: Birnstiel 1793"
-    url: http://digitale-bibliothek-mv.de/viewer/resolver?urn=urn:nbn:de:gbv:9-g-4906187
+    url: https://digitale-bibliothek-mv.de/viewer/resolver?urn=urn:nbn:de:gbv:9-g-4906187
 cast:
   - name: Der Präsident.
     gender: m
@@ -106099,7 +106501,7 @@ subtitle: Ästhetisch Kunstspiel in einem Aufzug
 numOfScenes: 4
 yearPrinted: 1816
 formalia:
-  - Verse (gereimt)
+  - gereimte Verse
 dictionaries:
   - name: corvey
     pages: S. 414
@@ -107190,7 +107592,7 @@ settings:
       wikidataId: Q23482
 ---
 id: ein002222
-slug: wagner-die-koeningskroenung
+slug: wagner-die-koenigskroenung
 author:
   name: Wagner, Heinrich Leopold
   wikidata: Q62880
@@ -108449,7 +108851,7 @@ editions:
   - title: "Wien: Trattner 1773"
     url: https://books.google.com/books?id=-yJVAAAAcAAJ&printsec=frontcover
 keywords:
-  - Selbstmord
+  - Suizid
   - Lotto
   - Heimkehr-Motiv
 ids:
@@ -109258,7 +109660,7 @@ dictionaries:
   - name: bibliographia
     pages: 2. Abteilung, Band 21, S. 483
 comments:
-  - "Bei Meyer wird die Textgrundlage noch unter die Anonyme sortiert. Als Autor haben wir Christian Felix Weiße erschlossen; von ihm kursierte ein gleichnamiges »Lustspiel in einem Aufzug (Manuskript, um 1750)« (vgl. »Lessing. Gespräche, Begegnungen, Lebenszeugnisse. Teil 2. Kamenz: Lessing-Museum 2005, S. 790). Lessing habe mehrere von Weißes Stücken 1756 mit auf Reisen genommen, um sie mit Ekhof zu diskutieren (vgl. August Wolfrom: Lessing und das Drama. Magdeburg: Heinrichshofen 1860, [S. 16](https://books.google.com/books?id=mbg8AAAAYAAJ&pg=RA1-PA16))."
+  - "Bei Meyer wird die Textgrundlage noch unter die Anonyme sortiert. Als Autor haben wir Christian Felix Weiße erschlossen; von ihm kursierte ein gleichnamiges »Lustspiel in einem Aufzug (Manuskript, um 1750)« (vgl. Lessing. Gespräche, Begegnungen, Lebenszeugnisse. Teil 2. Kamenz: Lessing-Museum 2005, S. 790). Lessing habe mehrere von Weißes Stücken 1756 mit auf Reisen genommen, um sie mit Ekhof zu diskutieren (vgl. August Wolfrom: Lessing und das Drama. Magdeburg: Heinrichshofen 1860, [S. 16](https://books.google.com/books?id=mbg8AAAAYAAJ&pg=RA1-PA16))."
 cast:
   - name: Der Baron.
     gender: m
@@ -109410,7 +109812,7 @@ yearPrinted: 1777
 formalia:
   - Prosa
 basedOn:
-  - Carmontelle
+  - carmontelle-la-recommandation
 dictionaries:
   - name: bibliographia
     pages: 2. Abteilung, Band 26, S. 572
@@ -110079,7 +110481,7 @@ settings:
       Der Schauplatz ist in einer Wüste.
 ---
 id: ein002284
-slug: weisse-juliane-der-der-triumph-der-unschuld
+slug: weisse-juliane-oder-der-triumph-der-unschuld
 author:
   name: Weiße, Christian Felix
   wikidata: Q68815
@@ -111146,7 +111548,7 @@ subtitle: Drama in einem Acte und in Versen
 numOfScenes: 10
 yearPrinted: 1838
 formalia:
-  - jambische vierhebige gereimte Verse
+  - vierhebige gereimte Jamben
 editions:
   - title: "Dramatische Beyträge. Von Joseph Wertheimer. Wien: Gerold 1838, S. 315–353"
     url: https://books.google.com/books?id=TzFdAAAAcAAJ&pg=PA315
@@ -112219,7 +112621,7 @@ comments:
 reviews:
   - "Repertorium der gesammten deutschen Literatur. Sechster Band. Leipzig: Brockhaus 1835, [S. 481](https://books.google.com/books?id=MtRGAAAAcAAJ&pg=PA481)."
 keywords:
-  - Selbstmord
+  - Suizid
   - Rache
   - tragischer Ausgang
 cast:
@@ -112638,7 +113040,7 @@ reviews:
   - "Leipziger Kunstblatt, insbesondere für Theater und Musik. No. 64 (Sonnabends, den 7. Februar 1818), [S. 268](https://books.google.com/books?id=P3JvPLsSrh4C&pg=PA268)."
   - "Abend-Zeitung. Nr. 301 (Freitag, am 18. December, 1818), [unpag.](https://books.google.com/books?id=A0P1xXk9QqEC&pg=RA46-PT1)"
 keywords:
-  - Ritterstück
+  - Ritterdrama
   - Sklaverei
   - Freundschaft
 cast:
@@ -112671,12 +113073,10 @@ formalia:
 editions:
   - title: "Jahrbuch deutscher Bühnenspiele. Siebenter Jahrgang, für 1828. Berlin: Vereinsbuchhandlung 1828, S. 75–120"
     url: https://books.google.com/books?id=WXwHAAAAQAAJ&pg=PA75
-comments:
-  - Wolff war Schauspieler in Weimar bei Goethe.
 keywords:
   - Sklaverei
   - Christensklaven
-  - Ritter
+  - Ritterdrama
 cast:
   - name: Zama.
     gender: f
@@ -113177,6 +113577,8 @@ numOfScenes: 25
 yearPrinted: 1834
 formalia:
   - Prosa
+basedOn:
+  - heiberg-hofsorgen-eller-testamentet
 editions:
   - title: "Sämmtliche dramatische Werke von F. W. Ziegler. Siebenzehnter Band. Wien: Lechner 1834, S. 107–160"
     url: https://books.google.com/books?id=g65SaH2fXGMC&pg=PA107
@@ -113543,6 +113945,45 @@ cast:
 settings:
   - description: >-
       Garten mit einer Laube, Rasenbänke und Blumenbeeten. Im Hintergrunde eine Thür auf die Straße.
+---
+id: ein002813
+slug: zierrath-indienne-und-zephirin
+author:
+  name: Zierrath, F. W.
+title: Indienne und Zephirin
+subtitle: Vaudeville in einem Akt, mit freier Benutzung französischer Sujets
+premiered: 1843-09-15
+basedOn:
+  - bayard-dumanoir-indiana-et-charlemagne
+reviews:
+  - "Allgemeine Theaterzeitung. Originalblatt für Kunst, Literatur, Musik, Mode und geselliges Leben. Nro. 223 (Wien, Montag den 18. September 1843), [S. 979](https://books.google.com/books?id=LI0bN2IT6-4C&pg=PA979)."
+  - "Der Sammler. Ein Unterhaltungsblatt für alle Stände. 35. Jahrgang, No. 149 (Wien, Montag den 18. September 1843), [S. 602–603](https://books.google.com/books?id=0bxaAAAAcAAJ&pg=PA602)."
+  - "Wiener Zuschauer. Nr. 116 (Mittwoch, den 27. September 1843), [S. 1230](https://books.google.com/books?id=TFdZAAAAcAAJ&pg=PA1230)."
+  - "Der Sammler. Ein Unterhaltungsblatt für alle Stände. 35. Jahrgang, No. 161 (Wien, Montag den 9. Oktober 1843), [S. 650](https://books.google.com/books?id=0bxaAAAAcAAJ&pg=PA650)."
+  - "Oesterreichisches Theater- und Musik-Album zur Förderung dramaturgischer und musikalischer Interessen. Nr. 87 (Am 21. Juli 1847), [S. 348](https://books.google.com/books?id=tSITAXnlNrgC&pg=PA348)."
+  - "Bohemia. Nro. 116 (22. Juli 1847), [unpag.](https://books.google.com/books?id=cbdMAAAAcAAJ&pg=RA7-PA21-IA1)"
+  - "Dresdner Journal. Herold für sächsische und deutscher Interessen. No. 155 (Sonnabend, 2. September 1848), [S. 1242](https://books.google.com/books?id=Yb9dAAAAcAAJ&pg=PA1242)."
+comments:
+  - Die Inszenierung am Theater an der Wien erfolgte in zwei Aufzügen/Abteilungen.
+  - "Übersetzer ›Zierrath‹ nicht identifiziert, womöglich ein Pseudonym."
+  - "Theaterzettel: [Hamburg 1845](https://www.stadttheater.uni-hamburg.de/system/files/1845-08-09.pdf)."
+cast:
+  - name: Zephirin,
+    role: ein Tanzmeister in Paris.
+    gender: m
+  - name: Indienne,
+    role: eine Nähterin.
+    gender: f
+  - name: Eine Gerichtsperson.
+    gender: m
+  - name: Gerichtsdiener und Gläubiger.
+    isGroup: true
+    gender: m
+settings:
+  - description: >-
+      Ort der Handlung: Paris.
+    location:
+      wikidataId: Q90
 ---
 id: ein002401
 slug: zimdar-der-entschluss
@@ -114088,7 +114529,7 @@ dictionaries:
 editions:
   - title: "Leipzig und Frankfurt an der Oder: Apitz [1796]"
 comments:
-  - "Meyer nennt als Autor [Nikolaus Müller](https://de.wikipedia.org/wiki/Nikolaus_Müller_(Künstler)). Zu dieser falschen Zuschreibung vgl. Werner Ort: Zschokke-Drama als Vorgabe für Kleists »Zerbrochenen Krug«? In: Heinrich-Zschokke-Brief Nr. 6 (Juni 2006), [S. 16–19](http://www.heinrichzschokke.ch/wp-content/uploads/2014/10/Zschokke-Brief-6.pdf#page=17)."
+  - "Meyer nennt als Autor [Nikolaus Müller](https://de.wikipedia.org/wiki/Nikolaus_Müller_(Künstler)). Zu dieser falschen Zuschreibung vgl. Werner Ort: Zschokke-Drama als Vorgabe für Kleists »Zerbrochenen Krug«? In: Heinrich-Zschokke-Brief Nr. 6 (Juni 2006), [S. 16–19](https://www.heinrichzschokke.ch/wp-content/uploads/2014/10/Zschokke-Brief-6.pdf#page=17)."
 keywords:
   - Französische Revolution
 cast:
@@ -114325,7 +114766,7 @@ comments:
   - Im Original drei Akte und mehrere Nebenfiguren.
   - Auch mit dem Untertitel »Ein Lustspiel in einem Aufzuge. Von Molieres« (1806).
 keywords:
-  - Satire über Ärzte
+  - Arztsatire
 cast:
   - name: Herr Baker,
     role: ein Kaufmann.
