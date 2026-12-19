@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gexf xmlns="http://gexf.net/1.2" version="1.2">
-  <meta lastmodifieddate="2026-12-18T14:41:48.163Z">
+  <meta lastmodifieddate="2026-12-18T21:54:00.663Z">
     <creator>einakter.dracor.org</creator>
     <description>Einakter translators network</description>
   </meta>
@@ -1117,7 +1117,7 @@
           <attvalue for="translated-author" value="true"/>
         </attvalues>
       </node>
-      <node id="Q132883670" label="Q132883670">
+      <node id="Q132883670" label="Louis-Jean-François Collet">
         <attvalues>
           <attvalue for="gender" value="male"/>
           <attvalue for="translator" value="false"/>
@@ -1152,7 +1152,7 @@
           <attvalue for="translated-author" value="true"/>
         </attvalues>
       </node>
-      <node id="Q133877043" label="K. F. W. Fleischer">
+      <node id="Q55089190" label="Karl Friedrich Wilhelm Fleischer">
         <attvalues>
           <attvalue for="gender" value="male"/>
           <attvalue for="translator" value="true"/>
@@ -2650,7 +2650,7 @@
           <attvalue for="translated-author" value="true"/>
         </attvalues>
       </node>
-      <node id="Q213705" label="Johann Adolf Scheibe">
+      <node id="Q213705" label="Johann Adolph Scheibe">
         <attvalues>
           <attvalue for="gender" value="male"/>
           <attvalue for="translator" value="true"/>
@@ -2874,7 +2874,7 @@
           <attvalue for="translated-author" value="false"/>
         </attvalues>
       </node>
-      <node id="Q55126925" label="Karl Stawinsky">
+      <node id="Q55126925" label="Carl Stawinsky">
         <attvalues>
           <attvalue for="gender" value="male"/>
           <attvalue for="translator" value="true"/>
@@ -3438,7 +3438,7 @@
       <edge id="Q108613352|Q319261" source="Q108613352" target="Q319261" weight="1"/>
       <edge id="Q108613352|Q2074119" source="Q108613352" target="Q2074119" weight="1"/>
       <edge id="Q94839946|Q3185843" source="Q94839946" target="Q3185843" weight="1"/>
-      <edge id="Q133877043|Q98823920" source="Q133877043" target="Q98823920" weight="1"/>
+      <edge id="Q55089190|Q98823920" source="Q55089190" target="Q98823920" weight="1"/>
       <edge id="Q105070556|Q21543427" source="Q105070556" target="Q21543427" weight="1"/>
       <edge id="Q95146517|Q3037277" source="Q95146517" target="Q3037277" weight="1"/>
       <edge id="Q107711915|Q818099" source="Q107711915" target="Q818099" weight="1"/>

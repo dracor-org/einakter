@@ -622,6 +622,8 @@ editions:
 comments:
   - "Für die Ausgabe 1771 überarbeitet: »Besonders ist die Rolle Damis ganz neu bearbeitet, und mehr Wärme, und Handlung hinein gelegt worden.« ([Realzeitung der Wissenschaften, Künste, und der Kommerzien. 30. Stück. Wien: Schulz 1774, S. 481](https://books.google.com/books?id=MQ1fAAAAcAAJ&pg=RA1-PA481)) Ebenda auch der Hinweis auf die Erstaufführung am 19. April 1770."
   - "1775 zur Oper umgearbeitet: [»Der alte Freyer. Eine komische Oper in einem Aufzuge«](https://books.google.com/books?id=0ykWvgAACAAJ&printsec=frontcover)."
+ids:
+  wikidata: Q142825385
 cast:
   - name: Richard.
     gender: m
@@ -2995,6 +2997,7 @@ formalia:
   - Alexandriner
 editions:
   - title: "Taschenbuch dramatisirter Sprüchwörter. Für das Jahr 1835. Zum Gebrauch für gesellige Kreise. Herausgegeben von Pulvermacher. Berlin: Natorff 1835, S. 27–46"
+    url: https://resolver.staatsbibliothek-berlin.de/SBB00038B6C00010035
 cast:
   - name: Klara.
     gender: f
@@ -4868,7 +4871,7 @@ dictionaries:
     pages: 2. Abteilung, Band 32, S. 278
 editions:
   - title: "Annalen des Theaters. Erstes Bändchen. Hamburg: Treder 1793, S. 107–111"
-    url: http://resolver.staatsbibliothek-berlin.de/SBB00025A1200010111
+    url: https://resolver.staatsbibliothek-berlin.de/SBB00025A1200010111
 keywords:
   - Fragment
 settings:
@@ -5187,7 +5190,7 @@ dictionaries:
     pages: 2. Abteilung, Band 14, S. 371–372
 editions:
   - title: "Schauspiele, welche auf der von Sr. Königl. Majestät in Preussen und von Ihro Hochfürstl. Durchl. zu Braunschweig und Lüneburg privilegirten Schönemannischen Schaubühne aufgeführet werden. Vierter Theil. Braunschweig und Leipzig 1749"
-    url: http://resolver.staatsbibliothek-berlin.de/SBB000147E100000000
+    url: https://resolver.staatsbibliothek-berlin.de/SBB000147E100000000
 comments:
   - Reinhart Meyer bringt Johann Tompson (1693–1768) als Verfasser ins Spiel.
   - "Als mögliche Vorlage nennt er Pierre-René Lemonnier: [»Le cadi dupé. Opéra-comique en un acte«](https://books.google.com/books?id=nU4GAAAAQAAJ&printsec=frontcover) (1761), allerdings versehen mit einem Fragezeichen, da es chronologisch nicht hinkommt."
@@ -6188,7 +6191,7 @@ dictionaries:
   - name: bibliographia
     pages: 2. Abteilung, Band 32, S. 30
 comments:
-  - "Aufführungsnachweis in Annalen des Theaters. Zehntes Heft. Berlin: Maurer 1792, [S. 71](http://resolver.staatsbibliothek-berlin.de/SBB00023E4A000A0071)."
+  - "Aufführungsnachweis in Annalen des Theaters. Zehntes Heft. Berlin: Maurer 1792, [S. 71](https://resolver.staatsbibliothek-berlin.de/SBB00023E4A000A0071)."
   - "Anzunehmen, dass es sich bei dem [zwischen 1797 und 1813 ebenfalls in Berlin aufgeführten Stück gleichen Namens](https://berlinerklassik.bbaw.de/nationaltheater/theaterstueck/56) um ebendasselbe handelt. Dort wird Florian als französisches Original angegeben, was mit hoher Wahrscheinlichkeit auch für die Aufführung 1792 galt. Die Berliner Theaterzettel legen durch die Personenverzeichnisse außerdem nahe, dass als Grundlage dieser Aufführungen die Übersetzung [»Der gutherzige Alte«](anonym-der-gutherzige-alte) (Frankfurt am Main 1789) diente."
 ---
 id: ein000123
@@ -7427,17 +7430,31 @@ id: ein002378
 slug: anonym-der-schatzgraeber-oder-der-geprellte-geizhals
 author:
   pseudonym: Anonym
-title: Der Schatzgräber oder Der geprellte Geizhals
-subtitle: Lustspiel in einem Aufzug
-yearPrinted: 1799
+title: "Der Schatzgräber, oder: Der geprellte Geizhals"
+subtitle: Lustspiel nach dem Französischen in 1 Act (Manuscript)
+premiered: 1807-10-07
 basedOn:
   - hoffman-le-tresor-suppose
-editions:
-  - title: "Breslau: Meyer 1799"
 comments:
-  - "Bibliografische Angaben aus David G. John: The German Nachspiel in the Eighteenth Century. University of Toronto Press 1991, S. 373. ([doi:10.3138/9781442675308](https://doi.org/10.3138/9781442675308))"
+  - "Die Angabe einer Druckausgabe »Breslau: Meyer, 1799« scheint falsch zu sein; sie findet sich in David G. John: The German Nachspiel in the Eighteenth Century. University of Toronto Press 1991, S. 373. ([doi:10.3138/9781442675308](https://doi.org/10.3138/9781442675308)) Vielleicht beruht sie auf einer Verwechslung mit C. A. Herbsts Posse [»Die Schatzgräber«](herbst-die-schatzgraeber), die 1798 im genannten Verlagshaus erschienen ist."
+  - "Die Angabe zur Aufführung 1807 stammt aus der [Bremer Theaterzettelsammlung](https://brema.suub.uni-bremen.de/suubtheater/periodical/titleinfo/1689147)."
 ids:
   weber: A021412
+cast:
+  - name: Geronde.
+    gender: m
+  - name: Lucille,
+    role: dessen Nichte.
+    gender: f
+  - name: Lisette,
+    role: deren Kammermädchen.
+    gender: f
+  - name: Dorval,
+    role: Liebhaber der Lucille.
+    gender: m
+  - name: Crispin,
+    role: dessen Diener.
+    gender: m
 ---
 id: ein000149
 slug: anonym-der-schoene-geist
@@ -12357,7 +12374,7 @@ dictionaries:
     pages: 2. Abteilung, Band 26, S. 539–540
 editions:
   - title: "Wien: Jahn 1777"
-    url: http://resolver.staatsbibliothek-berlin.de/SBB0000AA1600000000
+    url: https://resolver.staatsbibliothek-berlin.de/SBB0000AA1600000000
 cast:
   - name: Herr von Dolberg.
     gender: m
@@ -13942,7 +13959,8 @@ author:
 title: Friz und Hännßgen, oder Die Milch-Brüder
 subtitle: Ein Lustspiel, in einem Aufzug
 numOfScenes: 23
-premiered: 1783-04-21
+yearPrinted: 1785
+premiered: 1785
 formalia:
   - Prosa
 basedOn:
@@ -13951,8 +13969,13 @@ dictionaries:
   - name: bibliographia
     pages: 2. Abteilung, Band 29, S. 174
 editions:
-  - title: "Strasburg: Akademische Buchhandlung [ohne Jahr]"
+  - title: "Strasburg: Akademische Buchhandlung [1785]"
     url: https://books.google.com/books?id=yh5IAAAAcAAJ&printsec=frontcover
+comments:
+  - Meyer nennt als Datum der Mannheimer Aufführung den 21. April 1783 und beruft sich dabei auf [Walter 1899, S. 313](https://archive.org/details/archivundbiblio01waltgoog/page/315/mode/1up); dort wird sie aber auf den 21. April 1789 datiert, bei Meyer handelt es sich also um einen Typo.
+  - "Das ermittelte Erstaufführungsdatum 1785 folgt Mentzel 1893, [S. 121](https://books.google.com/books?id=2RcKAAAAIAAJ&pg=PA121)."
+  - "Das Erscheinungsjahr 1785 folgt der Angabe in Ebeling, Band 3, 1869, [S. 746](https://archive.org/details/10310355bsb/page/746/mode/1up)."
+  - "Theaterzettel: [Hamburg 1789](https://www.stadttheater.uni-hamburg.de/system/files/1789-09-04.pdf)."
 cast:
   - name: Frau von Dalheim.
     gender: f
@@ -14010,7 +14033,7 @@ dictionaries:
     pages: 2. Abteilung, Band 28, S. 92
 editions:
   - title: "Frankfurt am Mayn: Eichenberg 1781"
-    url: http://resolver.staatsbibliothek-berlin.de/SBB000149DB00000003
+    url: https://resolver.staatsbibliothek-berlin.de/SBB000149DB00000003
 comments:
   - "Als Erzählung: 1. »Wie der Allgütige sogar das selbsterwählte Unglück und Verderben eines Menschen zu verhindern weiß«. In: Beyspiele für Traurige und Leidende. Herausgegeben von H. B. Wagnitz. Halle: Gebauer 1791, S. [292–308](https://books.google.com/books?id=CFY9AAAAcAAJ&pg=PA292). – 2. »Die zweifache Rettung«. In: Sommerrosen. Eine Sammlung belehrender Geschichten und Erzählungen, herausgegeben von Franz Seraph Häglsperger. München: Giel 1834, [S. 99–113](https://books.google.com/books?id=nv9PAAAAcAAJ&pg=PA99)."
 cast:
@@ -15243,7 +15266,7 @@ formalia:
   - Prosa
 editions:
   - title: "[Düsseldorf: Schreiner] 1799"
-    url: http://resolver.staatsbibliothek-berlin.de/SBB0000E7A000000003
+    url: https://resolver.staatsbibliothek-berlin.de/SBB0000E7A000000003
 comments:
   - "Vielleicht ist mit der übersetzten »glücklichen Zusammenkunft« [die Ausgabe von 1789](anonym-die-glueckliche-zusammenkunft-1789) gemeint, die als Urheber »F. A. E.« angegeben hatte."
   - "Ort und Verlag ermittelt über die [Metadaten](https://digital.staatsbibliothek-berlin.de/werkansicht?PPN=PPN755410459&view=overview-info) der Staatsbibliothek zu Berlin."
@@ -15300,7 +15323,7 @@ cast:
     gender: m
 settings:
   - description: >-
-      Zimmer, etwa nur zwei Coulissen tief. – In der Mitte des Hintergrundes ein großes Fenster; rechts vom Fenster eine Thüre; links vom Fenster, aber noch an die Wand des Hintergrundes gelehnt, ein Bett mit einer dunkeln Gardine, die von der Decke herab über einen hölzernen Stab schmal herabhängt über das Hinter- und Vordertheil des Bettes, doch so, daß das Bett en face des Publikums und hinten an der Wand ganz offen und unverkleidet ist. – Links vom Bett, der Stubenthüre gegenüber, eine schmale Alkoventhüre. – Neben ihr, dem Zuschauer zu, steht ein Waschtisch, neben dem Bette zu, ein Nachttisch. – Auf der linken Seite des Zuschauers, neben der Stubenthüre, ein kleiner Ofen, daneben an der Mauer ein kleiner Sims, an der Erde, neben dem Ofen, Holz. – Nahe dabei, an die Wand gelehnt, ein Stiefelleisten. – Vor dem Ofen ein Tisch mit einer Decke, darauf ein Schreibzeug, Papier, eine Stange Siegellack, ein Federmesser, ein kleines Lineal, ein Bund geschnittener Federn und eine Taschenuhr in einem Gehäuse. – Neben dem Tische, dem Ofen zu, ein Lehnstuhl, darauf ein Ueberrock; daneben an der Wand, an einem langen Griffe, ein kupfernes Kohlenbecken, welches mit einem kupfernen Deckel zu verschließen ist. Eine kleine eiserne Kohlenschaufel steht dabei. – Mehrere Stühle. – Es ist Nacht, ein ganz matter Lampenschein dämmmert von der Straße herauf an das Fenster. – Auf dem kleinen Nachttisch brennt in einem Gläschen ein Nachtlämpchen. – Auf dem Schreibtische stehen zwei unangezündete Wachslichter.
+      Zimmer, etwa nur zwei Coulissen tief. – In der Mitte des Hintergrundes ein großes Fenster; rechts vom Fenster eine Thüre; links vom Fenster, aber noch an die Wand des Hintergrundes gelehnt, ein Bett mit einer dunkeln Gardine, die von der Decke herab über einen hölzernen Stab schmal herabhängt über das Hinter- und Vordertheil des Bettes, doch so, daß das Bett en face des Publikums und hinten an der Wand ganz offen und unverkleidet ist. – Links vom Bett, der Stubenthüre gegenüber, eine schmale Alkoventhüre. – Neben ihr, dem Zuschauer zu, steht ein Waschtisch, neben dem Bette zu, ein Nachttisch. – Auf der linken Seite des Zuschauers, neben der Stubenthüre, ein kleiner Ofen, daneben an der Mauer ein kleiner Sims, an der Erde, neben dem Ofen, Holz. – Nahe dabei, an die Wand gelehnt, ein Stiefelleisten. – Vor dem Ofen ein Tisch mit einer Decke, darauf ein Schreibzeug, Papier, eine Stange Siegellack, ein Federmesser, ein kleines Lineal, ein Bund geschnittener Federn und eine Taschenuhr in einem Gehäuse. – Neben dem Tische, dem Ofen zu, ein Lehnstuhl, darauf ein Ueberrock; daneben an der Wand, an einem langen Griffe, ein kupfernes Kohlenbecken, welches mit einem kupfernen Deckel zu verschließen ist. Eine kleine eiserne Kohlenschaufel steht dabei. – Mehrere Stühle. – Es ist Nacht, ein ganz matter Lampenschein dämmert von der Straße herauf an das Fenster. – Auf dem kleinen Nachttisch brennt in einem Gläschen ein Nachtlämpchen. – Auf dem Schreibtische stehen zwei unangezündete Wachslichter.
 ---
 id: ein002436
 slug: anonym-nannette-und-babette-oder-die-angehenden-schauspielerinnen
@@ -15755,6 +15778,7 @@ formalia:
   - Alexandriner
 editions:
   - title: "Taschenbuch dramatisirter Sprüchwörter. Für das Jahr 1835. Zum Gebrauch für gesellige Kreise. Herausgegeben von Pulvermacher. Berlin: Natorff 1835, S. 1–25"
+    url: https://resolver.staatsbibliothek-berlin.de/SBB00038B6C00010009
 cast:
   - name: Graf Heilig.
     gender: m
@@ -21243,7 +21267,7 @@ formalia:
   - Blankvers
 editions:
   - title: "Hinterlassene poetische Schriften des Freiherrn Alexander von Blomberg. Berlin: Maurer 1820, S. 1–36"
-    url: http://resolver.staatsbibliothek-berlin.de/SBB000255C500000000
+    url: https://resolver.staatsbibliothek-berlin.de/SBB000255C500000000
 reviews:
   - "Allgemeines Repertorium der neuesten in- und ausländischen Literatur für 1820. Herausgegeben von einer Gesellschaft Gelehrter und besorgt von Christian Daniel Beck. Vierter Band. Leipzig: Cnobloch 1820, [S. 309](https://books.google.com/books?id=pkLKnFJ4HpYC&pg=PA309)."
 cast:
@@ -23930,7 +23954,7 @@ editions:
   - title: "[Ohne Ort: ohne Verlag] 1781"
     url: https://books.google.com/books?id=rqcx7qS__csC&printsec=frontcover
   - title: "Leipzig: Dyk 1790"
-    url: http://resolver.staatsbibliothek-berlin.de/SBB0000D87F00000000
+    url: https://resolver.staatsbibliothek-berlin.de/SBB0000D87F00000000
   - title: "Melodramen. Pilsen und Klattau: Morgensäuler 1791, S. 75–107"
     url: https://books.google.com/books?id=myN_F21a1rYC&pg=PA75
 ids:
@@ -24021,7 +24045,7 @@ editions:
   - title: "Mannheim: Löffler 1789"
     url: https://books.google.com/books?id=GpNIAAAAcAAJ&printsec=frontcover
   - title: "Die Familie von Lindheim. Ein Schauspiel in einem Aufzuge. Mannheim: Löffler 1796"
-    url: http://resolver.staatsbibliothek-berlin.de/SBB0000E79700000005
+    url: https://resolver.staatsbibliothek-berlin.de/SBB0000E79700000005
 keywords:
   - untreuer Ehemann
 cast:
@@ -25297,7 +25321,7 @@ dictionaries:
     pages: 2. Abteilung, Band 28, S. 354
 editions:
   - title: Jerusalem 1783
-    url: http://resolver.staatsbibliothek-berlin.de/SBB000032E500000005
+    url: https://resolver.staatsbibliothek-berlin.de/SBB000032E500000005
 comments:
   - Parodie der biblischen Erzählung »Susanna im Bade«, in der Daniel kein Prophet, sondern Susannas heimlicher Geliebter ist.
   - Verfasserschaft nicht abschließend geklärt. Auch Karl Riesbeck wird als Autor ins Spiel gebracht.
@@ -32079,7 +32103,7 @@ id: ein000648
 slug: dilg-der-korb
 author:
   name: Dilg, Mathias
-  wikidata: Q108613300
+  wikidata: Q94883763
 title: Der Korb
 subtitle: Lustspiel in einem Aufzuge
 numOfScenes: 19
@@ -34867,7 +34891,7 @@ id: ein000705
 slug: erath-der-schulmeister-in-der-klemme
 author:
   name: Erath, Carl Julius
-  wikidata: Q60830617
+  wikidata: Q60830610
 title: Der Schulmeister in der Klemme
 subtitle: Ein Schwank in Versen in einem Akte
 numOfScenes: 4
@@ -35910,7 +35934,7 @@ id: ein002664
 slug: fleischer-domestikenstreiche
 author:
   name: Fleischer, K. F. W.
-  wikidata: Q133877043
+  wikidata: Q55089190
 title: Domestikenstreiche
 subtitle: Lustspiele in einem Aufzuge
 numOfScenes: 13
@@ -35964,7 +35988,7 @@ cast:
   - name: Graf von Bergen.
     gender: m
   - name: Konrad,
-    role: Bediente des Commmerzienraths.
+    role: Bediente des Commerzienraths.
     gender: m
 settings:
   - description: >-
@@ -38877,7 +38901,7 @@ id: ein002679
 slug: gerhard-wiegenweihe
 author:
   name: Gerhard, Wilhelm
-  wikidata: Q15431461
+  wikidata: Q12750188
 title: Wiegenweihe
 subtitle: Lyrisches Festspiel in einem Aufzug zur Feier der Geburt des Prinzen Albert von Sachsen
 yearPrinted: 1828
@@ -40432,7 +40456,7 @@ dictionaries:
     pages: 2. Abteilung, Band 28, S. 88–89
 editions:
   - title: "Leipzig: Dyk 1781"
-    url: http://resolver.staatsbibliothek-berlin.de/SBB0000BF2A00000000
+    url: https://resolver.staatsbibliothek-berlin.de/SBB0000BF2A00000000
 keywords:
   - Liebesprobe
   - Eifersucht
@@ -47822,7 +47846,7 @@ dictionaries:
     pages: 1. Abteilung, Band 1, S. 316
 editions:
   - title: "Kleine deutsche Theater-Bibliothek. Erstes Bändchen. Breslau: Meyer 1798, S. 1–40"
-    url: http://resolver.staatsbibliothek-berlin.de/SBB00025A1B00010009
+    url: https://resolver.staatsbibliothek-berlin.de/SBB00025A1B00010009
 cast:
   - name: Graf von Hohenstädt.
     gender: m
@@ -47861,7 +47885,7 @@ dictionaries:
     pages: 1. Abteilung, Band 1, S. 316
 editions:
   - title: "Kleine deutsche Theater-Bibliothek. Erstes Bändchen. Breslau: Meyer 1798, S. 83–122"
-    url: http://resolver.staatsbibliothek-berlin.de/SBB00025A1B00010091
+    url: https://resolver.staatsbibliothek-berlin.de/SBB00025A1B00010091
 cast:
   - name: Herr von Rast,
     role: ein alter reicher Guthsbesitzer.
@@ -47902,7 +47926,7 @@ dictionaries:
     pages: 1. Abteilung, Band 1, S. 316
 editions:
   - title: "Kleine deutsche Theater-Bibliothek. Erstes Bändchen. Breslau: Meyer 1798, S. 41–82"
-    url: http://resolver.staatsbibliothek-berlin.de/SBB00025A1B00010049
+    url: https://resolver.staatsbibliothek-berlin.de/SBB00025A1B00010049
 cast:
   - name: Fräulein Agnes von Kronenburg.
     gender: f
@@ -47948,7 +47972,7 @@ dictionaries:
     pages: 1. Abteilung, Band 1, S. 316
 editions:
   - title: "Kleine deutsche Theater-Bibliothek. Erstes Bändchen. Breslau: Meyer 1798, S. 123–162"
-    url: http://resolver.staatsbibliothek-berlin.de/SBB00025A1B00010131
+    url: https://resolver.staatsbibliothek-berlin.de/SBB00025A1B00010131
 cast:
   - name: Frau von Berning,
     role: eine alte Guthsbesitzerin.
@@ -52969,6 +52993,7 @@ editions:
     url: https://books.google.com/books?id=My0WAAAAYAAJ&pg=PA117
 ids:
   weber: A021333
+  wikidata: Q142825280
 comments:
   - Eine einaktige Parodie zu dem Trauerspiel schrieb Stephan Schütze 1824 unter dem Titel [»Die Heimkehr. Lustspiel in einem Act«](schuetze-die-heimkehr).
 keywords:
@@ -54427,7 +54452,7 @@ editions:
   - title: "[Ohne Ort] 1808"
     url: https://books.google.com/books?id=UCw7AAAAcAAJ&printsec=frontcover
   - title: "Theater von Aug. Wilh. Iffland. Erste vollständige Ausgabe. Mit Biographie, Portrait und Facsimile des Verfassers. Einundzwanzigster Band. Wien: Klang 1843, S. 5–44"
-    url: http://resolver.staatsbibliothek-berlin.de/SBB000259D800110009
+    url: https://resolver.staatsbibliothek-berlin.de/SBB000259D800110009
 cast:
   - name: Sainville,
     role: ein junger Oberst, Sohn eines Ministers.
@@ -55397,7 +55422,7 @@ editions:
   - title: "Komisches Theater der Franzosen. Für die Deutschen. Herausgegeben von J. G. Dyk. Zehnter und lezter Theil. Leipzig: Dyk 1786, S. 353–416"
     url: https://books.google.com/books?id=jdtfAAAAcAAJ&pg=PA353
   - title: "Leipzig: Dyk 1789"
-    url: http://resolver.staatsbibliothek-berlin.de/SBB000258C700000005
+    url: https://resolver.staatsbibliothek-berlin.de/SBB000258C700000005
   - title: "J. F. Jüngers sämmtliche Lustspiele. Sechster Band. Wien: Wallishausser 1803"
     url: https://books.google.com/books?id=cMdIAAAAcAAJ&pg=RA3-PA1
 comments:
@@ -64017,7 +64042,7 @@ dictionaries:
     pages: 2. Abteilung, Band 20, S. 279–280
 editions:
   - title: "Fünf ausgesuchte deutsche Lustspiele. Berlin: Pauli 1762, S. 313–344"
-    url: http://resolver.staatsbibliothek-berlin.de/SBB0000BCCD00050000
+    url: https://resolver.staatsbibliothek-berlin.de/SBB0000BCCD00050000
 keywords:
   - Tugendprobe
   - Eheanbahnung
@@ -70779,7 +70804,7 @@ editions:
 comments:
   - "Kein Einakterhinweis im Druck, das Stück wird aber auf Theaterzetteln wiederholt als Einakter angekündigt und in der Forschung stets als Einakter bezeichnet."
   - Lessings letzter Einakter.
-  - "Bodmer schreibt 1760 eine Parodie/Fortsetzung: [»Polytimet. Ein Trauerspiel. Durch Lessings Philotas, oder ungerathenen Helden veranlasset«](http://resolver.staatsbibliothek-berlin.de/SBB0000D7EC00000005)."
+  - "Bodmer schreibt 1760 eine Parodie/Fortsetzung: [»Polytimet. Ein Trauerspiel. Durch Lessings Philotas, oder ungerathenen Helden veranlasset«](https://resolver.staatsbibliothek-berlin.de/SBB0000D7EC00000005)."
 keywords:
   - Heroische Tragödie
 ids:
@@ -72262,7 +72287,7 @@ id: ein001484
 slug: luedemann-der-mystiker-oder-die-schuld
 author:
   name: Lüdemann, Wilhelm von
-  wikidata: Q94831848
+  wikidata: Q1506440
 title: Der Mystiker oder die Schuld
 subtitle: Lustspiel in einem Aufzuge
 numOfScenes: 16
@@ -79388,7 +79413,7 @@ dictionaries:
     pages: 2. Abteilung, Band 33, S. 206–207
 editions:
   - title: "Mannheim: Schwan und Götz 1794"
-    url: http://resolver.staatsbibliothek-berlin.de/SBB0000E26200000005
+    url: https://resolver.staatsbibliothek-berlin.de/SBB0000E26200000005
 cast:
   - name: Salin-Inspector Wiese.
     gender: m
@@ -81822,7 +81847,7 @@ title: Die Verliebte Unschuld
 subtitle: Ein Lustspiel von einem Aufzuge. Aus dem Französischen des Herrn Marin übersetzt
 numOfScenes: 19
 yearPrinted: 1766
-premiered: 1763-05-11
+premiered: 1766-08-28
 formalia:
   - Prosa
 basedOn:
@@ -81835,6 +81860,8 @@ editions:
     url: https://books.google.com/books?id=Q-1YAAAAcAAJ&printsec=frontcover
   - title: "Theatralische Belustigungen. Nach Französischen Mustern. Zwote Sammlung. Frankfurt und Leipzig: Garbe 1766, S. 135–202"
     url: https://books.google.com/books?id=ekbR2ZqA0K0C&pg=PA135
+comments:
+  - "Die bei Meyer angegebene Aufführung ›Wien 11. Mai 1763‹ ist unmöglich, da das Original erst 1765 erschien; in Wien wurde ab 1766 eine zweiaktige Bearbeitung gespielt."
 cast:
   - name: Juliette.
     gender: f
@@ -83317,7 +83344,7 @@ formalia:
   - Prosa
 editions:
   - title: "Leipzig: Dyk 1798"
-    url: http://resolver.staatsbibliothek-berlin.de/SBB0000E58100000000
+    url: https://resolver.staatsbibliothek-berlin.de/SBB0000E58100000000
 comments:
   - "Widmung auf der Titelseite: »An meinen Bruder Dr. J. J. Rambach, Arzt in Hamburg.«"
 cast:
@@ -83458,7 +83485,7 @@ editions:
   - title: "Dessau: Hofmann 1794"
     url: https://books.google.com/books?id=HY9lSqf2f7IC&printsec=frontcover
   - title: "Leipzig: Dyk 1798"
-    url: http://resolver.staatsbibliothek-berlin.de/SBB0000E4B500000000
+    url: https://resolver.staatsbibliothek-berlin.de/SBB0000E4B500000000
 cast:
   - name: Der Fremde.
     gender: m
@@ -87275,7 +87302,7 @@ formalia:
   - Verse
 editions:
   - title: "Berlin: Bloch [1823]"
-    url: http://resolver.staatsbibliothek-berlin.de/SBB0002A66C00000000
+    url: https://resolver.staatsbibliothek-berlin.de/SBB0002A66C00000000
   - title: "Jahrbuch deutscher Nachspiele. Herausgegeben von Karl von Holtei. Dritter Jahrgang, für 1824. Breslau: Graß, Barth & Co.; Leipzig: Barth [1824], S. 71–143"
     url: https://books.google.com/books?id=xHpSUNoKyBwC&pg=PA71
 comments:
@@ -92519,7 +92546,7 @@ dictionaries:
     pages: 2. Abteilung, Band 34, S. 234
 editions:
   - title: "Zwey Lustspiele von F. L. Schmidt. Leipzig und Frankfurt an der Oder: Apitz 1796, S. 33–78"
-    url: http://resolver.staatsbibliothek-berlin.de/SBB0000E54100000039
+    url: https://resolver.staatsbibliothek-berlin.de/SBB0000E54100000039
 cast:
   - name: Meyenberg,
     role: gewesener Kaufmann, der von seinen Renten lebt.
@@ -96864,7 +96891,7 @@ editions:
     url: https://nbn-resolving.de/urn:nbn:de:hbz:6:1-211505
 comments:
   - 1813 unter dem Titel »Die Judenschule« (mit dem Pseudonym Samson Eidechs als Verfasserangabe) uraufgeführt.
-  - "Es wurden mehrere Gegenstücke geschrieben, als Einakter: C. R. A.....i: [»Die Broschüren gegen die Juden oder Die Rache«](anonym-die-broschueren-gegen-die-juden-oder-die-rache) (1816); Julius von Voß: [»Euer Verkehr: Posse in einem Aufzuge. Gegenstück zur Judenschule oder Unserm Verkehr, von Herrn Dr. Sessa«](voss-euer-verkehr) (1817); Carl Friedrich Solbrig: [»Die Judenschaft in der Klemme. Eine Posse in einem Akt. Seitenstück zu: Unser Verkehr«](solbrig-die-judenschaft-in-der-klemme) (1819); J. Treuherz jun. (Hrsg.): [»Die Verlobung oder Der Bräutigam im Felleisen. Fastnachts-Posse in jüdischer Mundart in einem Aufzuge. Ein Seitenstück zu Unser Verkehr«](anonym-die-verlobung-oder-der-braeutigam-im-felleisen) (1833).– Als Dreiakter: [»Aaron in der Klemme oder der Bräutigam als Braut. Ein Schauspiel mit Ernst und Scherz in drei Aufzügen«](https://books.google.com/books?id=JBXoCYDsOEUC&printsec=frontcover) (1818). – Als Vierakter: Simon Höchheimer: [»Der Spiegel für Israeliten. Ein Gegenstück zu der Posse: ›Unser Verkehr‹«](http://resolver.staatsbibliothek-berlin.de/SBB00003C5B00000000) (1817)."
+  - "Es wurden mehrere Gegenstücke geschrieben, als Einakter: C. R. A.....i: [»Die Broschüren gegen die Juden oder Die Rache«](anonym-die-broschueren-gegen-die-juden-oder-die-rache) (1816); Julius von Voß: [»Euer Verkehr: Posse in einem Aufzuge. Gegenstück zur Judenschule oder Unserm Verkehr, von Herrn Dr. Sessa«](voss-euer-verkehr) (1817); Carl Friedrich Solbrig: [»Die Judenschaft in der Klemme. Eine Posse in einem Akt. Seitenstück zu: Unser Verkehr«](solbrig-die-judenschaft-in-der-klemme) (1819); J. Treuherz jun. (Hrsg.): [»Die Verlobung oder Der Bräutigam im Felleisen. Fastnachts-Posse in jüdischer Mundart in einem Aufzuge. Ein Seitenstück zu Unser Verkehr«](anonym-die-verlobung-oder-der-braeutigam-im-felleisen) (1833).– Als Dreiakter: [»Aaron in der Klemme oder der Bräutigam als Braut. Ein Schauspiel mit Ernst und Scherz in drei Aufzügen«](https://books.google.com/books?id=JBXoCYDsOEUC&printsec=frontcover) (1818). – Als Vierakter: Simon Höchheimer: [»Der Spiegel für Israeliten. Ein Gegenstück zu der Posse: ›Unser Verkehr‹«](https://resolver.staatsbibliothek-berlin.de/SBB00003C5B00000000) (1817)."
 keywords:
   - Judentum
   - Antisemitismus
@@ -102072,7 +102099,7 @@ formalia:
   - Prosa
 editions:
   - title: "Berlin: Felisch 1798"
-    url: http://resolver.staatsbibliothek-berlin.de/SBB0000E35900000000
+    url: https://resolver.staatsbibliothek-berlin.de/SBB0000E35900000000
 comments:
   - "Sowohl die vorletzte als auch die letzte Szene sind mit »XXV.« nummeriert (vgl. S. 111 und 113), daher werden 26 Szenen verzeichnet."
 cast:
@@ -102665,7 +102692,7 @@ formalia:
   - Blankvers
 editions:
   - title: "Karl von Toussaint: Leonidas bei Thermopylä. Dramatisches Gedicht in vier Aufzügen und Todtenfeier für Leonidas in einem Aufzuge. Darmstadt: Leske 1822, S. 75–92"
-    url: http://resolver.staatsbibliothek-berlin.de/SBB0000A49F00000087
+    url: https://resolver.staatsbibliothek-berlin.de/SBB0000A49F00000087
 reviews:
   - "Ergänzungsblätter zur Allgemeinen Literatur-Zeitung. Nr. 95 (August 1823), [Sp. 759–760](https://books.google.com/books?id=1c0LO0idTpAC&pg=PA759)."
   - "Morgenblatt für gebildete Stände. Nro. 251 (Montag, 20. October 1823). Kunst-Blatt. Nr. 84 (Montag, den 20. Oktober 1823), [S. 336](https://books.google.com/books?id=sOsIAQAAIAAJ&pg=PA1008)."
@@ -103637,7 +103664,7 @@ formalia:
   - gereimte Verse
 editions:
   - title: "Dramatische Beiträge von Uno. Erstes Bändchen. Leipzig: Herbig 1824, S. 185–266"
-    url: http://resolver.staatsbibliothek-berlin.de/SBB0002FF2B00010191
+    url: https://resolver.staatsbibliothek-berlin.de/SBB0002FF2B00010191
 cast:
   - name: Tobias Klee,
     role: Großhändler.
@@ -103672,7 +103699,7 @@ formalia:
   - Prosa
 editions:
   - title: "Dramatische Beiträge von Uno. Erstes Bändchen. Leipzig: Herbig 1824, S. 267–326"
-    url: http://resolver.staatsbibliothek-berlin.de/SBB0002FF2B00010273
+    url: https://resolver.staatsbibliothek-berlin.de/SBB0002FF2B00010273
 cast:
   - name: Carl von Freudenberg.
     gender: m
@@ -108927,7 +108954,7 @@ settings:
   - description: >-
       Die Handlung geht vor dem Hause Ehrenwerths.
   - description: >-
-      Die Bühne stellt eine geraume Wohnung eines Bauern vor. Man sieht verschiedene Landgeräthschaften. Auf einer Seite ist Stroh ausgestreut, worauf der Soldat schläft. Auf der andern stehn einige Stühle, und ein Tisch, auf selbem ein zerbrochener Krug, mit ein paar Gläsern. Alles verrräth die äußerste Armuth. Im Grunde der Bühne ist eine Thüre, welche zu einer andern Stube führt, wo sich die Hausleute aufhalten.
+      Die Bühne stellt eine geraume Wohnung eines Bauern vor. Man sieht verschiedene Landgeräthschaften. Auf einer Seite ist Stroh ausgestreut, worauf der Soldat schläft. Auf der andern stehn einige Stühle, und ein Tisch, auf selbem ein zerbrochener Krug, mit ein paar Gläsern. Alles verräth die äußerste Armuth. Im Grunde der Bühne ist eine Thüre, welche zu einer andern Stube führt, wo sich die Hausleute aufhalten.
 ---
 id: ein002250
 slug: weidmann-die-erziehung
@@ -109152,7 +109179,7 @@ dictionaries:
     pages: 2. Abteilung, Band 31, S. 475
 editions:
   - title: "Kleine Lustspiele. Frankfurt am Main: Andreä 1791, S. 115–158"
-    url: http://resolver.staatsbibliothek-berlin.de/SBB000144CF00000127
+    url: https://resolver.staatsbibliothek-berlin.de/SBB000144CF00000127
 ids:
   wikidata: Q121608438
 cast:
@@ -109196,7 +109223,7 @@ dictionaries:
     pages: 2. Abteilung, Band 31, S. 474
 editions:
   - title: "Kleine Lustspiele. Frankfurt am Main: Andreä 1791, S. 55–114"
-    url: http://resolver.staatsbibliothek-berlin.de/SBB000144CF00000067
+    url: https://resolver.staatsbibliothek-berlin.de/SBB000144CF00000067
 comments:
   - Aus dem Französischen.
 ids:
@@ -109242,7 +109269,7 @@ dictionaries:
     pages: 2. Abteilung, Band 31, S. 475
 editions:
   - title: "Kleine Lustspiele. Frankfurt am Main: Andreä 1791, S. 1–54"
-    url: http://resolver.staatsbibliothek-berlin.de/SBB000144CF00000013
+    url: https://resolver.staatsbibliothek-berlin.de/SBB000144CF00000013
 ids:
   wikidata: Q121608655
 cast:
@@ -109874,9 +109901,9 @@ editions:
   - title: "Komisches Theater der Franzosen. Für die Deutschen. Herausgegeben von J. G. Dyk. Erster Theil. Leipzig: Dyk 1777, S. 229–254"
     url: https://books.google.com/books?id=XRrXvgEACAAJ&pg=PA229
   - title: "Leipzig: Dyk 1778"
-    url: http://resolver.staatsbibliothek-berlin.de/SBB0000D83A00000005
+    url: https://resolver.staatsbibliothek-berlin.de/SBB0000D83A00000005
 comments:
-  - "Nach dem Personenverzeichnis [in der 1778er Ausgabe](http://resolver.staatsbibliothek-berlin.de/SBB0000D83A00000006): »Die Idee ist aus dem zweyten Bande der Proverbes dramatiques des Herrn Carmontel entlehnt.«"
+  - "Nach dem Personenverzeichnis [in der 1778er Ausgabe](https://resolver.staatsbibliothek-berlin.de/SBB0000D83A00000006): »Die Idee ist aus dem zweyten Bande der Proverbes dramatiques des Herrn Carmontel entlehnt.«"
 cast:
   - name: Herr von Brecourt.
     gender: m
@@ -110294,7 +110321,7 @@ dictionaries:
     pages: 2. Abteilung, Band 26, S. 571
 editions:
   - title: "Leipzig: Crusius 1777"
-    url: http://resolver.staatsbibliothek-berlin.de/SBB0000C38C00000005
+    url: https://resolver.staatsbibliothek-berlin.de/SBB0000C38C00000005
 comments:
   - Mehrfach ins Französische übersetzt.
 keywords:
@@ -112576,7 +112603,7 @@ formalia:
   - Prosa
 editions:
   - title: "[Ohne Ort] 1798"
-    url: http://resolver.staatsbibliothek-berlin.de/SBB0000E86300000000
+    url: https://resolver.staatsbibliothek-berlin.de/SBB0000E86300000000
 cast:
   - name: Der Schulz.
     gender: m

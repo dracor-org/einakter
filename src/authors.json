@@ -1,7 +1,11 @@
 {
   "Q121462073": {
     "name": "Johann Heinrich Gempt jun.",
-    "birth": {},
+    "birth": {
+      "date": "1807-04-22T00:00:00Z",
+      "place": "Burgsteinfurt",
+      "placeId": "http://www.wikidata.org/entity/Q9182180"
+    },
     "death": {},
     "gender": "male"
   },
@@ -9,7 +13,11 @@
     "name": "Joseph August Adam",
     "gnd": "1050746570",
     "birth": {},
-    "death": {},
+    "death": {
+      "date": "1846-12-11T00:00:00Z",
+      "place": "Thalkirchen",
+      "placeId": "http://www.wikidata.org/entity/Q51912577"
+    },
     "gender": "male"
   },
   "Q124680": {
@@ -31,7 +39,9 @@
     "name": "Theophil Albrecht Heidemann",
     "gnd": "121094642",
     "birth": {
-      "date": "1778-01-01T00:00:00Z"
+      "date": "1778-05-21T00:00:00Z",
+      "place": "Herrschaft Stargard",
+      "placeId": "http://www.wikidata.org/entity/Q1504700"
     },
     "death": {
       "date": "1900-01-01T00:00:00Z"
@@ -42,10 +52,12 @@
     "name": "Karl Alexander",
     "gnd": "101457014X",
     "birth": {
-      "date": "1746-01-01T00:00:00Z"
+      "date": "1746-05-18T00:00:00Z",
+      "place": "Wien",
+      "placeId": "http://www.wikidata.org/entity/Q1741"
     },
     "death": {
-      "date": "1783-01-01T00:00:00Z",
+      "date": "1783-09-24T00:00:00Z",
       "place": "Wien",
       "placeId": "http://www.wikidata.org/entity/Q1741"
     },
@@ -118,10 +130,14 @@
     "name": "Johann Heinrich Faber",
     "gnd": "116358416",
     "birth": {
-      "date": "1722-01-01T00:00:00Z"
+      "date": "1722-01-01T00:00:00Z",
+      "place": "Straßburg",
+      "placeId": "http://www.wikidata.org/entity/Q6602"
     },
     "death": {
-      "date": "1791-01-01T00:00:00Z"
+      "date": "1791-01-01T00:00:00Z",
+      "place": "Mainz",
+      "placeId": "http://www.wikidata.org/entity/Q1720"
     },
     "gender": "male"
   },
@@ -158,11 +174,12 @@
       "placeId": "http://www.wikidata.org/entity/Q700985"
     },
     "death": {
-      "date": "1817-01-14T00:00:00Z",
+      "date": "1814-01-14T00:00:00Z",
       "place": "Wien",
       "placeId": "http://www.wikidata.org/entity/Q1741"
     },
-    "gender": "male"
+    "gender": "male",
+    "ambiguous": true
   },
   "Q816915": {
     "name": "Benedikt Arnstein",
@@ -296,9 +313,12 @@
       "placeId": "http://www.wikidata.org/entity/Q988574"
     },
     "death": {
-      "date": "1842-01-01T00:00:00Z"
+      "date": "1842-01-01T00:00:00Z",
+      "place": "Breslau",
+      "placeId": "http://www.wikidata.org/entity/Q1799"
     },
-    "gender": "male"
+    "gender": "male",
+    "ambiguous": true
   },
   "Q213778": {
     "name": "Karl Friedrich Bahrdt",
@@ -341,7 +361,9 @@
       "placeId": "http://www.wikidata.org/entity/Q492538"
     },
     "death": {
-      "date": "1838-03-07T00:00:00Z"
+      "date": "1838-03-07T00:00:00Z",
+      "place": "Berlin",
+      "placeId": "http://www.wikidata.org/entity/Q64"
     },
     "gender": "male"
   },
@@ -349,12 +371,12 @@
     "name": "Johann Georg Bartholmä",
     "gnd": "119059177",
     "birth": {
-      "date": "1805-01-01T00:00:00Z",
+      "date": "1805-11-29T00:00:00Z",
       "place": "Oettingen in Bayern",
       "placeId": "http://www.wikidata.org/entity/Q556312"
     },
     "death": {
-      "date": "1839-01-01T00:00:00Z",
+      "date": "1839-05-29T00:00:00Z",
       "place": "München",
       "placeId": "http://www.wikidata.org/entity/Q1726"
     },
@@ -509,10 +531,14 @@
     "name": "Joseph Berhandtsky von Adlersberg",
     "gnd": "100436277",
     "birth": {
-      "date": "1750-01-01T00:00:00Z"
+      "date": "1750-01-01T00:00:00Z",
+      "place": "Augsburg",
+      "placeId": "http://www.wikidata.org/entity/Q2749"
     },
     "death": {
-      "date": "1789-01-01T00:00:00Z"
+      "date": "1789-01-01T00:00:00Z",
+      "place": "Salzburg",
+      "placeId": "http://www.wikidata.org/entity/Q34713"
     },
     "gender": "male"
   },
@@ -792,12 +818,12 @@
     "gnd": "10427719X",
     "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Franz%20Friedrich%20Siegmund%20August%20B%C3%B6cklin%20von%20B%C3%B6cklinsau%201787%20%28cropped%29.jpg",
     "birth": {
-      "date": "1745-01-01T00:00:00Z",
+      "date": "1745-09-28T00:00:00Z",
       "place": "Straßburg",
       "placeId": "http://www.wikidata.org/entity/Q6602"
     },
     "death": {
-      "date": "1813-01-01T00:00:00Z",
+      "date": "1813-01-03T00:00:00Z",
       "place": "Ettenheim",
       "placeId": "http://www.wikidata.org/entity/Q506871"
     },
@@ -824,12 +850,12 @@
     "name": "Heinrich Bösenberg",
     "gnd": "13848676X",
     "birth": {
-      "date": "1745-01-01T00:00:00Z",
+      "date": "1745-04-17T00:00:00Z",
       "place": "Hannover",
       "placeId": "http://www.wikidata.org/entity/Q1715"
     },
     "death": {
-      "date": "1828-01-01T00:00:00Z",
+      "date": "1828-11-27T00:00:00Z",
       "place": "Dresden",
       "placeId": "http://www.wikidata.org/entity/Q1731"
     },
@@ -868,10 +894,14 @@
     "name": "Mardochai Bondi",
     "gnd": "100756115",
     "birth": {
-      "date": "1787-06-16T00:00:00Z"
+      "date": "1787-06-16T00:00:00Z",
+      "place": "Dresden",
+      "placeId": "http://www.wikidata.org/entity/Q1731"
     },
     "death": {
-      "date": "1863-08-07T00:00:00Z"
+      "date": "1863-08-07T00:00:00Z",
+      "place": "Dresden",
+      "placeId": "http://www.wikidata.org/entity/Q1731"
     },
     "gender": "male"
   },
@@ -879,10 +909,14 @@
     "name": "Christian Friedrich Ferdinand Anselm von Bonin",
     "gnd": "100428665",
     "birth": {
-      "date": "1755-06-16T00:00:00Z"
+      "date": "1755-06-16T00:00:00Z",
+      "place": "Magdeburg",
+      "placeId": "http://www.wikidata.org/entity/Q1733"
     },
     "death": {
-      "date": "1813-01-01T00:00:00Z"
+      "date": "1813-02-14T00:00:00Z",
+      "place": "Neustrelitz",
+      "placeId": "http://www.wikidata.org/entity/Q20352"
     },
     "gender": "male"
   },
@@ -890,12 +924,14 @@
     "name": "Peter Moritz von Brahm",
     "gnd": "1033875740",
     "birth": {
-      "date": "1744-01-01T00:00:00Z",
-      "place": "Koblenz",
-      "placeId": "http://www.wikidata.org/entity/Q3104"
+      "date": "1744-10-01T00:00:00Z",
+      "place": "Koblenz-Ehrenbreitstein",
+      "placeId": "http://www.wikidata.org/entity/Q1777944"
     },
     "death": {
-      "date": "1822-01-01T00:00:00Z"
+      "date": "1822-02-14T00:00:00Z",
+      "place": "Wien",
+      "placeId": "http://www.wikidata.org/entity/Q1741"
     },
     "gender": "male"
   },
@@ -919,7 +955,7 @@
     "name": "Johann Adam Braun",
     "gnd": "123296951",
     "birth": {
-      "date": "1753-01-01T00:00:00Z",
+      "date": "1753-12-24T00:00:00Z",
       "place": "Augsburg",
       "placeId": "http://www.wikidata.org/entity/Q2749"
     },
@@ -937,7 +973,9 @@
       "placeId": "http://www.wikidata.org/entity/Q7047"
     },
     "death": {
-      "date": "1833-06-09T00:00:00Z"
+      "date": "1833-06-09T00:00:00Z",
+      "place": "Oppenheim",
+      "placeId": "http://www.wikidata.org/entity/Q518690"
     },
     "gender": "male"
   },
@@ -1005,7 +1043,7 @@
       "placeId": "http://www.wikidata.org/entity/Q2865"
     },
     "death": {
-      "date": "1807-01-01T00:00:00Z",
+      "date": "1807-09-01T00:00:00Z",
       "place": "Lübeck",
       "placeId": "http://www.wikidata.org/entity/Q2843"
     },
@@ -1015,10 +1053,14 @@
     "name": "Wilhelm Heinrich Brömel",
     "gnd": "116561343",
     "birth": {
-      "date": "1754-04-21T00:00:00Z"
+      "date": "1754-04-21T00:00:00Z",
+      "place": "Loburg",
+      "placeId": "http://www.wikidata.org/entity/Q703877"
     },
     "death": {
-      "date": "1808-11-28T00:00:00Z"
+      "date": "1808-11-28T00:00:00Z",
+      "place": "Berlin",
+      "placeId": "http://www.wikidata.org/entity/Q64"
     },
     "gender": "male"
   },
@@ -1043,7 +1085,9 @@
     "name": "Karl Wilhelm Brumbey",
     "gnd": "142337234",
     "birth": {
-      "date": "1757-01-01T00:00:00Z"
+      "date": "1757-01-24T00:00:00Z",
+      "place": "Dresden",
+      "placeId": "http://www.wikidata.org/entity/Q1731"
     },
     "death": {
       "date": "1821-01-01T00:00:00Z",
@@ -1066,7 +1110,8 @@
       "place": "Frankfurt am Main",
       "placeId": "http://www.wikidata.org/entity/Q1794"
     },
-    "gender": "female"
+    "gender": "female",
+    "ambiguous": true
   },
   "Q108613167": {
     "name": "Georg Gottfried Bürger",
@@ -1094,10 +1139,12 @@
     "name": "Alois Josef Büssel",
     "gnd": "117144649",
     "birth": {
-      "date": "1789-01-01T00:00:00Z"
+      "date": "1789-03-15T00:00:00Z"
     },
     "death": {
-      "date": "1842-01-01T00:00:00Z"
+      "date": "1842-05-27T00:00:00Z",
+      "place": "München",
+      "placeId": "http://www.wikidata.org/entity/Q1726"
     },
     "gender": "male"
   },
@@ -1110,7 +1157,7 @@
       "placeId": "http://www.wikidata.org/entity/Q64"
     },
     "death": {
-      "date": "1882-01-01T00:00:00Z"
+      "date": "1882-08-18T00:00:00Z"
     },
     "gender": "male"
   },
@@ -1118,12 +1165,14 @@
     "name": "Ernst Carl Ludwig Ysenburg von Buri",
     "gnd": "100063934",
     "birth": {
-      "date": "1747-01-01T00:00:00Z",
+      "date": "1747-06-21T00:00:00Z",
       "place": "Birstein",
       "placeId": "http://www.wikidata.org/entity/Q552289"
     },
     "death": {
-      "date": "1806-01-01T00:00:00Z"
+      "date": "1806-03-07T00:00:00Z",
+      "place": "Gießen",
+      "placeId": "http://www.wikidata.org/entity/Q3874"
     },
     "gender": "male"
   },
@@ -1140,7 +1189,9 @@
     "name": "Xaver Franz Carnier",
     "gnd": "100442714",
     "birth": {
-      "date": "1766-01-01T00:00:00Z"
+      "date": "1766-01-01T00:00:00Z",
+      "place": "Mainz",
+      "placeId": "http://www.wikidata.org/entity/Q1720"
     },
     "death": {
       "date": "1811-01-01T00:00:00Z"
@@ -1230,15 +1281,16 @@
     "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Heinrich%20Clauren.jpg",
     "birth": {
       "date": "1771-03-20T00:00:00Z",
-      "place": "Doberlug-Kirchhain",
-      "placeId": "http://www.wikidata.org/entity/Q371098"
+      "place": "Doberlug",
+      "placeId": "http://www.wikidata.org/entity/Q126018829"
     },
     "death": {
       "date": "1854-08-02T00:00:00Z",
       "place": "Berlin",
       "placeId": "http://www.wikidata.org/entity/Q64"
     },
-    "gender": "male"
+    "gender": "male",
+    "ambiguous": true
   },
   "Q89355": {
     "name": "Matthäus von Collin",
@@ -1251,8 +1303,8 @@
     },
     "death": {
       "date": "1824-11-23T00:00:00Z",
-      "place": "Wien",
-      "placeId": "http://www.wikidata.org/entity/Q1741"
+      "place": "Penzing",
+      "placeId": "http://www.wikidata.org/entity/Q690335"
     },
     "gender": "male"
   },
@@ -1301,7 +1353,8 @@
       "place": "Berlin",
       "placeId": "http://www.wikidata.org/entity/Q64"
     },
-    "gender": "male"
+    "gender": "male",
+    "ambiguous": true
   },
   "Q2653682": {
     "name": "Antonie von Cosmar",
@@ -1312,7 +1365,9 @@
       "placeId": "http://www.wikidata.org/entity/Q1733"
     },
     "death": {
-      "date": "1870-01-01T00:00:00Z"
+      "date": "1870-01-01T00:00:00Z",
+      "place": "Dresden",
+      "placeId": "http://www.wikidata.org/entity/Q1731"
     },
     "gender": "female"
   },
@@ -1328,7 +1383,7 @@
     "gnd": "116689234",
     "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Carl%20Ludwig%20Costenoble.jpg",
     "birth": {
-      "date": "1769-12-28T00:00:00Z",
+      "date": "1769-12-25T00:00:00Z",
       "place": "Herford",
       "placeId": "http://www.wikidata.org/entity/Q3971"
     },
@@ -1337,7 +1392,8 @@
       "place": "Prag",
       "placeId": "http://www.wikidata.org/entity/Q1085"
     },
-    "gender": "male"
+    "gender": "male",
+    "ambiguous": true
   },
   "Q55127553": {
     "name": "Anton Cremeri",
@@ -1359,7 +1415,9 @@
     "name": "Anton Adolph von Crentzin",
     "gnd": "100095097",
     "birth": {
-      "date": "1753-01-01T00:00:00Z"
+      "date": "1753-01-01T00:00:00Z",
+      "place": "München",
+      "placeId": "http://www.wikidata.org/entity/Q1726"
     },
     "death": {},
     "gender": "male"
@@ -1393,7 +1451,8 @@
       "place": "Hamburg",
       "placeId": "http://www.wikidata.org/entity/Q1055"
     },
-    "gender": "male"
+    "gender": "male",
+    "ambiguous": true
   },
   "Q25991406": {
     "name": "Bernhard Christoph d’Arien",
@@ -1487,10 +1546,14 @@
     "name": "Johann Gottlob Ludwig Karl Dielitz",
     "gnd": "102512809",
     "birth": {
-      "date": "1781-01-01T00:00:00Z"
+      "date": "1781-11-22T00:00:00Z",
+      "place": "Berlin",
+      "placeId": "http://www.wikidata.org/entity/Q64"
     },
     "death": {
-      "date": "1845-01-01T00:00:00Z"
+      "date": "1845-10-24T00:00:00Z",
+      "place": "Berlin",
+      "placeId": "http://www.wikidata.org/entity/Q64"
     },
     "gender": "male"
   },
@@ -1519,18 +1582,24 @@
       "placeId": "http://www.wikidata.org/entity/Q4178"
     },
     "death": {
-      "date": "1834-01-01T00:00:00Z",
+      "date": "1833-11-09T00:00:00Z",
       "place": "Ziethen",
       "placeId": "http://www.wikidata.org/entity/Q199283"
     },
     "gender": "male",
     "ambiguous": true
   },
-  "Q108613300": {
-    "name": "Mathias Dilg",
-    "gnd": "1072836122",
-    "birth": {},
-    "death": {},
+  "Q94883763": {
+    "name": "Matthias Dilg",
+    "gnd": "1016518773",
+    "birth": {
+      "date": "1778-01-01T00:00:00Z"
+    },
+    "death": {
+      "date": "1830-07-23T00:00:00Z",
+      "place": "Wien",
+      "placeId": "http://www.wikidata.org/entity/Q1741"
+    },
     "gender": "male"
   },
   "Q3568258": {
@@ -1542,7 +1611,9 @@
       "placeId": "http://www.wikidata.org/entity/Q2865"
     },
     "death": {
-      "date": "1833-10-10T00:00:00Z"
+      "date": "1833-10-10T00:00:00Z",
+      "place": "Frankfurt am Main",
+      "placeId": "http://www.wikidata.org/entity/Q1794"
     },
     "gender": "male"
   },
@@ -1616,8 +1687,8 @@
     },
     "death": {
       "date": "1787-12-18T00:00:00Z",
-      "place": "Hamburg",
-      "placeId": "http://www.wikidata.org/entity/Q1055"
+      "place": "Altona",
+      "placeId": "http://www.wikidata.org/entity/Q1630"
     },
     "gender": "male"
   },
@@ -1649,7 +1720,8 @@
       "place": "Dresden",
       "placeId": "http://www.wikidata.org/entity/Q1731"
     },
-    "gender": "male"
+    "gender": "male",
+    "ambiguous": true
   },
   "Q999966": {
     "name": "Ferdinand Eberl",
@@ -1660,9 +1732,12 @@
       "placeId": "http://www.wikidata.org/entity/Q1741"
     },
     "death": {
-      "date": "1805-05-27T00:00:00Z"
+      "date": "1805-05-27T00:00:00Z",
+      "place": "Wien",
+      "placeId": "http://www.wikidata.org/entity/Q1741"
     },
-    "gender": "male"
+    "gender": "male",
+    "ambiguous": true
   },
   "Q23560864": {
     "name": "Julius Eberwein",
@@ -1673,7 +1748,9 @@
       "placeId": "http://www.wikidata.org/entity/Q517107"
     },
     "death": {
-      "date": "1870-05-20T00:00:00Z"
+      "date": "1870-05-20T00:00:00Z",
+      "place": "Rudolstadt",
+      "placeId": "http://www.wikidata.org/entity/Q517107"
     },
     "gender": "male",
     "ambiguous": true
@@ -1727,7 +1804,7 @@
       "placeId": "http://www.wikidata.org/entity/Q1715"
     },
     "death": {
-      "date": "1845-01-01T00:00:00Z",
+      "date": "1845-12-01T00:00:00Z",
       "place": "Mainz",
       "placeId": "http://www.wikidata.org/entity/Q1720"
     },
@@ -1831,23 +1908,27 @@
     "name": "Karl Christian Engel",
     "gnd": "120619326",
     "birth": {
-      "date": "1752-08-12T00:00:00Z"
+      "date": "1752-08-12T00:00:00Z",
+      "place": "Parchim",
+      "placeId": "http://www.wikidata.org/entity/Q559010"
     },
     "death": {
-      "date": "1801-01-04T00:00:00Z"
+      "date": "1801-01-04T00:00:00Z",
+      "place": "Schwerin",
+      "placeId": "http://www.wikidata.org/entity/Q1709"
     },
     "gender": "male"
   },
-  "Q60830617": {
+  "Q60830610": {
     "name": "Carl Julius Erath",
     "gnd": "121498409",
     "birth": {
-      "date": "1801-01-01T00:00:00Z",
+      "date": "1801-11-12T00:00:00Z",
       "place": "Rottenburg am Neckar",
       "placeId": "http://www.wikidata.org/entity/Q7078"
     },
     "death": {
-      "date": "1863-01-01T00:00:00Z",
+      "date": "1863-03-20T00:00:00Z",
       "place": "Rottenburg am Neckar",
       "placeId": "http://www.wikidata.org/entity/Q7078"
     },
@@ -1871,10 +1952,14 @@
     "name": "Ernst Adolf Eschke",
     "gnd": "117512788",
     "birth": {
-      "date": "1766-01-01T00:00:00Z"
+      "date": "1766-12-17T00:00:00Z",
+      "place": "Meißen",
+      "placeId": "http://www.wikidata.org/entity/Q8738"
     },
     "death": {
-      "date": "1811-01-01T00:00:00Z"
+      "date": "1811-07-17T00:00:00Z",
+      "place": "Berlin",
+      "placeId": "http://www.wikidata.org/entity/Q64"
     },
     "gender": "male"
   },
@@ -1923,18 +2008,19 @@
     "death": {
       "date": "1842-01-01T00:00:00Z"
     },
-    "gender": "male"
+    "gender": "male",
+    "ambiguous": true
   },
   "Q1290589": {
     "name": "Eduard von Feuchtersleben",
     "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Eduard%20von%20Feuchtersleben.jpg",
     "birth": {
-      "date": "1798-01-01T00:00:00Z",
+      "date": "1798-07-30T00:00:00Z",
       "place": "Krakau",
       "placeId": "http://www.wikidata.org/entity/Q31487"
     },
     "death": {
-      "date": "1857-01-01T00:00:00Z",
+      "date": "1857-04-13T00:00:00Z",
       "place": "Bad Aussee",
       "placeId": "http://www.wikidata.org/entity/Q251065"
     },
@@ -1997,11 +2083,19 @@
     },
     "gender": "male"
   },
-  "Q133877043": {
-    "name": "K. F. W. Fleischer",
-    "gnd": "1243842210",
-    "birth": {},
-    "death": {},
+  "Q55089190": {
+    "name": "Karl Friedrich Wilhelm Fleischer",
+    "gnd": "136505325",
+    "birth": {
+      "date": "1777-06-12T00:00:00Z",
+      "place": "Braunschweig",
+      "placeId": "http://www.wikidata.org/entity/Q2773"
+    },
+    "death": {
+      "date": "1831-05-27T00:00:00Z",
+      "place": "Riga",
+      "placeId": "http://www.wikidata.org/entity/Q1773"
+    },
     "gender": "male"
   },
   "Q1557949": {
@@ -2023,10 +2117,14 @@
     "name": "Karl Ignaz Förg",
     "gnd": "129768928",
     "birth": {
-      "date": "1755-01-01T00:00:00Z"
+      "date": "1755-01-01T00:00:00Z",
+      "place": "Fürstenfeld",
+      "placeId": "http://www.wikidata.org/entity/Q661272"
     },
     "death": {
-      "date": "1799-01-01T00:00:00Z"
+      "date": "1799-04-18T00:00:00Z",
+      "place": "München",
+      "placeId": "http://www.wikidata.org/entity/Q1726"
     },
     "gender": "male"
   },
@@ -2035,7 +2133,7 @@
     "gnd": "104216441",
     "birth": {
       "date": "1797-03-24T00:00:00Z",
-      "place": "Żagań",
+      "place": "Sagan",
       "placeId": "http://www.wikidata.org/entity/Q158459"
     },
     "death": {
@@ -2068,18 +2166,19 @@
       "placeId": "http://www.wikidata.org/entity/Q1741"
     },
     "death": {
-      "date": "1860-01-01T00:00:00Z",
+      "date": "1860-01-08T00:00:00Z",
       "place": "London",
       "placeId": "http://www.wikidata.org/entity/Q84"
     },
-    "gender": "male",
-    "ambiguous": true
+    "gender": "male"
   },
   "Q94927948": {
     "name": "Christian Wilhelm Franke",
     "gnd": "1037771095",
     "birth": {
-      "date": "1765-01-01T00:00:00Z"
+      "date": "1765-05-06T00:00:00Z",
+      "place": "Leipzig",
+      "placeId": "http://www.wikidata.org/entity/Q2079"
     },
     "death": {
       "date": "1831-01-01T00:00:00Z"
@@ -2177,12 +2276,12 @@
     "name": "Wilhelm Fricke",
     "gnd": "1038506530",
     "birth": {
-      "date": "1809-01-01T00:00:00Z",
+      "date": "1809-02-02T00:00:00Z",
       "place": "Bremen",
       "placeId": "http://www.wikidata.org/entity/Q24879"
     },
     "death": {
-      "date": "1887-01-01T00:00:00Z",
+      "date": "1887-10-30T00:00:00Z",
       "place": "Bremen",
       "placeId": "http://www.wikidata.org/entity/Q24879"
     },
@@ -2268,12 +2367,14 @@
     "name": "Friedrich Wilhelm Gabriel",
     "gnd": "116327413",
     "birth": {
-      "date": "1784-01-01T00:00:00Z",
+      "date": "1784-10-23T00:00:00Z",
       "place": "Weißenfels",
       "placeId": "http://www.wikidata.org/entity/Q14815"
     },
     "death": {
-      "date": "1864-01-01T00:00:00Z"
+      "date": "1864-01-01T00:00:00Z",
+      "place": "Sobieszów",
+      "placeId": "http://www.wikidata.org/entity/Q3891186"
     },
     "gender": "male"
   },
@@ -2336,7 +2437,9 @@
       "placeId": "http://www.wikidata.org/entity/Q3992"
     },
     "death": {
-      "date": "1858-04-08T00:00:00Z"
+      "date": "1858-04-08T00:00:00Z",
+      "place": "Paris",
+      "placeId": "http://www.wikidata.org/entity/Q90"
     },
     "gender": "male"
   },
@@ -2361,16 +2464,17 @@
     "gnd": "1019730250",
     "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Friedrich%20Albert%20Gebhard.jpg",
     "birth": {
-      "date": "1781-01-01T00:00:00Z",
+      "date": "1781-07-26T00:00:00Z",
       "place": "Heldrungen",
       "placeId": "http://www.wikidata.org/entity/Q529787"
     },
     "death": {
-      "date": "1861-01-01T00:00:00Z",
-      "place": "Moskau",
-      "placeId": "http://www.wikidata.org/entity/Q649"
+      "date": "1861-04-18T00:00:00Z",
+      "place": "Bremen",
+      "placeId": "http://www.wikidata.org/entity/Q24879"
     },
-    "gender": "male"
+    "gender": "male",
+    "ambiguous": true
   },
   "Q2437939": {
     "name": "Tobias Philipp Freiherr von Gebler",
@@ -2392,7 +2496,7 @@
     "name": "Eduard Heinrich Gehe",
     "gnd": "102522359",
     "birth": {
-      "date": "1795-02-01T00:00:00Z",
+      "date": "1793-02-01T00:00:00Z",
       "place": "Dresden",
       "placeId": "http://www.wikidata.org/entity/Q1731"
     },
@@ -2401,7 +2505,8 @@
       "place": "Dresden",
       "placeId": "http://www.wikidata.org/entity/Q1731"
     },
-    "gender": "male"
+    "gender": "male",
+    "ambiguous": true
   },
   "Q24259181": {
     "name": "Adam Friedrich Geisler",
@@ -2462,21 +2567,22 @@
     },
     "gender": "male"
   },
-  "Q15431461": {
+  "Q12750188": {
     "name": "Wilhelm Gerhard",
     "gnd": "118690728",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Wilhelm%20Gerhard.jpg",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Wilhelm%20Gerhard%20%283x4%29.jpg",
     "birth": {
-      "date": "1780-11-29T00:00:00Z",
+      "date": "1780-01-01T00:00:00Z",
       "place": "Weimar",
       "placeId": "http://www.wikidata.org/entity/Q3955"
     },
     "death": {
-      "date": "1858-10-02T00:00:00Z",
+      "date": "1858-01-01T00:00:00Z",
       "place": "Heidelberg",
       "placeId": "http://www.wikidata.org/entity/Q2966"
     },
-    "gender": "male"
+    "gender": "male",
+    "ambiguous": true
   },
   "Q55130944": {
     "name": "Wolfgang Adolph Gerle",
@@ -2570,8 +2676,7 @@
       "place": "Dublin",
       "placeId": "http://www.wikidata.org/entity/Q1761"
     },
-    "gender": "male",
-    "ambiguous": true
+    "gender": "male"
   },
   "Q94990683": {
     "name": "A. Giftschütz",
@@ -2605,11 +2710,12 @@
       "placeId": "http://www.wikidata.org/entity/Q1741"
     },
     "death": {
-      "date": "1841-02-10T00:00:00Z",
+      "date": "1841-01-01T00:00:00Z",
       "place": "Wien",
       "placeId": "http://www.wikidata.org/entity/Q1741"
     },
-    "gender": "male"
+    "gender": "male",
+    "ambiguous": true
   },
   "Q64364": {
     "name": "Johann Wilhelm Ludwig Gleim",
@@ -2676,10 +2782,14 @@
     "name": "Karl Wilhelm Goldschmidt",
     "gnd": "130166022",
     "birth": {
-      "date": "1792-12-03T00:00:00Z"
+      "date": "1792-12-03T00:00:00Z",
+      "place": "Berlin",
+      "placeId": "http://www.wikidata.org/entity/Q64"
     },
     "death": {
-      "date": "1857-02-08T00:00:00Z"
+      "date": "1857-02-08T00:00:00Z",
+      "place": "Berlin",
+      "placeId": "http://www.wikidata.org/entity/Q64"
     },
     "gender": "male"
   },
@@ -2742,8 +2852,8 @@
     },
     "death": {
       "date": "1789-02-26T00:00:00Z",
-      "place": "Steinfurt",
-      "placeId": "http://www.wikidata.org/entity/Q16018"
+      "place": "Burgsteinfurt",
+      "placeId": "http://www.wikidata.org/entity/Q9182180"
     },
     "gender": "male"
   },
@@ -2820,10 +2930,12 @@
     "name": "Karl Anton Gruber von Grubenfels",
     "gnd": "130167754",
     "birth": {
-      "date": "1760-01-01T00:00:00Z"
+      "date": "1760-01-01T00:00:00Z",
+      "place": "Szeged",
+      "placeId": "http://www.wikidata.org/entity/Q81581"
     },
     "death": {
-      "date": "1833-01-01T00:00:00Z"
+      "date": "1840-01-01T00:00:00Z"
     },
     "gender": "male",
     "ambiguous": true
@@ -2868,7 +2980,8 @@
     "death": {
       "date": "1857-12-04T00:00:00Z"
     },
-    "gender": "male"
+    "gender": "male",
+    "ambiguous": true
   },
   "Q95340914": {
     "name": "Louis Amanley de Guehery",
@@ -2883,12 +2996,14 @@
     "name": "Friedrich Justinus von Günderrode",
     "gnd": "100806902",
     "birth": {
-      "date": "1747-01-01T00:00:00Z",
+      "date": "1747-11-08T00:00:00Z",
       "place": "Gießen",
       "placeId": "http://www.wikidata.org/entity/Q3874"
     },
     "death": {
-      "date": "1785-01-01T00:00:00Z"
+      "date": "1785-05-16T00:00:00Z",
+      "place": "Karlsruhe",
+      "placeId": "http://www.wikidata.org/entity/Q1040"
     },
     "gender": "male"
   },
@@ -2906,7 +3021,7 @@
     "gender": "male"
   },
   "Q136633865": {
-    "name": "Q136633865",
+    "name": "Oskar Guttmann",
     "gnd": "142806307",
     "birth": {
       "date": "1821-01-01T00:00:00Z",
@@ -2922,12 +3037,12 @@
     "name": "Philipp Hafner",
     "gnd": "118544640",
     "birth": {
-      "date": "1731-01-01T00:00:00Z",
+      "date": "1731-09-27T00:00:00Z",
       "place": "Wien",
       "placeId": "http://www.wikidata.org/entity/Q1741"
     },
     "death": {
-      "date": "1764-01-01T00:00:00Z",
+      "date": "1764-07-30T00:00:00Z",
       "place": "Wien",
       "placeId": "http://www.wikidata.org/entity/Q1741"
     },
@@ -2942,11 +3057,12 @@
       "placeId": "http://www.wikidata.org/entity/Q14808"
     },
     "death": {
-      "date": "1830-01-01T00:00:00Z",
+      "date": "1829-01-01T00:00:00Z",
       "place": "Breslau",
       "placeId": "http://www.wikidata.org/entity/Q1799"
     },
-    "gender": "male"
+    "gender": "male",
+    "ambiguous": true
   },
   "Q1694100": {
     "name": "Johann Gottfried Hagemeister",
@@ -3029,7 +3145,9 @@
       "placeId": "http://www.wikidata.org/entity/Q1055"
     },
     "death": {
-      "date": "1807-03-05T00:00:00Z"
+      "date": "1807-03-05T00:00:00Z",
+      "place": "Hamburg",
+      "placeId": "http://www.wikidata.org/entity/Q1055"
     },
     "gender": "male"
   },
@@ -3079,10 +3197,12 @@
     "name": "Andreas Gottlieb Hartmann",
     "gnd": "100903304",
     "birth": {
-      "date": "1751-01-01T00:00:00Z"
+      "date": "1751-11-28T00:00:00Z",
+      "place": "Bautzen",
+      "placeId": "http://www.wikidata.org/entity/Q14835"
     },
     "death": {
-      "date": "1787-01-01T00:00:00Z"
+      "date": "1787-02-07T00:00:00Z"
     },
     "gender": "male"
   },
@@ -3162,7 +3282,7 @@
       "placeId": "http://www.wikidata.org/entity/Q1085"
     },
     "death": {
-      "date": "http://www.wikidata.org/.well-known/genid/ba22c49072ff9d56cca7cf1c5ddc5998"
+      "date": "http://www.wikidata.org/.well-known/genid/dffd6a8d13bdc3af35ded3c0229b5b4c"
     },
     "gender": "male"
   },
@@ -3189,7 +3309,9 @@
       "date": "1757-01-01T00:00:00Z"
     },
     "death": {
-      "date": "1800-01-01T00:00:00Z"
+      "date": "1800-01-01T00:00:00Z",
+      "place": "Wien",
+      "placeId": "http://www.wikidata.org/entity/Q1741"
     },
     "gender": "male"
   },
@@ -3217,7 +3339,9 @@
       "placeId": "http://www.wikidata.org/entity/Q1726"
     },
     "death": {
-      "date": "1848-01-01T00:00:00Z"
+      "date": "1848-01-01T00:00:00Z",
+      "place": "Paris",
+      "placeId": "http://www.wikidata.org/entity/Q90"
     },
     "gender": "male"
   },
@@ -3273,10 +3397,14 @@
     "name": "Gottlob Ludwig Hempel",
     "gnd": "100804179",
     "birth": {
-      "date": "1746-01-01T00:00:00Z"
+      "date": "1746-01-01T00:00:00Z",
+      "place": "Merseburg",
+      "placeId": "http://www.wikidata.org/entity/Q14945"
     },
     "death": {
-      "date": "1786-01-01T00:00:00Z"
+      "date": "1786-01-01T00:00:00Z",
+      "place": "Prag",
+      "placeId": "http://www.wikidata.org/entity/Q1085"
     },
     "gender": "male"
   },
@@ -3358,7 +3486,7 @@
     "name": "Franz Hermes",
     "gnd": "1038721237",
     "birth": {
-      "date": "1796-01-01T00:00:00Z",
+      "date": "1796-04-02T00:00:00Z",
       "place": "Sarbinowo",
       "placeId": "http://www.wikidata.org/entity/Q303423"
     },
@@ -3435,10 +3563,14 @@
     "name": "August Wilhelm Hesse",
     "gnd": "141246952",
     "birth": {
-      "date": "1805-11-03T00:00:00Z"
+      "date": "1805-11-03T00:00:00Z",
+      "place": "Straßburg",
+      "placeId": "http://www.wikidata.org/entity/Q6602"
     },
     "death": {
-      "date": "1864-07-16T00:00:00Z"
+      "date": "1864-07-16T00:00:00Z",
+      "place": "Berlin",
+      "placeId": "http://www.wikidata.org/entity/Q64"
     },
     "gender": "male"
   },
@@ -3486,7 +3618,8 @@
       "place": "Hirschberg",
       "placeId": "http://www.wikidata.org/entity/Q630383"
     },
-    "gender": "male"
+    "gender": "male",
+    "ambiguous": true
   },
   "Q19210496": {
     "name": "Heimbert Paul Friedrich Hinze",
@@ -3528,7 +3661,9 @@
       "placeId": "http://www.wikidata.org/entity/Q160879"
     },
     "death": {
-      "date": "1850-07-07T00:00:00Z"
+      "date": "1850-07-07T00:00:00Z",
+      "place": "Hamburg",
+      "placeId": "http://www.wikidata.org/entity/Q1055"
     },
     "gender": "male"
   },
@@ -3567,7 +3702,9 @@
       "placeId": "http://www.wikidata.org/entity/Q1794"
     },
     "death": {
-      "date": "1848-12-06T00:00:00Z"
+      "date": "1848-12-06T00:00:00Z",
+      "place": "Frankfurt am Main",
+      "placeId": "http://www.wikidata.org/entity/Q1794"
     },
     "gender": "male"
   },
@@ -3577,8 +3714,8 @@
     "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Leopold%20Alois%20Hoffmann.jpg",
     "birth": {
       "date": "1760-01-29T00:00:00Z",
-      "place": "Wien",
-      "placeId": "http://www.wikidata.org/entity/Q1741"
+      "place": "Dolní Vítkov",
+      "placeId": "http://www.wikidata.org/entity/Q1236224"
     },
     "death": {
       "date": "1806-09-02T00:00:00Z",
@@ -3680,7 +3817,7 @@
     },
     "death": {
       "date": "1845-01-28T00:00:00Z",
-      "place": "Lübben (Spreewald)",
+      "place": "Lübben",
       "placeId": "http://www.wikidata.org/entity/Q584815"
     },
     "gender": "male"
@@ -3689,7 +3826,9 @@
     "name": "Leopold Huber",
     "gnd": "10146472X",
     "birth": {
-      "date": "1766-11-13T00:00:00Z"
+      "date": "1766-11-13T00:00:00Z",
+      "place": "Mikulov",
+      "placeId": "http://www.wikidata.org/entity/Q682544"
     },
     "death": {
       "date": "1842-09-04T00:00:00Z",
@@ -3836,8 +3975,8 @@
     "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Jacobi%20%28Tischbein%29.jpg",
     "birth": {
       "date": "1740-09-02T00:00:00Z",
-      "place": "Düsseldorf",
-      "placeId": "http://www.wikidata.org/entity/Q1718"
+      "place": "Pempelfort",
+      "placeId": "http://www.wikidata.org/entity/Q315215"
     },
     "death": {
       "date": "1814-01-04T00:00:00Z",
@@ -3928,12 +4067,12 @@
     "name": "Wilhelm Jürgensen",
     "gnd": "1042202451",
     "birth": {
-      "date": "1789-01-01T00:00:00Z",
+      "date": "1789-03-05T00:00:00Z",
       "place": "Schleswig",
       "placeId": "http://www.wikidata.org/entity/Q501661"
     },
     "death": {
-      "date": "1827-01-01T00:00:00Z",
+      "date": "1827-04-05T00:00:00Z",
       "place": "Schleswig",
       "placeId": "http://www.wikidata.org/entity/Q501661"
     },
@@ -4009,7 +4148,9 @@
     "name": "Karl Ludwig Kaibel",
     "gnd": "101464371",
     "birth": {
-      "date": "1783-01-01T00:00:00Z"
+      "date": "1783-01-01T00:00:00Z",
+      "place": "Mannheim",
+      "placeId": "http://www.wikidata.org/entity/Q2119"
     },
     "death": {
       "date": "1830-01-01T00:00:00Z"
@@ -4080,7 +4221,7 @@
       "placeId": "http://www.wikidata.org/entity/Q556312"
     },
     "death": {
-      "date": "1788-01-01T00:00:00Z",
+      "date": "1788-08-26T00:00:00Z",
       "place": "Prag",
       "placeId": "http://www.wikidata.org/entity/Q1085"
     },
@@ -4095,7 +4236,7 @@
       "placeId": "http://www.wikidata.org/entity/Q924869"
     },
     "death": {
-      "date": "1820-01-01T00:00:00Z",
+      "date": "1820-09-11T00:00:00Z",
       "place": "Wien",
       "placeId": "http://www.wikidata.org/entity/Q1741"
     },
@@ -4137,10 +4278,12 @@
     "name": "Johann Heinrich Kirchhoff",
     "gnd": "116182652",
     "birth": {
-      "date": "1713-01-01T00:00:00Z"
+      "date": "1713-07-03T00:00:00Z",
+      "place": "Hannover",
+      "placeId": "http://www.wikidata.org/entity/Q1715"
     },
     "death": {
-      "date": "1788-01-01T00:00:00Z"
+      "date": "1788-01-14T00:00:00Z"
     },
     "gender": "male"
   },
@@ -4175,7 +4318,9 @@
       "placeId": "http://www.wikidata.org/entity/Q1731"
     },
     "death": {
-      "date": "1842-05-16T00:00:00Z"
+      "date": "1842-05-16T00:00:00Z",
+      "place": "Meißen",
+      "placeId": "http://www.wikidata.org/entity/Q8738"
     },
     "gender": "male"
   },
@@ -4277,10 +4422,10 @@
     "name": "Johann Adam Koch",
     "gnd": "124157475",
     "birth": {
-      "date": "1777-01-01T00:00:00Z"
+      "date": "1777-03-03T00:00:00Z"
     },
     "death": {
-      "date": "1820-01-01T00:00:00Z"
+      "date": "1820-09-24T00:00:00Z"
     },
     "gender": "male"
   },
@@ -4307,7 +4452,7 @@
   "Q1530950": {
     "name": "Heinrich Josef König",
     "gnd": "118724320",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Die%20Gartenlaube%20%281855%29%20b%20419.jpg",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/ADL%20Hambacher%20Tuch%20Heinrich%20Josef%20K%C3%B6nig.jpg",
     "birth": {
       "date": "1790-03-19T00:00:00Z",
       "place": "Fulda",
@@ -4334,7 +4479,8 @@
       "place": "Dresden",
       "placeId": "http://www.wikidata.org/entity/Q1731"
     },
-    "gender": "male"
+    "gender": "male",
+    "ambiguous": true
   },
   "Q62344": {
     "name": "Theodor Körner",
@@ -4350,18 +4496,21 @@
       "place": "Rosenow",
       "placeId": "http://www.wikidata.org/entity/Q1561056"
     },
-    "gender": "male"
+    "gender": "male",
+    "ambiguous": true
   },
   "Q816963": {
     "name": "Benedikt Josef von Koller",
     "gnd": "116314850",
     "birth": {
-      "date": "1767-08-26T00:00:00Z"
+      "date": "1767-08-26T00:00:00Z",
+      "place": "Bindorf",
+      "placeId": "http://www.wikidata.org/entity/Q863656"
     },
     "death": {
-      "date": "1798-03-16T00:00:00Z",
-      "place": "Wien",
-      "placeId": "http://www.wikidata.org/entity/Q1741"
+      "date": "1817-09-04T00:00:00Z",
+      "place": "Stuttgart",
+      "placeId": "http://www.wikidata.org/entity/Q1022"
     },
     "gender": "male"
   },
@@ -4369,10 +4518,14 @@
     "name": "Johann Nepomuk Komareck",
     "gnd": "104165251",
     "birth": {
-      "date": "1757-01-01T00:00:00Z"
+      "date": "1757-01-01T00:00:00Z",
+      "place": "Prag",
+      "placeId": "http://www.wikidata.org/entity/Q1085"
     },
     "death": {
-      "date": "1821-01-01T00:00:00Z"
+      "date": "1821-01-01T00:00:00Z",
+      "place": "Klatovy",
+      "placeId": "http://www.wikidata.org/entity/Q602976"
     },
     "gender": "male"
   },
@@ -4415,8 +4568,8 @@
     "image": "http://commons.wikimedia.org/wiki/Special:FilePath/AugustvonKotzebue1818%20%28crop%29.jpg",
     "birth": {
       "date": "1761-05-03T00:00:00Z",
-      "place": "Weimar",
-      "placeId": "http://www.wikidata.org/entity/Q3955"
+      "place": "Gelbes Schloss",
+      "placeId": "http://www.wikidata.org/entity/Q1499361"
     },
     "death": {
       "date": "1819-03-23T00:00:00Z",
@@ -4429,12 +4582,12 @@
     "name": "Johann Christoph Krauseneck",
     "gnd": "104221887",
     "birth": {
-      "date": "1738-01-01T00:00:00Z",
+      "date": "1738-06-16T00:00:00Z",
       "place": "Zell im Fichtelgebirge",
       "placeId": "http://www.wikidata.org/entity/Q31614"
     },
     "death": {
-      "date": "1799-01-01T00:00:00Z",
+      "date": "1799-06-07T00:00:00Z",
       "place": "Bayreuth",
       "placeId": "http://www.wikidata.org/entity/Q3923"
     },
@@ -4491,7 +4644,8 @@
       "place": "Wien",
       "placeId": "http://www.wikidata.org/entity/Q1741"
     },
-    "gender": "male"
+    "gender": "male",
+    "ambiguous": true
   },
   "Q55912873": {
     "name": "Salomon Friedrich Merkel",
@@ -4621,12 +4775,12 @@
     "name": "David La Roche",
     "gnd": "1061222039",
     "birth": {
-      "date": "1745-01-01T00:00:00Z",
+      "date": "1745-04-21T00:00:00Z",
       "place": "Liestal",
       "placeId": "http://www.wikidata.org/entity/Q68972"
     },
     "death": {
-      "date": "1817-01-01T00:00:00Z"
+      "date": "1817-01-16T00:00:00Z"
     },
     "gender": "male"
   },
@@ -4656,16 +4810,20 @@
       "placeId": "http://www.wikidata.org/entity/Q1741"
     },
     "death": {
-      "date": "1858-01-29T00:00:00Z",
+      "date": "1858-01-20T00:00:00Z",
       "place": "Wien",
       "placeId": "http://www.wikidata.org/entity/Q1741"
     },
-    "gender": "male"
+    "gender": "male",
+    "ambiguous": true
   },
   "Q108063150": {
     "name": "Johann Georg Laub",
     "gnd": "102183295",
-    "birth": {},
+    "birth": {
+      "place": "Augsburg",
+      "placeId": "http://www.wikidata.org/entity/Q2749"
+    },
     "death": {},
     "gender": "male"
   },
@@ -4678,7 +4836,9 @@
       "placeId": "http://www.wikidata.org/entity/Q1741"
     },
     "death": {
-      "date": "1780-01-01T00:00:00Z"
+      "date": "1780-01-01T00:00:00Z",
+      "place": "Wien",
+      "placeId": "http://www.wikidata.org/entity/Q1741"
     },
     "gender": "male",
     "ambiguous": true
@@ -4718,10 +4878,14 @@
     "name": "Louis Lax",
     "gnd": "116847131",
     "birth": {
-      "date": "1805-01-01T00:00:00Z"
+      "date": "1805-11-01T00:00:00Z",
+      "place": "Dessau",
+      "placeId": "http://www.wikidata.org/entity/Q487070"
     },
     "death": {
-      "date": "1872-01-01T00:00:00Z"
+      "date": "1872-12-24T00:00:00Z",
+      "place": "Aachen",
+      "placeId": "http://www.wikidata.org/entity/Q1017"
     },
     "gender": "male"
   },
@@ -4791,10 +4955,14 @@
     "name": "Friedrich Leo",
     "gnd": "13231553X",
     "birth": {
-      "date": "1748-01-01T00:00:00Z"
+      "date": "1748-01-01T00:00:00Z",
+      "place": "Hof",
+      "placeId": "http://www.wikidata.org/entity/Q6938"
     },
     "death": {
-      "date": "1811-01-01T00:00:00Z"
+      "date": "1811-06-04T00:00:00Z",
+      "place": "Hamburg",
+      "placeId": "http://www.wikidata.org/entity/Q1055"
     },
     "gender": "male"
   },
@@ -4855,7 +5023,9 @@
       "placeId": "http://www.wikidata.org/entity/Q486551"
     },
     "death": {
-      "date": "1781-02-20T00:00:00Z"
+      "date": "1781-02-20T00:00:00Z",
+      "place": "Hamburg",
+      "placeId": "http://www.wikidata.org/entity/Q1055"
     },
     "gender": "male"
   },
@@ -4914,9 +5084,14 @@
   "Q108678681": {
     "name": "Friedrich Lindheimer",
     "gnd": "143085220",
-    "birth": {},
+    "birth": {
+      "place": "Frankfurt am Main",
+      "placeId": "http://www.wikidata.org/entity/Q1794"
+    },
     "death": {
-      "date": "1822-01-01T00:00:00Z"
+      "date": "1822-01-01T00:00:00Z",
+      "place": "Frankfurt am Main",
+      "placeId": "http://www.wikidata.org/entity/Q1794"
     },
     "gender": "male"
   },
@@ -4944,7 +5119,8 @@
       "place": "Augsburg",
       "placeId": "http://www.wikidata.org/entity/Q2749"
     },
-    "gender": "male"
+    "gender": "male",
+    "ambiguous": true
   },
   "Q94877379": {
     "name": "Christian Loeper",
@@ -5008,7 +5184,7 @@
       "placeId": "http://www.wikidata.org/entity/Q2079"
     },
     "death": {
-      "date": "1782-01-01T00:00:00Z",
+      "date": "1782-12-25T00:00:00Z",
       "place": "Leipzig",
       "placeId": "http://www.wikidata.org/entity/Q2079"
     },
@@ -5018,17 +5194,32 @@
     "name": "Georg Lotz",
     "gnd": "11857454X",
     "birth": {
-      "date": "1784-01-04T00:00:00Z"
+      "date": "1784-01-04T00:00:00Z",
+      "place": "Hamburg",
+      "placeId": "http://www.wikidata.org/entity/Q1055"
     },
     "death": {
-      "date": "1844-01-28T00:00:00Z"
+      "date": "1844-01-28T00:00:00Z",
+      "place": "Hamburg",
+      "placeId": "http://www.wikidata.org/entity/Q1055"
     },
     "gender": "male"
   },
-  "Q94831848": {
-    "name": "Q94831848",
-    "birth": {},
-    "death": {}
+  "Q1506440": {
+    "name": "Georg Wilhelm von Lüdemann",
+    "gnd": "117292672",
+    "birth": {
+      "date": "1796-05-15T00:00:00Z",
+      "place": "Kostrzyn nad Odrą",
+      "placeId": "http://www.wikidata.org/entity/Q156837"
+    },
+    "death": {
+      "date": "1863-04-11T00:00:00Z",
+      "place": "Legnica",
+      "placeId": "http://www.wikidata.org/entity/Q106274"
+    },
+    "gender": "male",
+    "ambiguous": true
   },
   "Q94812099": {
     "name": "Georg Ernst Lüderwald",
@@ -5083,15 +5274,16 @@
     "gnd": "131830783",
     "birth": {
       "date": "1739-01-01T00:00:00Z",
-      "place": "Mannheim",
-      "placeId": "http://www.wikidata.org/entity/Q2119"
+      "place": "Mainz",
+      "placeId": "http://www.wikidata.org/entity/Q1720"
     },
     "death": {
       "date": "1784-10-02T00:00:00Z",
       "place": "Mannheim",
       "placeId": "http://www.wikidata.org/entity/Q2119"
     },
-    "gender": "male"
+    "gender": "male",
+    "ambiguous": true
   },
   "Q95263193": {
     "name": "Wilhelm Mair",
@@ -5175,8 +5367,8 @@
     },
     "death": {
       "date": "1803-01-28T00:00:00Z",
-      "place": "Wien",
-      "placeId": "http://www.wikidata.org/entity/Q1741"
+      "place": "Leopoldstadt",
+      "placeId": "http://www.wikidata.org/entity/Q259120"
     },
     "gender": "male"
   },
@@ -5207,10 +5399,14 @@
     "name": "Christian Leberecht Martini",
     "gnd": "100846459",
     "birth": {
-      "date": "1727-01-01T00:00:00Z"
+      "date": "1727-01-01T00:00:00Z",
+      "place": "Leipzig",
+      "placeId": "http://www.wikidata.org/entity/Q2079"
     },
     "death": {
-      "date": "1801-11-23T00:00:00Z"
+      "date": "1801-11-23T00:00:00Z",
+      "place": "Leipzig",
+      "placeId": "http://www.wikidata.org/entity/Q2079"
     },
     "gender": "male"
   },
@@ -5218,12 +5414,12 @@
     "name": "Siegmund Immanuel Mathesius",
     "gnd": "13298198X",
     "birth": {
-      "date": "1727-01-01T00:00:00Z",
+      "date": "1727-05-02T00:00:00Z",
       "place": "Clodra",
       "placeId": "http://www.wikidata.org/entity/Q2670146"
     },
     "death": {
-      "date": "1811-01-01T00:00:00Z"
+      "date": "1811-02-12T00:00:00Z"
     },
     "gender": "male"
   },
@@ -5249,7 +5445,9 @@
       "date": "1714-01-01T00:00:00Z"
     },
     "death": {
-      "date": "1761-10-17T00:00:00Z"
+      "date": "1761-10-17T00:00:00Z",
+      "place": "Wien",
+      "placeId": "http://www.wikidata.org/entity/Q1741"
     },
     "gender": "male"
   },
@@ -5340,8 +5538,14 @@
   "Q131443732": {
     "name": "Rudolph Mettler",
     "gnd": "116955562",
-    "birth": {},
-    "death": {},
+    "birth": {
+      "date": "1799-01-01T00:00:00Z"
+    },
+    "death": {
+      "date": "1850-01-01T00:00:00Z",
+      "place": "Hamburg",
+      "placeId": "http://www.wikidata.org/entity/Q1055"
+    },
     "gender": "male"
   },
   "Q94841807": {
@@ -5378,12 +5582,12 @@
     "name": "Ludwig Meyer",
     "gnd": "117564923",
     "birth": {
-      "date": "1802-01-01T00:00:00Z",
+      "date": "1802-01-04T00:00:00Z",
       "place": "Templin",
       "placeId": "http://www.wikidata.org/entity/Q519157"
     },
     "death": {
-      "date": "1862-01-01T00:00:00Z",
+      "date": "1862-04-20T00:00:00Z",
       "place": "Breslau",
       "placeId": "http://www.wikidata.org/entity/Q1799"
     },
@@ -5410,7 +5614,7 @@
     "name": "Franz Anton von Meyer",
     "gnd": "100372546",
     "birth": {
-      "date": "1744-01-01T00:00:00Z"
+      "date": "1744-02-07T00:00:00Z"
     },
     "death": {
       "date": "1805-01-01T00:00:00Z",
@@ -5439,10 +5643,11 @@
     },
     "death": {
       "date": "1816-09-03T00:00:00Z",
-      "place": "Rellingen",
-      "placeId": "http://www.wikidata.org/entity/Q542849"
+      "place": "Reutlingen",
+      "placeId": "http://www.wikidata.org/entity/Q3085"
     },
-    "gender": "male"
+    "gender": "male",
+    "ambiguous": true
   },
   "Q94849083": {
     "name": "Wilhelm Ferdinand Elogius Meyer",
@@ -5580,10 +5785,14 @@
     "name": "Carl Mohr",
     "gnd": "117092940",
     "birth": {
-      "date": "1798-01-01T00:00:00Z"
+      "date": "1798-03-02T00:00:00Z",
+      "place": "Sankt Petersburg",
+      "placeId": "http://www.wikidata.org/entity/Q656"
     },
     "death": {
-      "date": "1859-01-01T00:00:00Z"
+      "date": "1859-09-29T00:00:00Z",
+      "place": "Sankt Petersburg",
+      "placeId": "http://www.wikidata.org/entity/Q656"
     },
     "gender": "male"
   },
@@ -5701,7 +5910,7 @@
     "gnd": "117608122",
     "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Nikolaus-M%C3%BCller.jpg",
     "birth": {
-      "date": "1770-05-14T00:00:00Z",
+      "date": "1770-05-06T00:00:00Z",
       "place": "Mainz",
       "placeId": "http://www.wikidata.org/entity/Q1720"
     },
@@ -5747,6 +5956,7 @@
   "Q1694390": {
     "name": "Johann Heinrich Friedrich Müller",
     "gnd": "118737503",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Johann-heinrich-friedrich-mueller.jpg",
     "birth": {
       "date": "1738-02-20T00:00:00Z",
       "place": "Aderstedt",
@@ -5908,13 +6118,16 @@
       "place": "Graz",
       "placeId": "http://www.wikidata.org/entity/Q13298"
     },
-    "gender": "male"
+    "gender": "male",
+    "ambiguous": true
   },
   "Q116424445": {
     "name": "Bernhard Neustädt",
     "gnd": "101453930",
     "birth": {
-      "date": "1796-01-01T00:00:00Z"
+      "date": "1796-10-16T00:00:00Z",
+      "place": "Berlin",
+      "placeId": "http://www.wikidata.org/entity/Q64"
     },
     "death": {
       "date": "1858-01-01T00:00:00Z"
@@ -5954,14 +6167,17 @@
     "name": "Karl August Freiherr von Oberkamp",
     "gnd": "117073180",
     "birth": {
-      "date": "1788-05-22T00:00:00Z"
+      "date": "1788-05-12T00:00:00Z",
+      "place": "Mannheim",
+      "placeId": "http://www.wikidata.org/entity/Q2119"
     },
     "death": {
       "date": "1850-08-02T00:00:00Z",
       "place": "München",
       "placeId": "http://www.wikidata.org/entity/Q1726"
     },
-    "gender": "male"
+    "gender": "male",
+    "ambiguous": true
   },
   "Q95181": {
     "name": "Ferdinand Ochsenheimer",
@@ -5974,8 +6190,8 @@
     },
     "death": {
       "date": "1822-11-02T00:00:00Z",
-      "place": "Wien",
-      "placeId": "http://www.wikidata.org/entity/Q1741"
+      "place": "Mariahilf",
+      "placeId": "http://www.wikidata.org/entity/Q654812"
     },
     "gender": "male"
   },
@@ -6029,12 +6245,12 @@
     "name": "Ferdinand August Oldenburg",
     "gnd": "12968466X",
     "birth": {
-      "date": "1799-01-01T00:00:00Z",
+      "date": "1799-11-25T00:00:00Z",
       "place": "Braunschweig",
       "placeId": "http://www.wikidata.org/entity/Q2773"
     },
     "death": {
-      "date": "1868-01-01T00:00:00Z",
+      "date": "1868-10-10T00:00:00Z",
       "place": "Wiesbaden",
       "placeId": "http://www.wikidata.org/entity/Q1721"
     },
@@ -6044,7 +6260,9 @@
     "name": "Johann Heinrich Wilhelm Oswald",
     "gnd": "103076247",
     "birth": {
-      "date": "1783-08-29T00:00:00Z"
+      "date": "1783-08-29T00:00:00Z",
+      "place": "Breslau",
+      "placeId": "http://www.wikidata.org/entity/Q1799"
     },
     "death": {
       "date": "1845-08-27T00:00:00Z"
@@ -6103,7 +6321,7 @@
   },
   "Q94528829": {
     "name": "Joseph Passy",
-    "gnd": "140879226",
+    "gnd": "1329208765",
     "birth": {
       "date": "1786-09-04T00:00:00Z",
       "place": "Wien",
@@ -6120,7 +6338,7 @@
     "name": "Karl Michael von Pauerspach",
     "gnd": "11859205X",
     "birth": {
-      "date": "1737-01-01T00:00:00Z",
+      "date": "1737-02-08T00:00:00Z",
       "place": "Wien",
       "placeId": "http://www.wikidata.org/entity/Q1741"
     },
@@ -6157,7 +6375,9 @@
     "name": "Johann Nepomuk Perchthold",
     "gnd": "121523764",
     "birth": {
-      "date": "1743-01-01T00:00:00Z"
+      "date": "1743-01-01T00:00:00Z",
+      "place": "Salzburg",
+      "placeId": "http://www.wikidata.org/entity/Q34713"
     },
     "death": {},
     "gender": "male"
@@ -6189,8 +6409,8 @@
     },
     "death": {
       "date": "1772-05-15T00:00:00Z",
-      "place": "Nesovice",
-      "placeId": "http://www.wikidata.org/entity/Q1978280"
+      "place": "Nové Zámky",
+      "placeId": "http://www.wikidata.org/entity/Q2003253"
     },
     "gender": "male",
     "ambiguous": true
@@ -6233,7 +6453,9 @@
       "date": "1790-01-01T00:00:00Z"
     },
     "death": {
-      "date": "1853-01-01T00:00:00Z"
+      "date": "1853-01-01T00:00:00Z",
+      "place": "Bremen",
+      "placeId": "http://www.wikidata.org/entity/Q24879"
     },
     "gender": "male"
   },
@@ -6294,19 +6516,29 @@
     "name": "Heinrich Christian Pleißner",
     "gnd": "121485838",
     "birth": {
-      "date": "1756-01-01T00:00:00Z"
+      "date": "1756-01-01T00:00:00Z",
+      "place": "Gotha",
+      "placeId": "http://www.wikidata.org/entity/Q6986"
     },
-    "death": {},
+    "death": {
+      "date": "1830-01-01T00:00:00Z",
+      "place": "Hamburg",
+      "placeId": "http://www.wikidata.org/entity/Q1055"
+    },
     "gender": "male"
   },
   "Q94874028": {
     "name": "Johann von Plötz",
     "gnd": "116246278",
     "birth": {
-      "date": "1786-01-01T00:00:00Z"
+      "date": "1786-01-01T00:00:00Z",
+      "place": "München",
+      "placeId": "http://www.wikidata.org/entity/Q1726"
     },
     "death": {
-      "date": "1856-01-01T00:00:00Z"
+      "date": "1856-06-17T00:00:00Z",
+      "place": "München",
+      "placeId": "http://www.wikidata.org/entity/Q1726"
     },
     "gender": "male"
   },
@@ -6350,7 +6582,9 @@
       "placeId": "http://www.wikidata.org/entity/Q161909"
     },
     "death": {
-      "date": "1861-01-13T00:00:00Z"
+      "date": "1861-01-13T00:00:00Z",
+      "place": "Hamburg",
+      "placeId": "http://www.wikidata.org/entity/Q1055"
     },
     "gender": "male"
   },
@@ -6378,7 +6612,7 @@
     "name": "Johann Protkhe",
     "gnd": "1035754681",
     "birth": {
-      "date": "1750-01-01T00:00:00Z",
+      "date": "1750-03-02T00:00:00Z",
       "place": "Wien",
       "placeId": "http://www.wikidata.org/entity/Q1741"
     },
@@ -6408,12 +6642,12 @@
     "name": "Christian Leopold Julius Pulvermacher",
     "gnd": "1046208098",
     "birth": {
-      "date": "1797-01-01T00:00:00Z",
+      "date": "1797-10-15T00:00:00Z",
       "place": "Breslau",
       "placeId": "http://www.wikidata.org/entity/Q1799"
     },
     "death": {
-      "date": "1866-01-01T00:00:00Z",
+      "date": "1866-10-21T00:00:00Z",
       "place": "Breslau",
       "placeId": "http://www.wikidata.org/entity/Q1799"
     },
@@ -6425,13 +6659,13 @@
     "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Gustav%20Gans%20zu%20Putlitz.JPG",
     "birth": {
       "date": "1821-03-20T00:00:00Z",
-      "place": "Groß Pankow",
-      "placeId": "http://www.wikidata.org/entity/Q370074"
+      "place": "Retzin",
+      "placeId": "http://www.wikidata.org/entity/Q25158444"
     },
     "death": {
       "date": "1890-09-05T00:00:00Z",
-      "place": "Groß Pankow",
-      "placeId": "http://www.wikidata.org/entity/Q370074"
+      "place": "Retzin",
+      "placeId": "http://www.wikidata.org/entity/Q25158444"
     },
     "gender": "male"
   },
@@ -6453,8 +6687,8 @@
     },
     "death": {
       "date": "1830-04-22T00:00:00Z",
-      "place": "Kopenhagen",
-      "placeId": "http://www.wikidata.org/entity/Q1748"
+      "place": "Frederiksberg",
+      "placeId": "http://www.wikidata.org/entity/Q30096"
     },
     "gender": "male"
   },
@@ -6477,10 +6711,14 @@
     "name": "Ludwig von Rango",
     "gnd": "101454074",
     "birth": {
-      "date": "1794-01-01T00:00:00Z"
+      "date": "1794-01-01T00:00:00Z",
+      "place": "Berlin",
+      "placeId": "http://www.wikidata.org/entity/Q64"
     },
     "death": {
-      "date": "1861-01-01T00:00:00Z"
+      "date": "1861-01-01T00:00:00Z",
+      "place": "Melun",
+      "placeId": "http://www.wikidata.org/entity/Q41139"
     },
     "gender": "male"
   },
@@ -6491,7 +6729,9 @@
       "date": "1742-01-01T00:00:00Z"
     },
     "death": {
-      "date": "1791-01-01T00:00:00Z"
+      "date": "1791-01-14T00:00:00Z",
+      "place": "Nordholz",
+      "placeId": "http://www.wikidata.org/entity/Q508015"
     },
     "gender": "male"
   },
@@ -6561,7 +6801,9 @@
     "name": "Johann Jakob Christian von Reck",
     "gnd": "115375228",
     "birth": {
-      "date": "1756-01-01T00:00:00Z"
+      "date": "1756-05-14T00:00:00Z",
+      "place": "Regensburg",
+      "placeId": "http://www.wikidata.org/entity/Q2978"
     },
     "death": {
       "date": "1797-01-01T00:00:00Z"
@@ -6594,8 +6836,8 @@
     },
     "death": {
       "date": "1843-07-22T00:00:00Z",
-      "place": "Wien",
-      "placeId": "http://www.wikidata.org/entity/Q1741"
+      "place": "Penzing",
+      "placeId": "http://www.wikidata.org/entity/Q2069566"
     },
     "gender": "male"
   },
@@ -6624,7 +6866,7 @@
       "placeId": "http://www.wikidata.org/entity/Q6986"
     },
     "death": {
-      "date": "1799-01-01T00:00:00Z",
+      "date": "1799-05-02T00:00:00Z",
       "place": "Breslau",
       "placeId": "http://www.wikidata.org/entity/Q1799"
     },
@@ -6634,10 +6876,14 @@
     "name": "Carl Reinhard",
     "gnd": "116419784",
     "birth": {
-      "date": "1763-01-01T00:00:00Z"
+      "date": "1763-01-01T00:00:00Z",
+      "place": "Gotha",
+      "placeId": "http://www.wikidata.org/entity/Q6986"
     },
     "death": {
-      "date": "1837-01-01T00:00:00Z"
+      "date": "1837-12-14T00:00:00Z",
+      "place": "München",
+      "placeId": "http://www.wikidata.org/entity/Q1726"
     },
     "gender": "male"
   },
@@ -6660,10 +6906,14 @@
     "name": "Carl Wilhelm Reinhold",
     "gnd": "116423218",
     "birth": {
-      "date": "1777-02-24T00:00:00Z"
+      "date": "1777-02-24T00:00:00Z",
+      "place": "Hamburg",
+      "placeId": "http://www.wikidata.org/entity/Q1055"
     },
     "death": {
-      "date": "1841-06-22T00:00:00Z"
+      "date": "1841-06-22T00:00:00Z",
+      "place": "Hamburg",
+      "placeId": "http://www.wikidata.org/entity/Q1055"
     },
     "gender": "male"
   },
@@ -6741,7 +6991,9 @@
       "placeId": "http://www.wikidata.org/entity/Q669995"
     },
     "death": {
-      "date": "1773-10-30T00:00:00Z"
+      "date": "1773-10-30T00:00:00Z",
+      "place": "Kőszeg",
+      "placeId": "http://www.wikidata.org/entity/Q613813"
     },
     "gender": "male"
   },
@@ -6775,12 +7027,16 @@
   },
   "Q94529541": {
     "name": "Franz von Riesch",
-    "gnd": "1329550560",
+    "gnd": "116544716",
     "birth": {
-      "date": "1793-01-01T00:00:00Z"
+      "date": "1793-01-01T00:00:00Z",
+      "place": "Dresden",
+      "placeId": "http://www.wikidata.org/entity/Q1731"
     },
     "death": {
-      "date": "1833-03-11T00:00:00Z"
+      "date": "1833-03-11T00:00:00Z",
+      "place": "Berlin",
+      "placeId": "http://www.wikidata.org/entity/Q64"
     },
     "gender": "male"
   },
@@ -6844,14 +7100,17 @@
     "gnd": "121118509",
     "image": "http://commons.wikimedia.org/wiki/Special:FilePath/PPN66395259X%20Joh.%20Hinr.%20R%C3%B6ding.jpg",
     "birth": {
-      "date": "1732-01-01T00:00:00Z",
+      "date": "1732-11-20T00:00:00Z",
       "place": "Hamburg",
       "placeId": "http://www.wikidata.org/entity/Q1055"
     },
     "death": {
-      "date": "1800-01-01T00:00:00Z"
+      "date": "1800-01-01T00:00:00Z",
+      "place": "Hamburg",
+      "placeId": "http://www.wikidata.org/entity/Q1055"
     },
-    "gender": "male"
+    "gender": "male",
+    "ambiguous": true
   },
   "Q60844854": {
     "name": "Georg Christian Roemer",
@@ -6872,10 +7131,12 @@
     "name": "Karl Reinhard Röpe",
     "gnd": "104196868X",
     "birth": {
-      "date": "1764-01-01T00:00:00Z"
+      "date": "1764-07-10T00:00:00Z"
     },
     "death": {
-      "date": "1821-01-01T00:00:00Z"
+      "date": "1821-01-06T00:00:00Z",
+      "place": "Hamburg",
+      "placeId": "http://www.wikidata.org/entity/Q1055"
     },
     "gender": "male"
   },
@@ -6883,12 +7144,14 @@
     "name": "Karl Franz Romanus",
     "gnd": "101054440",
     "birth": {
-      "date": "1731-01-01T00:00:00Z",
+      "date": "1731-08-21T00:00:00Z",
       "place": "Leipzig",
       "placeId": "http://www.wikidata.org/entity/Q2079"
     },
     "death": {
-      "date": "1787-01-01T00:00:00Z"
+      "date": "1787-04-20T00:00:00Z",
+      "place": "Dresden",
+      "placeId": "http://www.wikidata.org/entity/Q1731"
     },
     "gender": "male"
   },
@@ -6912,12 +7175,14 @@
     "gnd": "11553248X",
     "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Carl%20Christian%20Heinrich%20Rost%20by%20Anton%20Graff.jpg",
     "birth": {
-      "date": "1742-01-01T00:00:00Z",
+      "date": "1742-03-20T00:00:00Z",
       "place": "Leipzig",
       "placeId": "http://www.wikidata.org/entity/Q2079"
     },
     "death": {
-      "date": "1798-01-01T00:00:00Z"
+      "date": "1798-03-29T00:00:00Z",
+      "place": "Leipzig",
+      "placeId": "http://www.wikidata.org/entity/Q2079"
     },
     "gender": "male"
   },
@@ -6940,12 +7205,12 @@
     "name": "Wilhelm Rothammer",
     "gnd": "100260853",
     "birth": {
-      "date": "1751-01-01T00:00:00Z",
+      "date": "1751-04-26T00:00:00Z",
       "place": "Cham",
       "placeId": "http://www.wikidata.org/entity/Q257859"
     },
     "death": {
-      "date": "1800-01-01T00:00:00Z",
+      "date": "1800-11-12T00:00:00Z",
       "place": "München",
       "placeId": "http://www.wikidata.org/entity/Q1726"
     },
@@ -7019,8 +7284,8 @@
     },
     "death": {
       "date": "1811-10-31T00:00:00Z",
-      "place": "Waltershausen",
-      "placeId": "http://www.wikidata.org/entity/Q506743"
+      "place": "Schnepfenthal",
+      "placeId": "http://www.wikidata.org/entity/Q2247926"
     },
     "gender": "male"
   },
@@ -7095,12 +7360,14 @@
       "placeId": "http://www.wikidata.org/entity/Q326142"
     },
     "death": {
-      "date": "1826-10-01T00:00:00Z"
+      "date": "1826-10-01T00:00:00Z",
+      "place": "Berlin",
+      "placeId": "http://www.wikidata.org/entity/Q64"
     },
     "gender": "male"
   },
   "Q213705": {
-    "name": "Johann Adolf Scheibe",
+    "name": "Johann Adolph Scheibe",
     "gnd": "118754319",
     "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Johann%20Adolph%20Scheibe.jpg",
     "birth": {
@@ -7261,7 +7528,7 @@
     },
     "death": {
       "date": "1835-02-10T00:00:00Z",
-      "place": "Żagań",
+      "place": "Sagan",
       "placeId": "http://www.wikidata.org/entity/Q158459"
     },
     "gender": "male"
@@ -7271,8 +7538,8 @@
     "gnd": "117282901",
     "birth": {
       "date": "1796-10-20T00:00:00Z",
-      "place": "Wien",
-      "placeId": "http://www.wikidata.org/entity/Q1741"
+      "place": "Písek",
+      "placeId": "http://www.wikidata.org/entity/Q158245"
     },
     "death": {
       "date": "1875-03-23T00:00:00Z",
@@ -7352,14 +7619,15 @@
     },
     "death": {
       "date": "1815-01-09T00:00:00Z",
-      "place": "Hamburg",
-      "placeId": "http://www.wikidata.org/entity/Q1055"
+      "place": "Bergedorf",
+      "placeId": "http://www.wikidata.org/entity/Q2384"
     },
     "gender": "male"
   },
   "Q1598752": {
     "name": "Heinrich Schmelka",
     "gnd": "117456233",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Heinrich%20Schmelka.png",
     "birth": {
       "date": "1777-12-01T00:00:00Z",
       "place": "Schwedt/Oder",
@@ -7367,11 +7635,10 @@
     },
     "death": {
       "date": "1837-04-27T00:00:00Z",
-      "place": "Berlin",
-      "placeId": "http://www.wikidata.org/entity/Q64"
+      "place": "Berlin-Pankow",
+      "placeId": "http://www.wikidata.org/entity/Q4707648"
     },
-    "gender": "male",
-    "ambiguous": true
+    "gender": "male"
   },
   "Q30235471": {
     "name": "Heinrich Gottlieb Schmieder",
@@ -7463,7 +7730,8 @@
       "place": "Gera",
       "placeId": "http://www.wikidata.org/entity/Q3750"
     },
-    "gender": "male"
+    "gender": "male",
+    "ambiguous": true
   },
   "Q214659": {
     "name": "Louis Schneider",
@@ -7501,8 +7769,8 @@
     "gnd": "100051960",
     "birth": {
       "date": "1771-01-01T00:00:00Z",
-      "place": "Berlin",
-      "placeId": "http://www.wikidata.org/entity/Q64"
+      "place": "Magdeburg",
+      "placeId": "http://www.wikidata.org/entity/Q1733"
     },
     "death": {
       "date": "1855-07-09T00:00:00Z",
@@ -7515,7 +7783,6 @@
   "Q328094": {
     "name": "Junius Frey",
     "gnd": "119412055",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/%D7%A1%D7%A4%D7%A8%20%D7%94%D7%A9%D7%A2%D7%A9%D7%95%D7%A2.jpg",
     "birth": {
       "date": "1753-07-12T00:00:00Z",
       "place": "Brünn",
@@ -7549,8 +7816,8 @@
     },
     "death": {
       "date": "1834-09-02T00:00:00Z",
-      "place": "Berlin",
-      "placeId": "http://www.wikidata.org/entity/Q64"
+      "place": "Berlin-Pankow",
+      "placeId": "http://www.wikidata.org/entity/Q4707648"
     },
     "gender": "male",
     "ambiguous": true
@@ -7591,7 +7858,8 @@
       "place": "Oos",
       "placeId": "http://www.wikidata.org/entity/Q2024832"
     },
-    "gender": "male"
+    "gender": "male",
+    "ambiguous": true
   },
   "Q1162670": {
     "name": "Daniel Schütte",
@@ -7649,7 +7917,8 @@
     "death": {
       "date": "1810-01-01T00:00:00Z"
     },
-    "gender": "male"
+    "gender": "male",
+    "ambiguous": true
   },
   "Q108814807": {
     "name": "David Friedrich Schulze",
@@ -7716,7 +7985,7 @@
   },
   "Q95219098": {
     "name": "Franz Joseph Sebastiani",
-    "gnd": "1013340566",
+    "gnd": "1329902726",
     "birth": {
       "date": "1722-07-17T00:00:00Z",
       "place": "Straßburg",
@@ -7733,10 +8002,14 @@
     "name": "Ludwig Seccard",
     "gnd": "117459097",
     "birth": {
-      "date": "1736-01-01T00:00:00Z"
+      "date": "1736-01-01T00:00:00Z",
+      "place": "Jülich",
+      "placeId": "http://www.wikidata.org/entity/Q16045"
     },
     "death": {
-      "date": "1800-01-01T00:00:00Z"
+      "date": "1800-01-01T00:00:00Z",
+      "place": "München",
+      "placeId": "http://www.wikidata.org/entity/Q1726"
     },
     "gender": "male"
   },
@@ -7759,12 +8032,12 @@
     "name": "Gustav Anton von Seckendorff",
     "gnd": "117462535",
     "birth": {
-      "date": "1775-11-26T00:00:00Z",
+      "date": "1775-11-20T00:00:00Z",
       "place": "Meuselwitz",
       "placeId": "http://www.wikidata.org/entity/Q518356"
     },
     "death": {
-      "date": "1823-01-01T00:00:00Z",
+      "date": "1823-12-10T00:00:00Z",
       "place": "Alexandria",
       "placeId": "http://www.wikidata.org/entity/Q985351"
     },
@@ -7805,7 +8078,7 @@
   "Q1731509": {
     "name": "Karl Heinrich Seibt",
     "gnd": "120530872",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Karl%20Heinrich%20Seibt%201896%20Raehmel%20Hecht.jpg",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Karl%20Heinrich%20Seibt%20%28127895726%29.jpg",
     "birth": {
       "date": "1735-03-21T00:00:00Z",
       "place": "Ostritz",
@@ -7822,12 +8095,12 @@
     "name": "Karl August Gottlieb Seidel",
     "gnd": "140594701",
     "birth": {
-      "date": "1754-01-01T00:00:00Z",
+      "date": "1754-02-13T00:00:00Z",
       "place": "Löbau",
       "placeId": "http://www.wikidata.org/entity/Q156768"
     },
     "death": {
-      "date": "1822-01-01T00:00:00Z",
+      "date": "1822-02-22T00:00:00Z",
       "place": "Dessau",
       "placeId": "http://www.wikidata.org/entity/Q487070"
     },
@@ -7927,10 +8200,14 @@
     "name": "Heinrich Wilhelm Seyfried",
     "gnd": "104239042",
     "birth": {
-      "date": "1755-01-01T00:00:00Z"
+      "date": "1755-07-28T00:00:00Z",
+      "place": "Frankfurt am Main",
+      "placeId": "http://www.wikidata.org/entity/Q1794"
     },
     "death": {
-      "date": "1800-01-01T00:00:00Z"
+      "date": "1800-04-20T00:00:00Z",
+      "place": "Braunschweig",
+      "placeId": "http://www.wikidata.org/entity/Q2773"
     },
     "gender": "male"
   },
@@ -7966,6 +8243,7 @@
   "Q103911": {
     "name": "Friedrich Julius Heinrich von Soden",
     "gnd": "118852027",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Julius%20Freiherr%20von%20Soden%20Sassanfarth.jpg",
     "birth": {
       "date": "1754-12-04T00:00:00Z",
       "place": "Ansbach",
@@ -7997,7 +8275,6 @@
   "Q94824470": {
     "name": "Karl Sondershausen",
     "gnd": "117479047",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Saxonia%20Museum%20f%C3%BCr%20saechsische%20Vaterlandskunde%20I%2070.jpg",
     "birth": {
       "date": "1792-10-08T00:00:00Z",
       "place": "Weimar",
@@ -8016,7 +8293,7 @@
     "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Joseph%20von%20Sonnenfels.jpg",
     "birth": {
       "date": "1732-01-01T00:00:00Z",
-      "place": "Nikolsburg",
+      "place": "Mikulov",
       "placeId": "http://www.wikidata.org/entity/Q682544"
     },
     "death": {
@@ -8056,8 +8333,12 @@
   "Q108353267": {
     "name": "Heinrich Ludwig von Spengel",
     "gnd": "134946642",
-    "birth": {},
-    "death": {},
+    "birth": {
+      "date": "1775-01-01T00:00:00Z"
+    },
+    "death": {
+      "date": "1865-01-01T00:00:00Z"
+    },
     "gender": "male"
   },
   "Q91589": {
@@ -8092,20 +8373,19 @@
     "gender": "male"
   },
   "Q55126925": {
-    "name": "Karl Stawinsky",
+    "name": "Carl Stawinsky",
     "gnd": "117223913",
     "birth": {
-      "date": "1794-01-01T00:00:00Z",
+      "date": "1794-01-12T00:00:00Z",
       "place": "Berlin",
       "placeId": "http://www.wikidata.org/entity/Q64"
     },
     "death": {
-      "date": "1866-01-01T00:00:00Z",
+      "date": "1866-12-24T00:00:00Z",
       "place": "Berlin",
       "placeId": "http://www.wikidata.org/entity/Q64"
     },
-    "gender": "male",
-    "ambiguous": true
+    "gender": "male"
   },
   "Q55126939": {
     "name": "Johann Heinrich Steffens",
@@ -8116,7 +8396,7 @@
       "placeId": "http://www.wikidata.org/entity/Q7033"
     },
     "death": {
-      "date": "1784-01-01T00:00:00Z",
+      "date": "1784-01-26T00:00:00Z",
       "place": "Celle",
       "placeId": "http://www.wikidata.org/entity/Q3933"
     },
@@ -8140,14 +8420,14 @@
   },
   "Q55193372": {
     "name": "Karl Stein",
-    "gnd": "131922807",
+    "gnd": "1220417661",
     "birth": {
-      "date": "1773-01-01T00:00:00Z",
+      "date": "1773-06-23T00:00:00Z",
       "place": "Neubrandenburg",
       "placeId": "http://www.wikidata.org/entity/Q3958"
     },
     "death": {
-      "date": "1855-01-01T00:00:00Z",
+      "date": "1855-02-12T00:00:00Z",
       "place": "Berlin",
       "placeId": "http://www.wikidata.org/entity/Q64"
     },
@@ -8188,10 +8468,12 @@
     "name": "Christian Gottlob Stephanie",
     "gnd": "104266821",
     "birth": {
-      "date": "1733-01-01T00:00:00Z"
+      "date": "1733-01-01T00:00:00Z",
+      "place": "Breslau",
+      "placeId": "http://www.wikidata.org/entity/Q1799"
     },
     "death": {
-      "date": "1798-01-01T00:00:00Z",
+      "date": "1798-04-10T00:00:00Z",
       "place": "Wien",
       "placeId": "http://www.wikidata.org/entity/Q1741"
     },
@@ -8230,7 +8512,7 @@
     "name": "Wilhelm Stich",
     "gnd": "135674190",
     "birth": {
-      "date": "1794-01-01T00:00:00Z",
+      "date": "1790-01-17T00:00:00Z",
       "place": "Berlin",
       "placeId": "http://www.wikidata.org/entity/Q64"
     },
@@ -8251,8 +8533,8 @@
     },
     "death": {
       "date": "1815-06-22T00:00:00Z",
-      "place": "Wien",
-      "placeId": "http://www.wikidata.org/entity/Q1741"
+      "place": "Obermeidling",
+      "placeId": "http://www.wikidata.org/entity/Q2010395"
     },
     "gender": "male"
   },
@@ -8293,25 +8575,30 @@
     "name": "Johann Heinrich Millenet",
     "gnd": "117042196",
     "birth": {
-      "date": "1785-09-04T00:00:00Z",
+      "date": "1785-01-01T00:00:00Z",
       "place": "Berlin",
       "placeId": "http://www.wikidata.org/entity/Q64"
     },
     "death": {
-      "date": "1858-01-01T00:00:00Z"
+      "date": "1858-01-01T00:00:00Z",
+      "place": "Gotha",
+      "placeId": "http://www.wikidata.org/entity/Q6986"
     },
-    "gender": "male"
+    "gender": "male",
+    "ambiguous": true
   },
   "Q57168672": {
     "name": "Marie Antonie Teutscher",
     "gnd": "1049895967",
     "birth": {
-      "date": "1752-01-01T00:00:00Z",
+      "date": "1752-06-13T00:00:00Z",
       "place": "Wien",
       "placeId": "http://www.wikidata.org/entity/Q1741"
     },
     "death": {
-      "date": "1784-01-01T00:00:00Z"
+      "date": "1784-01-09T00:00:00Z",
+      "place": "Wien",
+      "placeId": "http://www.wikidata.org/entity/Q1741"
     },
     "gender": "female"
   },
@@ -8341,10 +8628,10 @@
     "name": "Philipp Thielmann",
     "gnd": "142341223",
     "birth": {
-      "date": "1796-01-01T00:00:00Z"
+      "date": "1796-07-18T00:00:00Z"
     },
     "death": {
-      "date": "1864-01-01T00:00:00Z"
+      "date": "1864-07-24T00:00:00Z"
     },
     "gender": "male"
   },
@@ -8352,10 +8639,10 @@
     "name": "Friedrich Gottlieb Thilo",
     "gnd": "118081691",
     "birth": {
-      "date": "1749-01-01T00:00:00Z"
+      "date": "1749-06-06T00:00:00Z"
     },
     "death": {
-      "date": "1825-01-01T00:00:00Z",
+      "date": "1825-03-26T00:00:00Z",
       "place": "Rochlitz",
       "placeId": "http://www.wikidata.org/entity/Q71180"
     },
@@ -8370,7 +8657,9 @@
       "placeId": "http://www.wikidata.org/entity/Q1551440"
     },
     "death": {
-      "date": "1863-03-08T00:00:00Z"
+      "date": "1863-03-08T00:00:00Z",
+      "place": "Stuttgart",
+      "placeId": "http://www.wikidata.org/entity/Q1022"
     },
     "gender": "male"
   },
@@ -8394,10 +8683,14 @@
     "name": "Karl Konrad Freiherr von Thumb von Neuburg",
     "gnd": "117360198",
     "birth": {
-      "date": "1785-01-01T00:00:00Z"
+      "date": "1785-01-28T00:00:00Z",
+      "place": "Stuttgart",
+      "placeId": "http://www.wikidata.org/entity/Q1022"
     },
     "death": {
-      "date": "1831-01-01T00:00:00Z"
+      "date": "1831-11-28T00:00:00Z",
+      "place": "Stuttgart",
+      "placeId": "http://www.wikidata.org/entity/Q1022"
     },
     "gender": "male"
   },
@@ -8435,7 +8728,9 @@
       "placeId": "http://www.wikidata.org/entity/Q4120832"
     },
     "death": {
-      "date": "1879-07-06T00:00:00Z"
+      "date": "1879-07-06T00:00:00Z",
+      "place": "Berlin",
+      "placeId": "http://www.wikidata.org/entity/Q64"
     },
     "gender": "male"
   },
@@ -8487,10 +8782,14 @@
     "name": "Johann Friedrich Julius Topp",
     "gnd": "122728211",
     "birth": {
-      "date": "1735-07-29T00:00:00Z"
+      "date": "1735-07-29T00:00:00Z",
+      "place": "Celle",
+      "placeId": "http://www.wikidata.org/entity/Q3933"
     },
     "death": {
-      "date": "1784-03-30T00:00:00Z"
+      "date": "1784-03-30T00:00:00Z",
+      "place": "Wolfenbüttel",
+      "placeId": "http://www.wikidata.org/entity/Q4122"
     },
     "gender": "male",
     "ambiguous": true
@@ -8499,10 +8798,14 @@
     "name": "Karl Emanuel Graf Traun",
     "gnd": "101054750",
     "birth": {
-      "date": "1738-01-01T00:00:00Z"
+      "date": "1738-01-01T00:00:00Z",
+      "place": "Wien",
+      "placeId": "http://www.wikidata.org/entity/Q1741"
     },
     "death": {
-      "date": "1811-01-01T00:00:00Z"
+      "date": "1811-01-01T00:00:00Z",
+      "place": "Topoľčany",
+      "placeId": "http://www.wikidata.org/entity/Q750423"
     },
     "gender": "male"
   },
@@ -8557,10 +8860,14 @@
     "name": "Friedrich Karl Adolf von Trützschler",
     "gnd": "100730760",
     "birth": {
-      "date": "1751-01-01T00:00:00Z"
+      "date": "1751-07-03T00:00:00Z",
+      "place": "Culmitzsch",
+      "placeId": "http://www.wikidata.org/entity/Q1143483"
     },
     "death": {
-      "date": "1831-01-01T00:00:00Z"
+      "date": "1831-07-31T00:00:00Z",
+      "place": "Altenburg",
+      "placeId": "http://www.wikidata.org/entity/Q15976"
     },
     "gender": "male"
   },
@@ -8581,10 +8888,14 @@
     "name": "Gottfried Uhlich",
     "gnd": "140189181",
     "birth": {
-      "date": "1743-01-16T00:00:00Z"
+      "date": "1743-01-16T00:00:00Z",
+      "place": "St. Pölten",
+      "placeId": "http://www.wikidata.org/entity/Q82500"
     },
     "death": {
-      "date": "1794-01-01T00:00:00Z"
+      "date": "1794-01-30T00:00:00Z",
+      "place": "Lwiw",
+      "placeId": "http://www.wikidata.org/entity/Q36036"
     },
     "gender": "male"
   },
@@ -8601,7 +8912,8 @@
       "place": "Frankfurt am Main",
       "placeId": "http://www.wikidata.org/entity/Q1794"
     },
-    "gender": "male"
+    "gender": "male",
+    "ambiguous": true
   },
   "Q107650718": {
     "name": "Uno",
@@ -8619,7 +8931,9 @@
       "placeId": "http://www.wikidata.org/entity/Q15982"
     },
     "death": {
-      "date": "1809-08-20T00:00:00Z"
+      "date": "1809-08-20T00:00:00Z",
+      "place": "Göttingen",
+      "placeId": "http://www.wikidata.org/entity/Q3033"
     },
     "gender": "male"
   },
@@ -8887,7 +9201,7 @@
     "name": "Paul Weidmann",
     "gnd": "119497921",
     "birth": {
-      "date": "1744-01-01T00:00:00Z",
+      "date": "1744-09-10T00:00:00Z",
       "place": "Wien",
       "placeId": "http://www.wikidata.org/entity/Q1741"
     },
@@ -8918,7 +9232,9 @@
       "placeId": "http://www.wikidata.org/entity/Q2090"
     },
     "death": {
-      "date": "1856-11-19T00:00:00Z"
+      "date": "1856-11-19T00:00:00Z",
+      "place": "Nürnberg",
+      "placeId": "http://www.wikidata.org/entity/Q2090"
     },
     "gender": "male"
   },
@@ -8941,11 +9257,11 @@
   "Q68815": {
     "name": "Christian Felix Weiße",
     "gnd": "118630563",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Christian%20felix%20weisse.jpg",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Christian%20Felix%20Weisse%20%288166055%29.jpg",
     "birth": {
       "date": "1726-01-28T00:00:00Z",
-      "place": "Annaberg-Buchholz",
-      "placeId": "http://www.wikidata.org/entity/Q57944"
+      "place": "Annaberg",
+      "placeId": "http://www.wikidata.org/entity/Q51164090"
     },
     "death": {
       "date": "1804-12-16T00:00:00Z",
@@ -9035,12 +9351,12 @@
     "name": "Bernhard Gottlieb Wetterstrand",
     "gnd": "10422181X",
     "birth": {
-      "date": "1777-01-01T00:00:00Z",
+      "date": "1777-01-20T00:00:00Z",
       "place": "Tallinn",
       "placeId": "http://www.wikidata.org/entity/Q1770"
     },
     "death": {
-      "date": "1843-01-01T00:00:00Z",
+      "date": "1843-10-03T00:00:00Z",
       "place": "Tallinn",
       "placeId": "http://www.wikidata.org/entity/Q1770"
     },
@@ -9131,10 +9447,14 @@
     "name": "Sigismund Wiese",
     "gnd": "11758004X",
     "birth": {
-      "date": "1800-01-01T00:00:00Z"
+      "date": "1800-12-27T00:00:00Z",
+      "place": "Chełmno",
+      "placeId": "http://www.wikidata.org/entity/Q161962"
     },
     "death": {
-      "date": "1864-01-01T00:00:00Z"
+      "date": "1864-03-01T00:00:00Z",
+      "place": "Genthin",
+      "placeId": "http://www.wikidata.org/entity/Q284317"
     },
     "gender": "male"
   },
@@ -9147,8 +9467,7 @@
     "death": {
       "date": "1844-01-01T00:00:00Z"
     },
-    "gender": "male",
-    "ambiguous": true
+    "gender": "male"
   },
   "Q94816117": {
     "name": "Johann Leonhard Wilhelm",
@@ -9227,7 +9546,9 @@
       "placeId": "http://www.wikidata.org/entity/Q1055"
     },
     "death": {
-      "date": "1807-02-13T00:00:00Z"
+      "date": "1807-02-13T00:00:00Z",
+      "place": "Hamburg",
+      "placeId": "http://www.wikidata.org/entity/Q1055"
     },
     "gender": "male"
   },
@@ -9257,7 +9578,7 @@
       "placeId": "http://www.wikidata.org/entity/Q1630"
     },
     "death": {
-      "date": "1851-09-13T00:00:00Z",
+      "date": "1851-09-16T00:00:00Z",
       "place": "Jena",
       "placeId": "http://www.wikidata.org/entity/Q3150"
     },
@@ -9305,7 +9626,9 @@
     "name": "Marie von Zay",
     "gnd": "172471613",
     "birth": {
-      "date": "1779-02-23T00:00:00Z"
+      "date": "1779-02-23T00:00:00Z",
+      "place": "Slovenské Pravno",
+      "placeId": "http://www.wikidata.org/entity/Q1022815"
     },
     "death": {
       "date": "1842-04-01T00:00:00Z",
@@ -9324,7 +9647,7 @@
     },
     "death": {
       "date": "1814-01-01T00:00:00Z",
-      "place": "Lemberg",
+      "place": "Lwiw",
       "placeId": "http://www.wikidata.org/entity/Q36036"
     },
     "gender": "male"
@@ -9344,7 +9667,7 @@
     "name": "Georg Julius Ziegelhauser",
     "gnd": "138515352",
     "birth": {
-      "date": "1770-01-01T00:00:00Z",
+      "date": "1770-12-05T00:00:00Z",
       "place": "Wien",
       "placeId": "http://www.wikidata.org/entity/Q1741"
     },
@@ -9418,12 +9741,12 @@
     "name": "Johann Gottfried Zschaler",
     "gnd": "120961369",
     "birth": {
-      "date": "1816-01-01T00:00:00Z",
+      "date": "1816-11-16T00:00:00Z",
       "place": "Dresden",
       "placeId": "http://www.wikidata.org/entity/Q1731"
     },
     "death": {
-      "date": "1888-01-01T00:00:00Z",
+      "date": "1888-10-29T00:00:00Z",
       "place": "Dresden",
       "placeId": "http://www.wikidata.org/entity/Q1731"
     },
@@ -9464,7 +9787,7 @@
   "Q17561728": {
     "name": "Jean-Joseph Ader",
     "gnd": "100161790",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean%20joseph%20Ader%20photo.png",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Joseph%20Ader.png",
     "birth": {
       "date": "1796-10-16T00:00:00Z",
       "place": "Ustaritz",
@@ -9553,8 +9876,8 @@
     },
     "death": {
       "date": "1854-09-07T00:00:00Z",
-      "place": "ehemaliges 10. Arrondissement von Paris",
-      "placeId": "http://www.wikidata.org/entity/Q2845749"
+      "place": "Rue de Lille",
+      "placeId": "http://www.wikidata.org/entity/Q3450813"
     },
     "gender": "male",
     "ambiguous": true
@@ -9562,10 +9885,11 @@
   "Q17708941": {
     "name": "Alexis Decomberousse",
     "gnd": "172039231",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Photographie%20d%27Alexis%20Decomberousse.jpg",
     "birth": {
       "date": "1793-01-13T00:00:00Z",
-      "place": "Wien",
-      "placeId": "http://www.wikidata.org/entity/Q1741"
+      "place": "Vienne",
+      "placeId": "http://www.wikidata.org/entity/Q26849"
     },
     "death": {
       "date": "1862-11-22T00:00:00Z",
@@ -9601,8 +9925,8 @@
     },
     "death": {
       "date": "1875-03-20T00:00:00Z",
-      "place": "Paris",
-      "placeId": "http://www.wikidata.org/entity/Q90"
+      "place": "7. Arrondissement von Paris",
+      "placeId": "http://www.wikidata.org/entity/Q259463"
     },
     "gender": "female",
     "ambiguous": true
@@ -9637,7 +9961,8 @@
       "place": "Pau",
       "placeId": "http://www.wikidata.org/entity/Q132671"
     },
-    "gender": "male"
+    "gender": "male",
+    "ambiguous": true
   },
   "Q1396138": {
     "name": "Philippe Dumanoir",
@@ -9669,7 +9994,8 @@
       "place": "10. Arrondissement von Paris",
       "placeId": "http://www.wikidata.org/entity/Q163948"
     },
-    "gender": "male"
+    "gender": "male",
+    "ambiguous": true
   },
   "Q1094120": {
     "name": "Louis Anseaume",
@@ -9784,13 +10110,13 @@
     "name": "Antonin d'Avrecourt",
     "birth": {
       "date": "1807-08-04T00:00:00Z",
-      "place": "Paris",
-      "placeId": "http://www.wikidata.org/entity/Q90"
+      "place": "ehemaliges 4. Arrondissement von Paris",
+      "placeId": "http://www.wikidata.org/entity/Q2845755"
     },
     "death": {
       "date": "1871-09-11T00:00:00Z",
-      "place": "Paris",
-      "placeId": "http://www.wikidata.org/entity/Q90"
+      "place": "9. Arrondissement von Paris",
+      "placeId": "http://www.wikidata.org/entity/Q275118"
     },
     "gender": "male",
     "ambiguous": true
@@ -9878,7 +10204,7 @@
       "placeId": "http://www.wikidata.org/entity/Q41185"
     },
     "death": {
-      "date": "1825-11-25T00:00:00Z",
+      "date": "1825-11-20T00:00:00Z",
       "place": "Paris",
       "placeId": "http://www.wikidata.org/entity/Q90"
     },
@@ -9925,7 +10251,7 @@
     },
     "death": {
       "date": "1853-02-20T00:00:00Z",
-      "place": "former 2nd arrondissement of Paris",
+      "place": "Ehemaliger 2. Arrondissement von Paris",
       "placeId": "http://www.wikidata.org/entity/Q2845753"
     },
     "gender": "male"
@@ -9965,12 +10291,12 @@
     "name": "Antoine-François Varner",
     "gnd": "128655259",
     "birth": {
-      "date": "1789-01-01T00:00:00Z",
+      "date": "1789-04-23T00:00:00Z",
       "place": "Paris",
       "placeId": "http://www.wikidata.org/entity/Q90"
     },
     "death": {
-      "date": "1854-01-01T00:00:00Z",
+      "date": "1854-09-05T00:00:00Z",
       "place": "Paris",
       "placeId": "http://www.wikidata.org/entity/Q90"
     },
@@ -10001,7 +10327,7 @@
       "placeId": "http://www.wikidata.org/entity/Q90"
     },
     "death": {
-      "date": "1761-01-01T00:00:00Z",
+      "date": "1761-03-12T00:00:00Z",
       "place": "Paris",
       "placeId": "http://www.wikidata.org/entity/Q90"
     },
@@ -10072,7 +10398,7 @@
     "name": "Jean-Antoine Romagnesi",
     "gnd": "118947168",
     "birth": {
-      "date": "1693-04-15T00:00:00Z",
+      "date": "1690-01-01T00:00:00Z",
       "place": "Namur",
       "placeId": "http://www.wikidata.org/entity/Q134121"
     },
@@ -10081,7 +10407,8 @@
       "place": "Fontainebleau",
       "placeId": "http://www.wikidata.org/entity/Q182872"
     },
-    "gender": "male"
+    "gender": "male",
+    "ambiguous": true
   },
   "Q4938988": {
     "name": "Dorothea Biehl",
@@ -10105,7 +10432,7 @@
     "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Edmond%20de%20Bi%C3%A9ville.png",
     "birth": {
       "date": "1814-05-30T00:00:00Z",
-      "place": "former 2nd arrondissement of Paris",
+      "place": "Ehemaliger 2. Arrondissement von Paris",
       "placeId": "http://www.wikidata.org/entity/Q2845753"
     },
     "death": {
@@ -10152,20 +10479,21 @@
     "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Nicolas%20Bouilly.jpg",
     "birth": {
       "date": "1763-01-24T00:00:00Z",
-      "place": "Q22941826",
+      "place": "manoir de la Coudraye",
       "placeId": "http://www.wikidata.org/entity/Q22941826"
     },
     "death": {
       "date": "1842-04-14T00:00:00Z",
-      "place": "Paris",
-      "placeId": "http://www.wikidata.org/entity/Q90"
+      "place": "Ehemaliger 2. Arrondissement von Paris",
+      "placeId": "http://www.wikidata.org/entity/Q2845753"
     },
-    "gender": "male"
+    "gender": "male",
+    "ambiguous": true
   },
   "Q3047696": {
     "name": "Edmé Boursault",
     "gnd": "118662414",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Edme%20Boursault.jpg",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Edme%20Boursault%20by%20Largillierre.png",
     "birth": {
       "date": "1638-10-06T00:00:00Z",
       "place": "Mussy-sur-Seine",
@@ -10205,11 +10533,10 @@
     },
     "death": {
       "date": "1849-04-13T00:00:00Z",
-      "place": "Paris",
-      "placeId": "http://www.wikidata.org/entity/Q90"
+      "place": "2. Arrondissement von Paris",
+      "placeId": "http://www.wikidata.org/entity/Q209549"
     },
-    "gender": "male",
-    "ambiguous": true
+    "gender": "male"
   },
   "Q2386999": {
     "name": "Marc Michel",
@@ -10335,8 +10662,8 @@
     },
     "death": {
       "date": "1806-12-26T00:00:00Z",
-      "place": "Paris",
-      "placeId": "http://www.wikidata.org/entity/Q90"
+      "place": "former 3rd arrondissement of Paris",
+      "placeId": "http://www.wikidata.org/entity/Q2845754"
     },
     "gender": "male"
   },
@@ -10350,8 +10677,8 @@
     },
     "death": {
       "date": "1648-01-01T00:00:00Z",
-      "place": "Palermo",
-      "placeId": "http://www.wikidata.org/entity/Q2656"
+      "place": "Saragossa",
+      "placeId": "http://www.wikidata.org/entity/Q10305"
     },
     "gender": "male",
     "ambiguous": true
@@ -10359,6 +10686,7 @@
   "Q3384294": {
     "name": "Pierre Carmouche",
     "gnd": "123374782",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Pierre%20Carmouche.jpg",
     "birth": {
       "date": "1797-04-09T00:00:00Z",
       "place": "Lyon",
@@ -10452,7 +10780,7 @@
   "Q3384589": {
     "name": "Pierre Cérou",
     "gnd": "1017304882",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20photo%20pastel.JPG",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Pierre%20Cerou%20by%20Giuseppe%20Baldrighi.png",
     "birth": {
       "date": "1709-07-07T00:00:00Z",
       "place": "Gignac",
@@ -10553,14 +10881,16 @@
       "placeId": "http://www.wikidata.org/entity/Q71"
     },
     "death": {
-      "date": "1767-01-07T00:00:00Z"
+      "date": "1767-01-07T00:00:00Z",
+      "place": "Charenton-le-Pont",
+      "placeId": "http://www.wikidata.org/entity/Q212793"
     },
     "gender": "male"
   },
   "Q2404425": {
     "name": "Charles Collé",
     "gnd": "116637099",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Charles%20Coll%C3%A9%20recadr%C3%A9.jpg",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Charles%20Colle%20by%20Adrien%20Nargeot.png",
     "birth": {
       "date": "1709-04-14T00:00:00Z",
       "place": "Paris",
@@ -10574,7 +10904,7 @@
     "gender": "male"
   },
   "Q132883670": {
-    "name": "Q132883670",
+    "name": "Louis-Jean-François Collet",
     "gnd": "100563384",
     "birth": {
       "date": "1722-03-16T00:00:00Z",
@@ -10631,8 +10961,8 @@
     },
     "death": {
       "date": "1839-08-14T00:00:00Z",
-      "place": "Paris",
-      "placeId": "http://www.wikidata.org/entity/Q90"
+      "place": "Villers-en-Arthies",
+      "placeId": "http://www.wikidata.org/entity/Q258075"
     },
     "gender": "male",
     "ambiguous": true
@@ -10677,7 +11007,8 @@
       "place": "Beaulieu-sur-Loire",
       "placeId": "http://www.wikidata.org/entity/Q1167903"
     },
-    "gender": "male"
+    "gender": "male",
+    "ambiguous": true
   },
   "Q17620926": {
     "name": "Achille d'Artois",
@@ -10735,7 +11066,7 @@
       "placeId": "http://www.wikidata.org/entity/Q90"
     },
     "death": {
-      "date": "1877-05-01T00:00:00Z",
+      "date": "1877-05-02T00:00:00Z",
       "place": "Paris",
       "placeId": "http://www.wikidata.org/entity/Q90"
     },
@@ -10778,7 +11109,7 @@
       "date": "1766-01-01T00:00:00Z"
     },
     "death": {
-      "date": "1821-01-01T00:00:00Z"
+      "date": "1821-01-19T00:00:00Z"
     },
     "gender": "female"
   },
@@ -10803,8 +11134,8 @@
     "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Brueys%2C%20David%20Augustin.jpg",
     "birth": {
       "date": "1641-09-18T00:00:00Z",
-      "place": "Narbonne",
-      "placeId": "http://www.wikidata.org/entity/Q6555"
+      "place": "Aix-en-Provence",
+      "placeId": "http://www.wikidata.org/entity/Q47465"
     },
     "death": {
       "date": "1723-11-25T00:00:00Z",
@@ -10848,7 +11179,7 @@
   "Q55037230": {
     "name": "Stéphanie Félicité Ducrest de Saint-Aubin de Genlis",
     "gnd": "118716816",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Marie%20Victoire%20Lemoine%20-%20Portrait%20of%20Madame%20Genlis%20281N10007%204FD4Q.jpg",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Madame%20de%20Genlis%201780.jpg",
     "birth": {
       "date": "1746-01-25T00:00:00Z",
       "place": "Issy-l’Évêque",
@@ -10856,8 +11187,8 @@
     },
     "death": {
       "date": "1830-12-31T00:00:00Z",
-      "place": "Paris",
-      "placeId": "http://www.wikidata.org/entity/Q90"
+      "place": "Quartier du Faubourg-du-Roule",
+      "placeId": "http://www.wikidata.org/entity/Q2720548"
     },
     "gender": "female"
   },
@@ -10898,7 +11229,8 @@
       "place": "Paris",
       "placeId": "http://www.wikidata.org/entity/Q90"
     },
-    "gender": "male"
+    "gender": "male",
+    "ambiguous": true
   },
   "Q48425246": {
     "name": "Louis-Joseph Boyer",
@@ -10920,16 +11252,17 @@
     "gnd": "121685578",
     "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Delestre-Poirson%20par%20Nadar.jpeg",
     "birth": {
-      "date": "1790-08-22T00:00:00Z",
+      "date": "1790-01-01T00:00:00Z",
       "place": "Paris",
       "placeId": "http://www.wikidata.org/entity/Q90"
     },
     "death": {
-      "date": "1859-11-19T00:00:00Z",
+      "date": "1859-01-01T00:00:00Z",
       "place": "Paris",
       "placeId": "http://www.wikidata.org/entity/Q90"
     },
-    "gender": "male"
+    "gender": "male",
+    "ambiguous": true
   },
   "Q319261": {
     "name": "Eugène Scribe",
@@ -10937,8 +11270,8 @@
     "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Eug%C3%A8ne%20Scribe%20par%20Nadar.png",
     "birth": {
       "date": "1791-12-24T00:00:00Z",
-      "place": "Paris",
-      "placeId": "http://www.wikidata.org/entity/Q90"
+      "place": "Frankreich",
+      "placeId": "http://www.wikidata.org/entity/Q142"
     },
     "death": {
       "date": "1861-02-20T00:00:00Z",
@@ -10958,12 +11291,11 @@
       "placeId": "http://www.wikidata.org/entity/Q90"
     },
     "death": {
-      "date": "1865-11-07T00:00:00Z",
-      "place": "Marly-le-Roi",
-      "placeId": "http://www.wikidata.org/entity/Q656505"
+      "date": "1865-11-06T00:00:00Z",
+      "place": "rue André-Theuriet",
+      "placeId": "http://www.wikidata.org/entity/Q140668451"
     },
-    "gender": "male",
-    "ambiguous": true
+    "gender": "male"
   },
   "Q21936814": {
     "name": "Charles de Longchamps",
@@ -10974,11 +11306,12 @@
       "placeId": "http://www.wikidata.org/entity/Q3929"
     },
     "death": {
-      "date": "1832-04-18T00:00:00Z",
+      "date": "1832-04-17T00:00:00Z",
       "place": "Louviers",
       "placeId": "http://www.wikidata.org/entity/Q474480"
     },
-    "gender": "male"
+    "gender": "male",
+    "ambiguous": true
   },
   "Q137819": {
     "name": "Adolphe d’Ennery",
@@ -11033,7 +11366,7 @@
     "gnd": "10876799X",
     "image": "http://commons.wikimedia.org/wiki/Special:FilePath/L%27Illustration%201862%20gravure%20Th%C3%A9atre%20de%20l%27Op%C3%A9ra-Comique%20-%20Le%20Joaillier%20de%20St.-James.jpg",
     "birth": {
-      "date": "1802-01-01T00:00:00Z",
+      "date": "1802-09-29T00:00:00Z",
       "place": "Paris",
       "placeId": "http://www.wikidata.org/entity/Q90"
     },
@@ -11042,8 +11375,7 @@
       "place": "Marly-le-Roi",
       "placeId": "http://www.wikidata.org/entity/Q656505"
     },
-    "gender": "male",
-    "ambiguous": true
+    "gender": "male"
   },
   "Q1096895": {
     "name": "Claude Louis Michel de Sacy",
@@ -11074,7 +11406,8 @@
       "place": "Paris",
       "placeId": "http://www.wikidata.org/entity/Q90"
     },
-    "gender": "male"
+    "gender": "male",
+    "ambiguous": true
   },
   "Q19630854": {
     "name": "Michel-Joseph Gentil de Chavagnac",
@@ -11095,14 +11428,17 @@
     "name": "Nicolas Gersin",
     "gnd": "1043232990",
     "birth": {
-      "date": "1765-01-01T00:00:00Z"
+      "date": "1765-01-01T00:00:00Z",
+      "place": "Département Aube",
+      "placeId": "http://www.wikidata.org/entity/Q3194"
     },
     "death": {
       "date": "1833-12-19T00:00:00Z",
       "place": "Chantilly",
       "placeId": "http://www.wikidata.org/entity/Q126675"
     },
-    "gender": "male"
+    "gender": "male",
+    "ambiguous": true
   },
   "Q41796207": {
     "name": "Gabriel de Lurieu",
@@ -11155,7 +11491,6 @@
   "Q321684": {
     "name": "Joseph Alexandre de Ségur",
     "gnd": "123861764",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Vicomte%20de%20S%C3%A9gur.png",
     "birth": {
       "date": "1756-04-14T00:00:00Z",
       "place": "Paris",
@@ -11187,6 +11522,7 @@
   "Q3083283": {
     "name": "François-Antoine Devaux",
     "gnd": "1157861113",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Fran%C3%A7ois-Antoine%20Devaux%20by%20Collin.png",
     "birth": {
       "date": "1712-09-16T00:00:00Z",
       "place": "Lunéville",
@@ -11249,10 +11585,14 @@
     "name": "James Dodd",
     "gnd": "1145888208",
     "birth": {
-      "date": "1721-01-01T00:00:00Z"
+      "date": "1721-01-01T00:00:00Z",
+      "place": "London",
+      "placeId": "http://www.wikidata.org/entity/Q84"
     },
     "death": {
-      "date": "1805-01-01T00:00:00Z"
+      "date": "1805-01-01T00:00:00Z",
+      "place": "Dublin",
+      "placeId": "http://www.wikidata.org/entity/Q1761"
     },
     "gender": "male"
   },
@@ -11288,7 +11628,7 @@
   "Q954563": {
     "name": "Charles Rivière Dufresny",
     "gnd": "118672606",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/CharlesDufresny.jpg",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Charles%20Rivi%C3%A8re%20Dufresny%20by%20Gautier-Dagoty.png",
     "birth": {
       "date": "1648-01-01T00:00:00Z",
       "place": "Paris",
@@ -11353,7 +11693,7 @@
     "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Paul%20Siraudin%20by%20Nadar.png",
     "birth": {
       "date": "1812-12-18T00:00:00Z",
-      "place": "rue de Chaillot",
+      "place": "Rue de Chaillot",
       "placeId": "http://www.wikidata.org/entity/Q3450642"
     },
     "death": {
@@ -11361,7 +11701,8 @@
       "place": "Enghien-les-Bains",
       "placeId": "http://www.wikidata.org/entity/Q255105"
     },
-    "gender": "male"
+    "gender": "male",
+    "ambiguous": true
   },
   "Q38337": {
     "name": "Alexandre Dumas der Ältere",
@@ -11428,7 +11769,7 @@
   "Q3052692": {
     "name": "Emmanuel Dupaty",
     "gnd": "100465137",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Emmanuel%20Dupaty.png",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Emmanuel%20Dupaty%20by%20Massard%20after%20Deveria.png",
     "birth": {
       "date": "1775-07-30T00:00:00Z",
       "place": "Blanquefort",
@@ -11436,8 +11777,8 @@
     },
     "death": {
       "date": "1851-07-29T00:00:00Z",
-      "place": "former 2nd arrondissement of Paris",
-      "placeId": "http://www.wikidata.org/entity/Q2845753"
+      "place": "Rue des Saints-Pères",
+      "placeId": "http://www.wikidata.org/entity/Q3452035"
     },
     "gender": "male"
   },
@@ -11477,16 +11818,16 @@
   "Q2871646": {
     "name": "Augustin Théodore de Lauzanne de Vauroussel",
     "gnd": "122691946",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/AugustinLauzanneVauroussel.jpg",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Lauzanne%20de%20Vauroussel%20by%20Charles%20Philipon.png",
     "birth": {
       "date": "1805-11-04T00:00:00Z",
-      "place": "Évry-Grégy-sur-Yerre",
-      "placeId": "http://www.wikidata.org/entity/Q291607"
+      "place": "Évry-les-Châteaux",
+      "placeId": "http://www.wikidata.org/entity/Q71576463"
     },
     "death": {
-      "date": "1877-10-15T00:00:00Z",
-      "place": "Paris",
-      "placeId": "http://www.wikidata.org/entity/Q90"
+      "date": "1877-10-14T00:00:00Z",
+      "place": "Rue des Martyrs",
+      "placeId": "http://www.wikidata.org/entity/Q479113"
     },
     "gender": "male"
   },
@@ -11562,7 +11903,7 @@
       "placeId": "http://www.wikidata.org/entity/Q90"
     },
     "death": {
-      "date": "1755-01-01T00:00:00Z",
+      "date": "1755-04-08T00:00:00Z",
       "place": "Paris",
       "placeId": "http://www.wikidata.org/entity/Q90"
     },
@@ -11605,19 +11946,22 @@
     "name": "Claude-François Fillette-Loraux",
     "gnd": "134737822",
     "birth": {
-      "date": "1757-01-01T00:00:00Z"
+      "date": "1753-01-01T00:00:00Z",
+      "place": "Paris",
+      "placeId": "http://www.wikidata.org/entity/Q90"
     },
     "death": {
       "date": "1822-11-01T00:00:00Z",
       "place": "Paris",
       "placeId": "http://www.wikidata.org/entity/Q90"
     },
-    "gender": "male"
+    "gender": "male",
+    "ambiguous": true
   },
   "Q551740": {
     "name": "Jean-Pierre Claris de Florian",
     "gnd": "118684000",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Pierre%20Claris%20de%20Florian.jpg",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Claris%20de%20Florian%20by%20Jacob%20Mangot.png",
     "birth": {
       "date": "1755-03-06T00:00:00Z",
       "place": "Sauve",
@@ -11625,11 +11969,10 @@
     },
     "death": {
       "date": "1794-09-13T00:00:00Z",
-      "place": "Paris",
-      "placeId": "http://www.wikidata.org/entity/Q90"
+      "place": "Sceaux",
+      "placeId": "http://www.wikidata.org/entity/Q370498"
     },
-    "gender": "male",
-    "ambiguous": true
+    "gender": "male"
   },
   "Q766758": {
     "name": "Samuel Foote",
@@ -11657,14 +12000,15 @@
     },
     "death": {
       "date": "1798-04-04T00:00:00Z",
-      "place": "Paris",
-      "placeId": "http://www.wikidata.org/entity/Q90"
+      "place": "Ehemaliger 2. Arrondissement von Paris",
+      "placeId": "http://www.wikidata.org/entity/Q2845753"
     },
     "gender": "male"
   },
   "Q1986373": {
     "name": "Nicolas-Étienne Framéry",
     "gnd": "116692774",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Nicolas-%C3%89tienne%20Framery.png",
     "birth": {
       "date": "1745-03-25T00:00:00Z",
       "place": "Rouen",
@@ -11672,8 +12016,8 @@
     },
     "death": {
       "date": "1810-11-26T00:00:00Z",
-      "place": "former 2nd arrondissement of Paris",
-      "placeId": "http://www.wikidata.org/entity/Q2845753"
+      "place": "Rue des Petits-Champs",
+      "placeId": "http://www.wikidata.org/entity/Q3451961"
     },
     "gender": "male"
   },
@@ -11687,10 +12031,14 @@
     "name": "Andreas Friz",
     "gnd": "130154393",
     "birth": {
-      "date": "1711-07-28T00:00:00Z"
+      "date": "1711-07-28T00:00:00Z",
+      "place": "Barcelona",
+      "placeId": "http://www.wikidata.org/entity/Q1492"
     },
     "death": {
-      "date": "1790-01-01T00:00:00Z"
+      "date": "1790-11-01T00:00:00Z",
+      "place": "Gorizia",
+      "placeId": "http://www.wikidata.org/entity/Q6596"
     },
     "gender": "male"
   },
@@ -11698,7 +12046,7 @@
     "name": "Louis Fuzelier",
     "gnd": "132469871",
     "birth": {
-      "date": "1674-10-24T00:00:00Z",
+      "date": "1672-01-01T00:00:00Z",
       "place": "Paris",
       "placeId": "http://www.wikidata.org/entity/Q90"
     },
@@ -11707,7 +12055,8 @@
       "place": "Paris",
       "placeId": "http://www.wikidata.org/entity/Q90"
     },
-    "gender": "male"
+    "gender": "male",
+    "ambiguous": true
   },
   "Q21558127": {
     "name": "Charles Georges Thomas Garnier",
@@ -11768,8 +12117,8 @@
     },
     "death": {
       "date": "1793-02-06T00:00:00Z",
-      "place": "Paris",
-      "placeId": "http://www.wikidata.org/entity/Q90"
+      "place": "Rue Dussoubs",
+      "placeId": "http://www.wikidata.org/entity/Q3447759"
     },
     "gender": "male"
   },
@@ -11807,7 +12156,7 @@
   "Q2958058": {
     "name": "Charles-François Racot de Grandval",
     "gnd": "1055199799",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Extrait%20d%27acte%20de%20bapt%C3%AAme%20de%20Fran%C3%A7ois%20Charles%20Racot%20de%20Grandval.jpg",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Acteurs%20du%20XVIII%C3%A8me%20si%C3%A8cle%20-%20Mademoiselle%20Clairon%2C%20Grandval%2C%20Broquin%20-%20portraits%20-%20btv1b6406078g%20%2803%20of%2016%29.jpg",
     "birth": {
       "date": "1710-10-23T00:00:00Z",
       "place": "Paris",
@@ -11818,7 +12167,8 @@
       "place": "Paris",
       "placeId": "http://www.wikidata.org/entity/Q90"
     },
-    "gender": "male"
+    "gender": "male",
+    "ambiguous": true
   },
   "Q65788850": {
     "name": "André-Joseph Grétry",
@@ -11829,24 +12179,27 @@
       "placeId": "http://www.wikidata.org/entity/Q81997"
     },
     "death": {
-      "date": "1826-04-19T00:00:00Z"
+      "date": "1826-04-19T00:00:00Z",
+      "place": "La Chapelle",
+      "placeId": "http://www.wikidata.org/entity/Q13103683"
     },
     "gender": "male"
   },
   "Q18197674": {
     "name": "Lubize",
-    "gnd": "1053147317",
+    "gnd": "1157583938",
     "birth": {
       "date": "1798-02-21T00:00:00Z",
       "place": "Bayonne",
       "placeId": "http://www.wikidata.org/entity/Q134674"
     },
     "death": {
-      "date": "1863-01-28T00:00:00Z",
+      "date": "1863-01-01T00:00:00Z",
       "place": "9. Arrondissement von Paris",
       "placeId": "http://www.wikidata.org/entity/Q275118"
     },
-    "gender": "male"
+    "gender": "male",
+    "ambiguous": true
   },
   "Q41795958": {
     "name": "Michel Guyot de Merville",
@@ -11953,7 +12306,7 @@
     },
     "death": {
       "date": "1828-04-25T00:00:00Z",
-      "place": "former 2nd arrondissement of Paris",
+      "place": "Ehemaliger 2. Arrondissement von Paris",
       "placeId": "http://www.wikidata.org/entity/Q2845753"
     },
     "gender": "male"
@@ -12100,11 +12453,10 @@
     },
     "death": {
       "date": "1725-03-21T00:00:00Z",
-      "place": "Paris",
-      "placeId": "http://www.wikidata.org/entity/Q90"
+      "place": "Passy",
+      "placeId": "http://www.wikidata.org/entity/Q1241308"
     },
-    "gender": "male",
-    "ambiguous": true
+    "gender": "male"
   },
   "Q586389": {
     "name": "Antoine Houdar de la Motte",
@@ -12140,7 +12492,7 @@
     "gnd": "133539202",
     "birth": {
       "date": "1802-01-10T00:00:00Z",
-      "place": "rue de la Bavole",
+      "place": "Rue de la Bavole",
       "placeId": "http://www.wikidata.org/entity/Q59212413"
     },
     "death": {
@@ -12183,7 +12535,10 @@
     "name": "Adriaan Leeuw",
     "gnd": "136779026",
     "birth": {},
-    "death": {},
+    "death": {
+      "place": "Amsterdam",
+      "placeId": "http://www.wikidata.org/entity/Q727"
+    },
     "gender": "male"
   },
   "Q24051762": {
@@ -12255,7 +12610,8 @@
       "place": "Boulogne-sur-Mer",
       "placeId": "http://www.wikidata.org/entity/Q81997"
     },
-    "gender": "male"
+    "gender": "male",
+    "ambiguous": true
   },
   "Q11927097": {
     "name": "Jacques-Philippe d'Orneval",
@@ -12486,7 +12842,9 @@
   "Q23901734": {
     "name": "Max Raoul",
     "birth": {
-      "date": "1770-01-01T00:00:00Z"
+      "date": "1770-01-01T00:00:00Z",
+      "place": "Rouen",
+      "placeId": "http://www.wikidata.org/entity/Q30974"
     },
     "death": {
       "date": "1839-03-05T00:00:00Z",
@@ -12505,7 +12863,7 @@
     },
     "death": {
       "date": "1841-11-16T00:00:00Z",
-      "place": "former 2nd arrondissement of Paris",
+      "place": "Ehemaliger 2. Arrondissement von Paris",
       "placeId": "http://www.wikidata.org/entity/Q2845753"
     },
     "gender": "male"
@@ -12516,13 +12874,13 @@
     "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Louis-S%C3%A9bastien%20Mercier%20by%20Bonneville.png",
     "birth": {
       "date": "1740-06-06T00:00:00Z",
-      "place": "Paris",
-      "placeId": "http://www.wikidata.org/entity/Q90"
+      "place": "Quai du Louvre",
+      "placeId": "http://www.wikidata.org/entity/Q3412735"
     },
     "death": {
       "date": "1814-04-25T00:00:00Z",
-      "place": "ehemaliges 10. Arrondissement von Paris",
-      "placeId": "http://www.wikidata.org/entity/Q2845749"
+      "place": "Rue de Seine",
+      "placeId": "http://www.wikidata.org/entity/Q2384721"
     },
     "gender": "male"
   },
@@ -12577,7 +12935,7 @@
     "name": "Charles-François-Jean-Baptiste Moreau de Commagny",
     "gnd": "12184465X",
     "birth": {
-      "date": "1783-01-01T00:00:00Z",
+      "date": "1783-12-28T00:00:00Z",
       "place": "Paris",
       "placeId": "http://www.wikidata.org/entity/Q90"
     },
@@ -12621,7 +12979,7 @@
   "Q399346": {
     "name": "Agustín Moreto",
     "gnd": "118784846",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Pareja-agustin%20moreto.jpg",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Agust%C3%ADn%20Moreto%20por%20Juan%20Pareja.jpg",
     "birth": {
       "date": "1618-04-09T00:00:00Z",
       "place": "Madrid",
@@ -12792,6 +13150,7 @@
   },
   "Q108663998": {
     "name": "Théodore Pernot de Colombey",
+    "gnd": "1159062412",
     "birth": {},
     "death": {},
     "gender": "male"
@@ -12862,7 +13221,7 @@
   "Q2002291": {
     "name": "René Charles Guilbert de Pixérécourt",
     "gnd": "118792458",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Pixer%C3%A9court%202.jpg",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Sophie%20Cheradame%20-%20Portrait%20of%20Guilbert%20de%20Pixerecourt.jpg",
     "birth": {
       "date": "1773-01-22T00:00:00Z",
       "place": "Nancy",
@@ -12947,11 +13306,12 @@
       "placeId": "http://www.wikidata.org/entity/Q90"
     },
     "death": {
-      "date": "1743-08-05T00:00:00Z",
+      "date": "1743-08-04T00:00:00Z",
       "place": "Saint-Germain-en-Laye",
-      "placeId": "http://www.wikidata.org/entity/Q60847808"
+      "placeId": "http://www.wikidata.org/entity/Q185075"
     },
-    "gender": "male"
+    "gender": "male",
+    "ambiguous": true
   },
   "Q2627596": {
     "name": "Nikolai Alexejewitsch Polewoi",
@@ -13025,9 +13385,9 @@
       "placeId": "http://www.wikidata.org/entity/Q456"
     },
     "death": {
-      "date": "1829-03-19T00:00:00Z",
-      "place": "Paris",
-      "placeId": "http://www.wikidata.org/entity/Q90"
+      "date": "1829-03-12T00:00:00Z",
+      "place": "Rue Lénine",
+      "placeId": "http://www.wikidata.org/entity/Q99604091"
     },
     "gender": "male"
   },
@@ -13087,11 +13447,12 @@
       "placeId": "http://www.wikidata.org/entity/Q6730"
     },
     "death": {
-      "date": "1892-03-06T00:00:00Z",
+      "date": "1892-03-05T00:00:00Z",
       "place": "6. Arrondissement von Paris",
       "placeId": "http://www.wikidata.org/entity/Q245546"
     },
-    "gender": "male"
+    "gender": "male",
+    "ambiguous": true
   },
   "Q19606649": {
     "name": "Alexandre Basset",
@@ -13228,9 +13589,9 @@
   "Q822205": {
     "name": "Bernard-Joseph Saurin",
     "gnd": "104166215",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Bernard-Joseph%20Saurin%20%281706%E2%80%931781%29%20OeNB%207728381.jpg",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Bernard-Joseph%20Saurin.jpg",
     "birth": {
-      "date": "1706-01-01T00:00:00Z",
+      "date": "1706-05-01T00:00:00Z",
       "place": "Paris",
       "placeId": "http://www.wikidata.org/entity/Q90"
     },
@@ -13239,7 +13600,8 @@
       "place": "Paris",
       "placeId": "http://www.wikidata.org/entity/Q90"
     },
-    "gender": "male"
+    "gender": "male",
+    "ambiguous": true
   },
   "Q551725": {
     "name": "Paul Scarron",
@@ -13331,7 +13693,7 @@
     "name": "Jean-Gilbert Ymbert",
     "gnd": "1055213813",
     "birth": {
-      "date": "1786-01-06T00:00:00Z",
+      "date": "1784-01-06T00:00:00Z",
       "place": "Paris",
       "placeId": "http://www.wikidata.org/entity/Q90"
     },
@@ -13364,8 +13726,8 @@
     },
     "death": {
       "date": "1797-05-17T00:00:00Z",
-      "place": "Paris",
-      "placeId": "http://www.wikidata.org/entity/Q90"
+      "place": "ehemaliges 4. Arrondissement von Paris",
+      "placeId": "http://www.wikidata.org/entity/Q2845755"
     },
     "gender": "male"
   },
@@ -13386,6 +13748,7 @@
   },
   "Q24248476": {
     "name": "Augustin Vizentini",
+    "gnd": "1136296328",
     "birth": {
       "date": "1786-03-01T00:00:00Z",
       "place": "Marseille",
@@ -13483,7 +13846,7 @@
       "placeId": "http://www.wikidata.org/entity/Q90"
     },
     "death": {
-      "date": "1869-01-01T00:00:00Z",
+      "date": "1869-09-21T00:00:00Z",
       "place": "Corpeau",
       "placeId": "http://www.wikidata.org/entity/Q16304"
     },
@@ -13507,6 +13870,7 @@
   },
   "Q51457226": {
     "name": "Eugène Desmares",
+    "gnd": "1046666053",
     "birth": {
       "date": "1807-02-26T00:00:00Z",
       "place": "Paris",
@@ -13564,7 +13928,8 @@
       "place": "Paris",
       "placeId": "http://www.wikidata.org/entity/Q90"
     },
-    "gender": "male"
+    "gender": "male",
+    "ambiguous": true
   },
   "Q41795910": {
     "name": "Jean-Baptiste-Charles Vial",
@@ -13575,7 +13940,7 @@
       "placeId": "http://www.wikidata.org/entity/Q456"
     },
     "death": {
-      "date": "1837-10-27T00:00:00Z",
+      "date": "1857-10-27T00:00:00Z",
       "place": "Paris",
       "placeId": "http://www.wikidata.org/entity/Q90"
     },
@@ -13598,7 +13963,9 @@
     "name": "Alexandre-Louis de Villeterque",
     "gnd": "1157699286",
     "birth": {
-      "date": "1759-07-31T00:00:00Z"
+      "date": "1759-07-31T00:00:00Z",
+      "place": "Ligny-en-Barrois",
+      "placeId": "http://www.wikidata.org/entity/Q917765"
     },
     "death": {
       "date": "1811-04-08T00:00:00Z",
@@ -13610,7 +13977,7 @@
   "Q9068": {
     "name": "Voltaire",
     "gnd": "118627813",
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Nicolas%20de%20Largilli%C3%A8re%20-%20Portrait%20de%20Voltaire%20%281694-1778%29%20en%201718%20-%20P208%20-%20Mus%C3%A9e%20Carnavalet%20-%202.jpg",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Nicolas%20de%20Largilli%C3%A8re%20-%20Portrait%20de%20Voltaire%20%281694-1778%29%20en%201718%20-%20P208%20-%20mus%C3%A9e%20Carnavalet%20-%205%20%28cropped%29.jpg",
     "birth": {
       "date": "1694-11-21T00:00:00Z",
       "place": "Paris",
